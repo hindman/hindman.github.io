@@ -321,6 +321,21 @@ Practice routines:
 
 ## Triad neighborhoods
 
+STATUS:
+
+    - Done: the opening idea, the lower-`3` example, and the 6/7-chord paths
+      with the rootless/shell point. The three tables are in the new ditto
+      format, copied from the reference page.
+
+    - Not done: a stale sentence at `_drafts/triads.md:341` still points to
+      the deleted links table. That's where the pointer to the reference page
+      goes (item a). The line-cliché paragraph is still marked RAW MATERIAL
+      at `_drafts/triads.md:388`, and I drafted text for it earlier (item b).
+      Typos noted but not fixed: "planed", "consquence", "of song".
+
+    - The agreed order is: idea → 6/7 paths → line clichés → pointer to
+      the reference page, ending on dom7 voicings.
+
 Learning triads is useful not just because the triads themselves are musically
 useful. They also supply a framework, or set of reference points, with which
 to build up your knowledge and fluency of many other chord types. The approach
@@ -454,6 +469,9 @@ RAW MATERIAL:
             Triads and minor blues soloing
             https://www.youtube.com/watch?v=oWEF6DPevro
             @17:00
+
+            Triads and slide guitar
+            https://www.youtube.com/watch?v=pnLfSVxWNIE
 
         Matthew Lee: Make Simple Chords Sound Better With Minor Triads
 
