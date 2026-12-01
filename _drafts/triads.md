@@ -510,3 +510,80 @@ play, versatile (all major triads, not just specific grips), and exhaustive
 book, you realize how misconceived and impotent they were relative to teaching
 a beginner about triads.
 
+# Overlay universe
+
+| id   | backbone | quality | degree | overlay tones | combined tones     | reject                                  |
+| ---: | ---      | ---     | ---    | ---           | ---                | ---                                     |
+| 1    | maj      | maj     | I      | 1 3 5         | 1 3 5              | degenerate                              |
+| 2    | maj      | maj     | bII    | b9 11 #5      | 1 b9 3 11 5 b13    | b9 on root; 11/3, b13/5 clashes         |
+| 3    | maj      | maj     | II     | 9 #11 13      | 1 9 3 #11 5 13     | .                                       |
+| 4    | maj      | maj     | bIII   | #9 5 b7       | 1 b3 3 5 b7        | .                                       |
+| 5    | maj      | maj     | III    | 3 #5 7        | 1 3 5 b13 7        | maj7#5; b13/5 clash; niche              |
+| 6    | maj      | maj     | IV     | 11 13 1       | 1 3 11 5 13        | .                                       |
+| 7    | maj      | maj     | #IV    | #11 b7 b9     | 1 b9 3 #11 5 b7    | 7b9#11: dominant sound, not maj         |
+| 8    | maj      | maj     | V      | 5 7 9         | 1 9 3 5 7          | .                                       |
+| 9    | maj      | maj     | bVI    | #5 1 #9       | 1 b3 3 5 b13       | 3+b3, b13/5: muddy                      |
+| 10   | maj      | maj     | VI     | 13 b9 3       | 1 b9 3 5 13        | b9 on root, no b7                       |
+| 11   | maj      | maj     | bVII   | b7 9 11       | 1 9 3 11 5 b7      | .                                       |
+| 12   | maj      | maj     | VII    | 7 #9 #11      | 1 b3 3 #11 5 7     | maj7#9#11: too exotic                   |
+| 13   | maj      | min     | i      | 1 #9 5        | 1 b3 3 5           | 3+b3 clash                              |
+| 14   | maj      | min     | bii    | b9 3 #5       | 1 b9 3 5 b13       | b9 on root; b13/5 clash                 |
+| 15   | maj      | min     | ii     | 9 11 13       | 1 9 3 11 5 13      | .                                       |
+| 16   | maj      | min     | biii   | #9 #11 b7     | 1 b3 3 #11 5 b7    | 3+b3, #11, b7: dim-scale sound, not maj |
+| 17   | maj      | min     | iii    | 3 5 7         | 1 3 5 7            | .                                       |
+| 18   | maj      | min     | iv     | 11 #5 1       | 1 3 11 5 b13       | .                                       |
+| 19   | maj      | min     | #iv    | #11 13 b9     | 1 b9 3 #11 5 13    | b9 on root                              |
+| 20   | maj      | min     | v      | 5 b7 9        | 1 9 3 5 b7         | .                                       |
+| 21   | maj      | min     | bvi    | #5 7 #9       | 1 b3 3 5 b13 7     | 3+b3, b13/5, 7: harsh                   |
+| 22   | maj      | min     | vi     | 13 1 3        | 1 3 5 13           | .                                       |
+| 23   | maj      | min     | bvii   | b7 b9 11      | 1 b9 3 11 5 b7     | b9 on root                              |
+| 24   | maj      | min     | vii    | 7 9 #11       | 1 9 3 #11 5 7      | .                                       |
+| 25   | min      | maj     | I      | 1 3 5         | 1 b3 3 5           | 3+b3 clash                              |
+| 26   | min      | maj     | bII    | b9 11 #5      | 1 b9 b3 11 5 b13   | .                                       |
+| 27   | min      | maj     | II     | 9 #11 13      | 1 9 b3 #11 5 13    | Dorian #4: exotic                       |
+| 28   | min      | maj     | bIII   | b3 5 b7       | 1 b3 5 b7          | .                                       |
+| 29   | min      | maj     | III    | 3 #5 7        | 1 b3 3 5 b13 7     | 3+b3 clash                              |
+| 30   | min      | maj     | IV     | 11 13 1       | 1 b3 11 5 13       | .                                       |
+| 31   | min      | maj     | #IV    | #11 b7 b9     | 1 b9 b3 #11 5 b7   | b9 on root                              |
+| 32   | min      | maj     | V      | 5 7 9         | 1 9 b3 5 7         | .                                       |
+| 33   | min      | maj     | bVI    | #5 1 b3       | 1 b3 5 b13         | .                                       |
+| 34   | min      | maj     | VI     | 13 b9 3       | 1 b9 b3 3 5 13     | 3+b3 clash; b9 on root                  |
+| 35   | min      | maj     | bVII   | b7 9 11       | 1 9 b3 11 5 b7     | .                                       |
+| 36   | min      | maj     | VII    | 7 b3 #11      | 1 b3 #11 5 7       | maj7 + #11 over min: exotic             |
+| 37   | min      | min     | i      | 1 b3 5        | 1 b3 5             | degenerate                              |
+| 38   | min      | min     | bii    | b9 3 #5       | 1 b9 b3 3 5 b13    | 3+b3 clash; b9 on root                  |
+| 39   | min      | min     | ii     | 9 11 13       | 1 9 b3 11 5 13     | .                                       |
+| 40   | min      | min     | biii   | b3 #11 b7     | 1 b3 #11 5 b7      | #11/5 clash: exotic                     |
+| 41   | min      | min     | iii    | 3 5 7         | 1 b3 3 5 7         | 3+b3 clash                              |
+| 42   | min      | min     | iv     | 11 #5 1       | 1 b3 11 5 b13      | .                                       |
+| 43   | min      | min     | #iv    | #11 13 b9     | 1 b9 b3 #11 5 13   | b9 on root                              |
+| 44   | min      | min     | v      | 5 b7 9        | 1 9 b3 5 b7        | .                                       |
+| 45   | min      | min     | bvi    | #5 7 b3       | 1 b3 5 b13 7       | b13 + maj7 over min: exotic             |
+| 46   | min      | min     | vi     | 13 1 3        | 1 b3 3 5 13        | 3+b3 clash                              |
+| 47   | min      | min     | bvii   | b7 b9 11      | 1 b9 b3 11 5 b7    | b9 on root                              |
+| 48   | min      | min     | vii    | 7 9 #11       | 1 9 b3 #11 5 7     | maj7 + #11 over min: exotic             |
+| 49   | dom7     | maj     | I      | 1 3 5         | 1 3 5 b7           | degenerate                              |
+| 50   | dom7     | maj     | bII    | b9 11 #5      | 1 b9 3 11 5 b13 b7 | .                                       |
+| 51   | dom7     | maj     | II     | 9 #11 13      | 1 9 3 #11 5 13 b7  | .                                       |
+| 52   | dom7     | maj     | bIII   | #9 5 b7       | 1 b3 3 5 b7        | .                                       |
+| 53   | dom7     | maj     | III    | 3 #5 7        | 1 3 5 b13 b7 7     | 7 vs b7                                 |
+| 54   | dom7     | maj     | IV     | 11 13 1       | 1 3 11 5 13 b7     | .                                       |
+| 55   | dom7     | maj     | #IV    | #11 b7 b9     | 1 b9 3 #11 5 b7    | .                                       |
+| 56   | dom7     | maj     | V      | 5 7 9         | 1 9 3 5 b7 7       | 7 vs b7                                 |
+| 57   | dom7     | maj     | bVI    | #5 1 #9       | 1 b3 3 5 b13 b7    | .                                       |
+| 58   | dom7     | maj     | VI     | 13 b9 3       | 1 b9 3 5 13 b7     | .                                       |
+| 59   | dom7     | maj     | bVII   | b7 9 11       | 1 9 3 11 5 b7      | .                                       |
+| 60   | dom7     | maj     | VII    | 7 #9 #11      | 1 b3 3 #11 5 b7 7  | 7 vs b7                                 |
+| 61   | dom7     | min     | i      | 1 #9 5        | 1 b3 3 5 b7        | .                                       |
+| 62   | dom7     | min     | bii    | b9 3 #5       | 1 b9 3 5 b13 b7    | .                                       |
+| 63   | dom7     | min     | ii     | 9 11 13       | 1 9 3 11 5 13 b7   | .                                       |
+| 64   | dom7     | min     | biii   | #9 #11 b7     | 1 b3 3 #11 5 b7    | .                                       |
+| 65   | dom7     | min     | iii    | 3 5 7         | 1 3 5 b7 7         | 7 vs b7                                 |
+| 66   | dom7     | min     | iv     | 11 #5 1       | 1 3 11 5 b13 b7    | .                                       |
+| 67   | dom7     | min     | #iv    | #11 13 b9     | 1 b9 3 #11 5 13 b7 | .                                       |
+| 68   | dom7     | min     | v      | 5 b7 9        | 1 9 3 5 b7         | .                                       |
+| 69   | dom7     | min     | bvi    | #5 7 #9       | 1 b3 3 5 b13 b7 7  | 7 vs b7                                 |
+| 70   | dom7     | min     | vi     | 13 1 3        | 1 3 5 13 b7        | .                                       |
+| 71   | dom7     | min     | bvii   | b7 b9 11      | 1 b9 3 11 5 b7     | .                                       |
+| 72   | dom7     | min     | vii    | 7 9 #11       | 1 9 3 #11 5 b7 7   | 7 vs b7                                 |
+
