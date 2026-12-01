@@ -321,7 +321,7 @@ Practice routines:
     pedal tone, typically the root of the key you are working in. If needed,
     alter the tuning of the low E or A strings to facilitate that.
 
-## Triad neighborhoods -- NEW
+## Triad neighborhoods
 
 Triads are useful not only as chords in their own right. They also supply a
 set of reference points from which to learn many other chord types. The
@@ -337,16 +337,13 @@ quality, a sus2.
     title "C major: lower the 3". One string set only; pick whichever
     reads best (default set 1).]
 
-Any voice of a triad can be moved this way, up or down, and each move lands
-on some chord quality, whether common or obscure. Two of those moves are
-especially useful because they lead to the most commonly played chords
-beyond basic major and minor: 7-chords of various flavors and the closely
-related 6-chords.
-
-To reach the `7` and `6` chord tones, we either lower the `1` or raise the
-`5`. Starting from a major triad, both paths pass through maj7, dom7, and
-maj6, giving two ways to play each — and the two paths visit those chords in
-opposite order.
+Any voice of a triad can be moved this way, up or down, and each move lands on
+some chord quality, common or obscure. Two moves are especially useful —
+lowering the `1` and raising the `5` — because they reach the `7` and `6`
+chord tones and thus the most commonly played chords beyond basic major and
+minor: 7-chords of various flavors and the closely related 6-chords. Starting
+from a major triad, both paths pass through maj7, dom7, and maj6, giving two
+ways to play each.
 
 | Move      | Frets | Root voice | 3rd voice | 5th voice | Chord  |
 | --------- | ----- | ---------- | --------- | --------- | ------ |
@@ -365,151 +362,55 @@ opposite order.
     diagrams for the major neighborhoods: lower the 1, raise the 5 (each a
     fretwork chords diagram, all string sets).]
 
-Starting from a minor triad, the situation is the same: two ways each to play
-min(maj7), min7, and min6.
+Starting from a minor triad, the situation is the analogous: two ways each to
+play min(maj7), min7, and min6.
 
-| Move     | Frets | Root voice | 3rd voice | 5th voice | Chord     |
-| ---------| ----- | ---------- | --------- | --------- | --------- |
-| Lower `1`| 0     | `1`        | `b3`      | `5`       | min       |
-| "        | 1     | `7`        | "         | "         | min(maj7) |
-| "        | 2     | `b7`       | "         | "         | min7      |
-| "        | 3     | `6`        | "         | "         | min6      |
-| ---------| ----- | -----------| ----------| ----------| --------- |
-| Raise `5`| 0     | `1`        | `b3`      | `5`       | min       |
-| "        | 1     | "          | "         | `#5`      | min(b6)   |
-| "        | 2     | "          | "         | `6`       | min6      |
-| "        | 3     | "          | "         | `b7`      | min7      |
-| "        | 4     | "          | "         | `7`       | min(maj7) |
+| Move      | Frets | Root voice | 3rd voice | 5th voice | Chord     |
+| --------- | ----- | ---------- | --------- | --------- | --------- |
+| Lower `1` | 0     | `1`        | `b3`      | `5`       | min       |
+| "         | 1     | `7`        | "         | "         | min(maj7) |
+| "         | 2     | `b7`       | "         | "         | min7      |
+| "         | 3     | `6`        | "         | "         | min6      |
+| --------- | ----- | -----------| ----------| ----------| --------- |
+| Raise `5` | 0     | `1`        | `b3`      | `5`       | min       |
+| "         | 1     | "          | "         | `#5`      | min(b6)   |
+| "         | 2     | "          | "         | `6`       | min6      |
+| "         | 3     | "          | "         | `b7`      | min7      |
+| "         | 4     | "          | "         | `7`       | min(maj7) |
 
     [links: same treatment as the major table. Reference page diagrams for
     the minor neighborhoods: lower the 1, raise the 5.]
 
-These paths are worth playing in order, one fret at a time. When you do, you
-hear the line clichés, some of the most familiar sounds in popular music: one
-voice moves chromatically while the rest of the chord holds still. Songs use
-them in all kinds of ways, more often in part than in whole: a line may cover
-only a few steps, skip one, or turn back on itself. Some examples, with the
-motion of the moving voice:
+Played in order, these paths are line clichés: one voice moving stepwise
+against an otherwise static chord. You will recognize them as some of the most
+familiar sounds in popular music. Songs use line clichés in various ways, more
+often in part than whole: a line may cover only a few steps, skip one, or turn
+back on itself. Some examples, with the motion of the moving voice:
 
   - "Something": major, `1 7 b7 6`.
   - "Danny Boy": major, `1 7 6`.
   - "My Funny Valentine": minor, `1 7 b7 6`.
   - James Bond theme: minor, `5 #5 6 #5`.
 
-Lowering the `3` and the 6/7 paths are only a sample. The Triads Reference
-Page lists the chord quality produced by every one-note move from a major or
-minor triad, with diagrams for each.
+The triad neighborhoods discussed above are just a start. Refer to the Triads
+Reference Page for the complete set: every chord tone of the major and minor
+triads, moved in both directions, shown as tables and fretboard diagrams.
 
     [link: reference page, neighborhoods section]
 
-Of the chords these neighborhoods produce, the dominant 7th deserves special
-attention, because it is so common — the workhorse of the blues, among much
-else. Like all of the 7-chords and 6-chords above, these three-string
-voicings are necessarily partial. The lower-`1` path drops the root, giving a
-rootless voicing (`3 5 b7`); the raise-`5` path drops the fifth, giving a
-shell voicing (`1 3 b7`). In the context of a song, those omissions are often
-of little consequence: a bass player or the surrounding harmony supplies the
-missing root, and the `5` is the least essential tone in most chords. The
-playability of these simple voicings — and the fact that you can find them
-all over the neck — tends to outweigh their lack of completeness.
+Among such neighboring chords, the dominant 7th deserves special attention,
+because it is common in many musical styles. Like all of the 7-chords and
+6-chords above, these three-string dom7 voicings are necessarily partial: they
+are either rootless (`3 5 b7`) or shell (`1 3 b7`). In many situations, the
+partial chords work fine because the musical context makes the chord's
+identity clear. The playability of these simple voicings — and the fact that
+you can find them all over the neck — tends to outweigh their lack of
+completeness.
 
     [diag: fretwork sets 3 5 b7, title "C7, rootless (3 5 b7), by string
     set"]
 
     [diag: fretwork sets 1 3 b7, title "C7, shell (1 3 b7), by string set"]
-
-## Triad neighborhoods
-
-STATUS:
-
-    - Done: the opening idea, the lower-`3` example, and the 6/7-chord paths
-      with the rootless/shell point. The three tables are in the new ditto
-      format, copied from the reference page.
-
-    - Not done: a stale sentence at `_drafts/triads.md:341` still points to
-      the deleted links table. That's where the pointer to the reference page
-      goes (item a). The line-cliché paragraph is still marked RAW MATERIAL
-      at `_drafts/triads.md:388`, and I drafted text for it earlier (item b).
-
-    - The agreed order is: idea → 6/7 paths → line clichés → pointer to
-      the reference page, ending on dom7 voicings.
-
-Learning triads is useful not just because the triads themselves are musically
-useful. They also supply a framework, or set of reference points, with which
-to build up your knowledge and fluency of many other chord types. The approach
-is based on a simple idea: learn a new chord in reference to a chord you
-already know.
-
-We have applied this idea already by noting that the minor triads are one-note
-variations of the major triads. That transformation occurred by lowering the
-`3` by one fret, but we do not have to stop there. Repeating the same
-transformation yields another useful chord quality, a sus2.
-
-| Move      | Frets | Root voice | 3rd voice | 5th voice | Chord |
-| --------- | ----- | ---------- | --------- | --------- | ----- |
-| Lower `3` | 0     | `1`        | `3`       | `5`       | maj   |
-| "         | 1     | "          | `b3`      | "         | min   |
-| "         | 2     | "          | `2`       | "         | sus2  |
-
-The example of lowering the `3` illustrates the method. See the following
-links to the Triads Reference Page for a full listing of the chord qualities
-that can be implied via one-note adjustments to a major or minor triad.
-
-Two of those transformations are especially useful because they generate some
-of the most commonly played chords beyond basic major and minor — namely,
-7-chords of various flavors and the nearby 6-chords.
-
-Since we are aiming to reach the `7` and `6` chord tones, the relevant
-transformations are lowering the `1` or raising the `5`. If we start from
-major triads, we can create two ways each to play maj7, dom7, and maj6. Note
-that these 3-string voicings of 7-chords and 6-chords are necessarily partial
-because they omit either the `1` (a rootless voicing) or the `5` (a shell
-voicing). In the context of a song, however, those omissions are often of little
-consequence. The playability of these simple voicings — and the fact that you
-can find them all over the neck — tends to outweigh their lack of
-completeness.
-
-| Move      | Frets | Root voice | 3rd voice | 5th voice | Chord  |
-| --------- | ----- | ---------- | --------- | --------- | ------ |
-| Lower `1` | 0     | `1`        | `3`       | `5`       | maj    |
-| "         | 1     | `7`        | "         | "         | maj7   |
-| "         | 2     | `b7`       | "         | "         | dom7   |
-| "         | 3     | `6`        | "         | "         | maj6   |
-| --------- | ----- | ---------- | --------- | --------- | ------ |
-| Raise `5` | 0     | `1`        | `3`       | `5`       | maj    |
-| "         | 1     | "          | "         | `#5`      | aug    |
-| "         | 2     | "          | "         | `6`       | maj6   |
-| "         | 3     | "          | "         | `b7`      | dom7   |
-| "         | 4     | "          | "         | `7`       | maj7   |
-
-If we start from minor triads, the situation is roughly the same: we end up
-with two voicings each for min6, min7, and min(maj7) chords.
-
-| Move     | Frets | Root voice | 3rd voice | 5th voice | Chord     |
-| ---------| ----- | ---------- | --------- | --------- | --------- |
-| Lower `1`| 0     | `1`        | `b3`      | `5`       | min       |
-| "        | 1     | `7`        | "         | "         | min(maj7) |
-| "        | 2     | `b7`       | "         | "         | min7      |
-| "        | 3     | `6`        | "         | "         | min6      |
-| ---------| ----- | -----------| ----------| ----------| --------- |
-| Raise `5`| 0     | `1`        | `b3`      | `5`       | min       |
-| "        | 1     | "          | "         | `#5`      | min(b6)   |
-| "        | 2     | "          | "         | `6`       | min6      |
-| "        | 3     | "          | "         | `b7`      | min7      |
-| "        | 4     | "          | "         | `7`       | min(maj7) |
-
-RAW MATERIAL:
-
-      The paths are worth following past the 7th chords. Played in order, fret by
-      fret, they produce some of the most familiar chord sequences in popular
-      music, the line clichés:
-
-      | Path            | Sequence                 |
-      | --------------- | ------------------------ |
-      | Major, lower 1  | C Cmaj7 C7 C6            |
-      | Major, raise 5  | C Caug C6 C7             |
-      | Minor, lower 1  | Am Am(maj7) Am7 Am6      |
-      | Minor, raise 5  | Am Am(b6) Am6 Am7        |
 
 ## Overlaying triads
 
