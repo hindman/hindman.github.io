@@ -33,6 +33,8 @@ excerpt: >
 
 Draft the essay.
 
+Capture this somewhere: tmp/img-cmp/fretwork-suite.sh
+
 Create the resource page for all of the triad diagrams.
 
 Create the other diagrams needed in the essay.
@@ -469,6 +471,9 @@ RAW MATERIAL:
             Triads and minor blues soloing
             https://www.youtube.com/watch?v=oWEF6DPevro
             @17:00
+
+            Low triads
+            https://www.youtube.com/watch?v=NVlo2kE5Ads
 
             Triads and slide guitar
             https://www.youtube.com/watch?v=pnLfSVxWNIE
