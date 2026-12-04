@@ -417,24 +417,53 @@ completeness.
 
 ## Overlaying triads
 
-Here the idea is to take basic triad (maj, min, dim, aug) and overlay it on
-top of some other harmony. This is "upper structure triads" -- a top covered a
-fair bit by others -- but extending in a more systematic approach. Two
-examples I like and use a lot: (A) over an A7 harmony, plan Em and F#m triads
-(ie, Vm and VIm over a I7); and (B) take a minor harmony and slide its own
-triad up 2 frets (ie, over Im play a IIm). There are many other examples. A
-systematic listing of the options, highlighting the useful ones I know about,
-could be interesting. TBD.
+- Concept: a triad played over a bass note; the base chord (maj, min, dom7)
+  is carried by the bass and context, even when the triad omits its tones.
+  A guitarist's setting, unlike the piano's shell-plus-triad.
 
-Overlay families:
+- Relation to upper-structure triads: jazz teaching is dom7-centric and
+  mostly altered/outside. Our scope: static harmonies, inside colors, all
+  three base chords.
 
-    The listed values correspond to overlay Root (not ID).
+- The universe: 3 bases x 4 qualities x 12 roots = 144 combos. Full tables on
+  the reference page; most combos aren't useful.
 
-    Section | Stable  | Spicy
-    --------------------------
-    maj-min | 2 3 6   | 7
-    min-min | (1) 2 5 | .
-    dom-min | 2 5 6   | 1
+- Criterion we settled on: the overlay embellishes the base chord without
+  changing it, whether held or in passing. Rules are on the ref page; a few
+  calls were made by ear.
+
+- What drives the verdicts:
+    - Half step above a chord tone (b9, b13, 11 over 3) clashes; the same
+      notes inverted (4 below 3) are fine.
+    - The 11 displaces the 3: alone it's sus; with the root it's IV; with
+      the 7 it's the base chord's own V7.
+    - An overlay that spells a familiar chord of the key becomes a chord
+      change, not a color (IV over I; bIII, bVII, V over minor).
+
+- Main finding: minor triads are the best overlays. Major triads tend to
+  take over and sound like a new chord; minor triads blend in as color.
+
+- Families: the mode's minor triads over the bass.
+    - maj: ii iii vi (Ionian), plus vii as a Lydian spice.
+    - dom7: ii v vi (Mixolydian), plus i (7#9) as spice.
+    - min: (i) ii v (Dorian).
+  iii and v trade places between maj and dom7, because of the 7th.
+
+- Motivating examples: Vm and VIm over I7 (blues arranging); IIm over Im.
+
+- Learning method: learn each family as a batch of nearby shapes around a
+  known bass root; members are often 1-2 fret slides apart. Diagram: dom-min
+  on string set 1; link to the ref page for every family and set.
+
+- Worth a mention (major-triad singles): V over maj = maj9; II over maj =
+  Lydian; II and bIII over dom7, one fret apart (13#11, 7#9).
+
+- Caveats: verdicts depend on voicing, timing (held vs passing), and song
+  (7#9 as home chord in Purple Haze vs. an outside color in a blues).
+
+- Payoff: the useful space is small (about 25 of 144), and much of it is
+  moves experienced players already know. The value is a shortcut: a few
+  triads you already know give each base chord a palette of colors.
 
 ## Musical applications
 
