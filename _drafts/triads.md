@@ -275,10 +275,13 @@ Organize the practicing into stages:
     variations of the major shapes.
 
   - Diminished triads. Repeat again for diminished triads, this time as
-    one-note variations of minor shapes.
+    one-note variations of minor shapes. [Also helpful: start from major
+    shape and lower everything except the `1`; helps you learn dim triads
+    and focus attention on roots at same time; also keeps maj triads
+    as the reference point across the board.]
 
-  - Augmented triads. Learn them last; they are less common, and there is only
-    one shape per string set.
+  - Augmented triads. Learn them last, as one-note variations of major triads.
+    They are less common, and there is only one shape per string set.
 
 Learn more than just the chord shapes:
 
@@ -414,22 +417,24 @@ completeness.
 
 ## Overlaying triads
 
-7. More chords: overlaying triads. Here the idea is to take basic triad (maj,
-   min, dim, aug) and overlay it on top of some other harmony. This
-   is "upper structure triads" -- a top covered a fair bit by others --
-   but extending in a more systematic approach. Two examples I like
-   and use a lot: (A) over an A7 harmony, plan Em and F#m triads (ie,
-   Vm and VIm over a I7); and (B) take a minor harmony and slide its
-   own triad up 2 frets (ie, over Im play a IIm). There are many other
-   examples. A systematic listing of the options, highlighting the
-   useful ones I know about, could be interesting. TBD.
+Here the idea is to take basic triad (maj, min, dim, aug) and overlay it on
+top of some other harmony. This is "upper structure triads" -- a top covered a
+fair bit by others -- but extending in a more systematic approach. Two
+examples I like and use a lot: (A) over an A7 harmony, plan Em and F#m triads
+(ie, Vm and VIm over a I7); and (B) take a minor harmony and slide its own
+triad up 2 frets (ie, over Im play a IIm). There are many other examples. A
+systematic listing of the options, highlighting the useful ones I know about,
+could be interesting. TBD.
 
-        Same-notes observations moved from the neighbor tables (over C, Am):
+Overlay families:
 
-          - From C: 7 3 5 = Em; b7 3 5 = Edim; b9 3 5 = C#dim (rootless A7);
-            1 3 6 = Am.
-          - From Am: 7 b3 5 = Caug; b7 b3 5 = C; 6 b3 5 = F#dim;
-            1 b3 #5 = F; 1 b3 6 = F#dim; b9 b3 5 = C7 (no 5).
+    The listed values correspond to overlay Root (not ID).
+
+    Section | Stable  | Spicy
+    --------------------------
+    maj-min | 2 3 6   | 7
+    min-min | (1) 2 5 | .
+    dom-min | 2 5 6   | 1
 
 ## Musical applications
 
@@ -509,226 +514,4 @@ play, versatile (all major triads, not just specific grips), and exhaustive
 (covering the full neck). If you have ever used an old-school guitar chord
 book, you realize how misconceived and impotent they were relative to teaching
 a beginner about triads.
-
-# Overlay universe
-
-Working criteria. The backbone is the harmony in force: the bass plays its
-root, and context carries the rest, even when the voicing omits its tones. An
-overlay earns a note in the keep column if it embellishes the backbone without
-changing it:
-
-- It stays in the backbone's chord family. Major: 6, maj7, 9, Lydian #11.
-  Minor: m6, m7, m9, m11, m(maj7). Dominant: a static, unaltered dom7 (blues
-  I/IV/V, funk or Mixolydian vamp), with 9, 13, sus, and Lydian dominant #11;
-  the #9 Hendrix chord is admitted as a special case. Functional, altered V
-  chords are out of scope.
-
-- It can be sustained, or used as a passing move (e.g., sus).
-
-- It does not imply a chord change (IV over I is just the IV chord) or
-  transform the backbone into another family (b7 over maj turns it dominant).
-
-- Rule of thumb: overlays carrying the backbone's key tones (3; b7 for dom7)
-  hold it in place; overlays carrying tones that contradict them (11 vs 3, 7
-  vs b7, 3 vs b3) tend to take over.
-
-The table lists all 144 combinations; the keep column notes only keepers.
-
-REVIEW:
-
-    I checked every row against the stated policy, which lists the tones
-    admitted for each backbone family. All the kept rows pass. Thirteen rows
-    pass on paper but aren't kept. Seven of those are explained by our stated
-    rules:
-
-    - Degenerate: 1, 61, 97, and 125 (C#dim/A7, which is just A7's own tones).
-    - Chord change to IV: 6, 54, 102.
-
-    The other six are real inconsistencies:
-
-    1. Id 15 vs id 111. Both are the same overlay (Bm over A: 9 11 13). We
-       excluded it over maj because you heard a change to ii, but kept it over
-       dom7 as 13sus4. The criteria's passing-sus clause would admit 15.
-       Either the b7 really makes 111 sound like a sus dominant (untested by
-       ear), or one of the two verdicts should flip.
-
-    2. Ids 36 and 84 (G#dim over A: 7 9 11). I excluded 84 as a rootless E7,
-       meaning it implies V over a tonic pedal. But that's the reasoning we
-       rejected for id 8: the bass isn't in the triad, so the overlay can't be
-       heard as an inversion. On paper, 36 is maj9 with sus4 and 84 is m(maj9)
-       with 11. Both need an ear test or a stated reason to exclude.
-
-    3. Ids 112, 121, 124 (#9 combined with #11). I excluded 112 for "stacking
-       two special cases," which isn't a stated rule. Meanwhile 130 (#9 plus
-       13) and 135 (9 plus #11) are kept. Either admit all three, or state a
-       rule that #9 and #11 don't combine. 121 and 124 are the more outside
-       pair, the diminished-scale sound.
-
-    Two smaller points:
-
-    - Labels: ids 127 and 135/139/143 are dom7 rows but are labeled "Lydian."
-      Id 99 says "Lydian dominant." Should the labels match?
-
-    - A policy question, not an inconsistency: the major family admits Lydian
-      #11, and the minor family admits the Dorian 13. But the minor family
-      doesn't admit the Aeolian b6, which is why id 57 (F/Am = Am(b6)) is out.
-
-
-| back | qual | degree | tones     | id  | keep                     |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| maj  | maj  | 1      | 1 3 5     | 1   | .                        |
-| "    | "    | b2     | b9 11 #5  | 2   | .                        |
-| "    | "    | 2      | 9 #11 13  | 3   | Lydian; bright, floating |
-| "    | "    | b3     | #9 5 b7   | 4   | .                        |
-| "    | "    | 3      | 3 #5 7    | 5   | .                        |
-| "    | "    | 4      | 11 13 1   | 6   | .                        |
-| "    | "    | b5     | #11 b7 b9 | 7   | .                        |
-| "    | "    | 5      | 5 7 9     | 8   | maj9                     |
-| "    | "    | b6     | #5 1 #9   | 9   | .                        |
-| "    | "    | 6      | 13 b9 3   | 10  | .                        |
-| "    | "    | b7     | b7 9 11   | 11  | .                        |
-| "    | "    | 7      | 7 #9 #11  | 12  | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| maj  | min  | 1      | 1 #9 5    | 13  | .                        |
-| "    | "    | b2     | b9 3 #5   | 14  | .                        |
-| "    | "    | 2      | 9 11 13   | 15  | .                        |
-| "    | "    | b3     | #9 #11 b7 | 16  | .                        |
-| "    | "    | 3      | 3 5 7     | 17  | maj7                     |
-| "    | "    | 4      | 11 #5 1   | 18  | .                        |
-| "    | "    | b5     | #11 13 b9 | 19  | .                        |
-| "    | "    | 5      | 5 b7 9    | 20  | .                        |
-| "    | "    | b6     | #5 7 #9   | 21  | .                        |
-| "    | "    | 6      | 13 1 3    | 22  | 6                        |
-| "    | "    | b7     | b7 b9 11  | 23  | .                        |
-| "    | "    | 7      | 7 9 #11   | 24  | maj9#11; Lydian          |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| maj  | dim  | 1      | 1 #9 #11  | 25  | .                        |
-| "    | "    | b2     | b9 3 5    | 26  | .                        |
-| "    | "    | 2      | 9 11 #5   | 27  | .                        |
-| "    | "    | b3     | #9 #11 13 | 28  | .                        |
-| "    | "    | 3      | 3 5 b7    | 29  | .                        |
-| "    | "    | 4      | 11 #5 7   | 30  | .                        |
-| "    | "    | b5     | #11 13 1  | 31  | Lydian                   |
-| "    | "    | 5      | 5 b7 b9   | 32  | .                        |
-| "    | "    | b6     | #5 7 9    | 33  | .                        |
-| "    | "    | 6      | 13 1 #9   | 34  | .                        |
-| "    | "    | b7     | b7 b9 3   | 35  | .                        |
-| "    | "    | 7      | 7 9 11    | 36  | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| maj  | aug  | 1      | 1 3 #5    | 37  | .                        |
-| "    | "    | b2     | b9 11 13  | 38  | .                        |
-| "    | "    | 2      | 9 #11 b7  | 39  | .                        |
-| "    | "    | b3     | #9 5 7    | 40  | .                        |
-| "    | "    | 3      | 3 #5 1    | 41  | .                        |
-| "    | "    | 4      | 11 13 b9  | 42  | .                        |
-| "    | "    | b5     | #11 b7 9  | 43  | .                        |
-| "    | "    | 5      | 5 7 #9    | 44  | .                        |
-| "    | "    | b6     | #5 1 3    | 45  | .                        |
-| "    | "    | 6      | 13 b9 11  | 46  | .                        |
-| "    | "    | b7     | b7 9 #11  | 47  | .                        |
-| "    | "    | 7      | 7 #9 5    | 48  | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| min  | maj  | 1      | 1 3 5     | 49  | .                        |
-| "    | "    | b2     | b9 11 #5  | 50  | .                        |
-| "    | "    | 2      | 9 #11 13  | 51  | .                        |
-| "    | "    | b3     | b3 5 b7   | 52  | m7                       |
-| "    | "    | 3      | 3 #5 7    | 53  | .                        |
-| "    | "    | 4      | 11 13 1   | 54  | .                        |
-| "    | "    | b5     | #11 b7 b9 | 55  | .                        |
-| "    | "    | 5      | 5 7 9     | 56  | m(maj9); dark            |
-| "    | "    | b6     | #5 1 b3   | 57  | .                        |
-| "    | "    | 6      | 13 b9 3   | 58  | .                        |
-| "    | "    | b7     | b7 9 11   | 59  | m11                      |
-| "    | "    | 7      | 7 b3 #11  | 60  | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| min  | min  | 1      | 1 b3 5    | 61  | .                        |
-| "    | "    | b2     | b9 3 #5   | 62  | .                        |
-| "    | "    | 2      | 9 11 13   | 63  | m13; Dorian              |
-| "    | "    | b3     | b3 #11 b7 | 64  | .                        |
-| "    | "    | 3      | 3 5 7     | 65  | .                        |
-| "    | "    | 4      | 11 #5 1   | 66  | .                        |
-| "    | "    | b5     | #11 13 b9 | 67  | .                        |
-| "    | "    | 5      | 5 b7 9    | 68  | m9                       |
-| "    | "    | b6     | #5 7 b3   | 69  | .                        |
-| "    | "    | 6      | 13 1 3    | 70  | .                        |
-| "    | "    | b7     | b7 b9 11  | 71  | .                        |
-| "    | "    | 7      | 7 9 #11   | 72  | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| min  | dim  | 1      | 1 b3 #11  | 73  | .                        |
-| "    | "    | b2     | b9 3 5    | 74  | .                        |
-| "    | "    | 2      | 9 11 #5   | 75  | .                        |
-| "    | "    | b3     | b3 #11 13 | 76  | .                        |
-| "    | "    | 3      | 3 5 b7    | 77  | .                        |
-| "    | "    | 4      | 11 #5 7   | 78  | .                        |
-| "    | "    | b5     | #11 13 1  | 79  | .                        |
-| "    | "    | 5      | 5 b7 b9   | 80  | .                        |
-| "    | "    | b6     | #5 7 9    | 81  | .                        |
-| "    | "    | 6      | 13 1 b3   | 82  | m6                       |
-| "    | "    | b7     | b7 b9 3   | 83  | .                        |
-| "    | "    | 7      | 7 9 11    | 84  | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| min  | aug  | 1      | 1 3 #5    | 85  | .                        |
-| "    | "    | b2     | b9 11 13  | 86  | .                        |
-| "    | "    | 2      | 9 #11 b7  | 87  | .                        |
-| "    | "    | b3     | b3 5 7    | 88  | m(maj7)                  |
-| "    | "    | 3      | 3 #5 1    | 89  | .                        |
-| "    | "    | 4      | 11 13 b9  | 90  | .                        |
-| "    | "    | b5     | #11 b7 9  | 91  | .                        |
-| "    | "    | 5      | 5 7 b3    | 92  | m(maj7)                  |
-| "    | "    | b6     | #5 1 3    | 93  | .                        |
-| "    | "    | 6      | 13 b9 11  | 94  | .                        |
-| "    | "    | b7     | b7 9 #11  | 95  | .                        |
-| "    | "    | 7      | 7 b3 5    | 96  | m(maj7)                  |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| dom7 | maj  | 1      | 1 3 5     | 97  | .                        |
-| "    | "    | b2     | b9 11 #5  | 98  | .                        |
-| "    | "    | 2      | 9 #11 13  | 99  | 13#11; Lydian dominant   |
-| "    | "    | b3     | #9 5 b7   | 100 | 7#9; Hendrix             |
-| "    | "    | 3      | 3 #5 7    | 101 | .                        |
-| "    | "    | 4      | 11 13 1   | 102 | .                        |
-| "    | "    | b5     | #11 b7 b9 | 103 | .                        |
-| "    | "    | 5      | 5 7 9     | 104 | .                        |
-| "    | "    | b6     | #5 1 #9   | 105 | .                        |
-| "    | "    | 6      | 13 b9 3   | 106 | .                        |
-| "    | "    | b7     | b7 9 11   | 107 | 9sus4                    |
-| "    | "    | 7      | 7 #9 #11  | 108 | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| dom7 | min  | 1      | 1 #9 5    | 109 | 7#9; Hendrix             |
-| "    | "    | b2     | b9 3 #5   | 110 | .                        |
-| "    | "    | 2      | 9 11 13   | 111 | 13sus4                   |
-| "    | "    | b3     | #9 #11 b7 | 112 | .                        |
-| "    | "    | 3      | 3 5 7     | 113 | .                        |
-| "    | "    | 4      | 11 #5 1   | 114 | .                        |
-| "    | "    | b5     | #11 13 b9 | 115 | .                        |
-| "    | "    | 5      | 5 b7 9    | 116 | 9                        |
-| "    | "    | b6     | #5 7 #9   | 117 | .                        |
-| "    | "    | 6      | 13 1 3    | 118 | 13                       |
-| "    | "    | b7     | b7 b9 11  | 119 | .                        |
-| "    | "    | 7      | 7 9 #11   | 120 | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| dom7 | dim  | 1      | 1 #9 #11  | 121 | .                        |
-| "    | "    | b2     | b9 3 5    | 122 | .                        |
-| "    | "    | 2      | 9 11 #5   | 123 | .                        |
-| "    | "    | b3     | #9 #11 13 | 124 | .                        |
-| "    | "    | 3      | 3 5 b7    | 125 | .                        |
-| "    | "    | 4      | 11 #5 7   | 126 | .                        |
-| "    | "    | b5     | #11 13 1  | 127 | Lydian                   |
-| "    | "    | 5      | 5 b7 b9   | 128 | .                        |
-| "    | "    | b6     | #5 7 9    | 129 | .                        |
-| "    | "    | 6      | 13 1 #9   | 130 | Hendrix                  |
-| "    | "    | b7     | b7 b9 3   | 131 | .                        |
-| "    | "    | 7      | 7 9 11    | 132 | .                        |
-| ---- | ---- | ------ | --------- | --- | ------------------------ |
-| dom7 | aug  | 1      | 1 3 #5    | 133 | .                        |
-| "    | "    | b2     | b9 11 13  | 134 | .                        |
-| "    | "    | 2      | 9 #11 b7  | 135 | Lydian                   |
-| "    | "    | b3     | #9 5 7    | 136 | .                        |
-| "    | "    | 3      | 3 #5 1    | 137 | .                        |
-| "    | "    | 4      | 11 13 b9  | 138 | .                        |
-| "    | "    | b5     | #11 b7 9  | 139 | Lydian                   |
-| "    | "    | 5      | 5 7 #9    | 140 | .                        |
-| "    | "    | b6     | #5 1 3    | 141 | .                        |
-| "    | "    | 6      | 13 b9 11  | 142 | .                        |
-| "    | "    | b7     | b7 9 #11  | 143 | Lydian                   |
-| "    | "    | 7      | 7 #9 5    | 144 | .                        |
 
