@@ -425,7 +425,7 @@ punchy voicing of the dominant 7th.
     [diag: fretwork sets 1 5 b7, title "C7, power b7 (1 5 b7), by string
     set"]
 
-## Overlaying triads -- A
+## Overlaying triads -- previous draft A
 
 Triads can also be played on top of other chords. The setting is a familiar
 one for guitarists: a bass note holds down the root (from the bass player or
@@ -519,8 +519,7 @@ about 25 of the 144 combinations — and much of it consists of moves that
 experienced players already know. But organized this way, a handful of triads
 you already know become a palette of colors for each base chord.
 
-
-## Overlaying triads -- B
+## Overlaying triads -- previous draft B
 
 The previous section changed a triad's notes to reach a new chord. This one
 leaves the triad alone and changes what sits underneath it. Play an Em triad
@@ -622,65 +621,109 @@ need new grips to play a 9, 13, maj7, or min6/9 chord. A few triads you
 already know, placed over the right bass note, give each base chord a palette
 of colors.
 
-## Overlaying triads -- C
+## Overlaying triads
 
-The neighborhoods in the previous section changed a triad's notes to reach
-other chords. This section keeps the triad intact and changes what sits
-underneath it.
+The neighborhoods in the previous section reached new chords by moving one
+note of a triad. Overlays reach them another way. Music is always played in a
+harmonic context: the chord of the moment, established by the bass, the band,
+or the song. Play an ordinary triad (major, minor, diminished, or augmented)
+in that context, and the listener can hear its notes relative to the
+prevailing harmony — creating, or at least implying, a variant of the
+underlying chord.
 
-Start with a blues in A, sitting on the I chord, A7. Play the open A string,
-then strum the top three strings open: that is an Em triad. Now barre the
-same three strings at the 2nd fret: an F#m triad. Rock back and forth between
-the two while the A rings underneath.
+To illustrate, consider a blues sitting on a I chord of A7. The base chord is
+a dom7. Within that context, a first-inversion Em triad consists of the open
+strings on the first string set: `G`, `B`, `E`. Relative to the A7, those
+notes are `b7`, `9`, and `5`, implying an A9. Slide the same shape up two
+frets for an F#m triad, which has `1`, `3`, `13` and implies either an A13 or
+an A6 (the former if `b7` is active at the moment).
 
     [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1
-    --nfrets 5, title "Em and F#m over A7". Needs fretwork fix: for
+    --nfrets 5, title "Em and F#m over A7". Needs fretwork change: for
     overlays, --invs should select the overlay triad's own inversion.]
 
-Neither shape sounds like a minor chord here. Against the A in the bass, the
-notes of Em (E G B) are heard as the `5`, `b7`, and `9` of A, and the result
-sounds like an A9. The notes of F#m (F# A C#) are the `13`, `1`, and `3`, and
-the result sounds like an A13. Moving between the two is a staple of blues
-rhythm guitar.
-
-That is the whole idea of an overlay. I will call the A7 the base chord: the
-harmony of the moment, carried by the bass note and the song. The triad on
-top is the overlay. The overlay need not contain the base chord's essential
-tones (Em has neither the root nor the 3rd of A7), because the listener
-already knows what the harmony is. That is the guitarist's usual situation,
-whether the bass comes from a bass player, from an open string, or simply
-from what the song established a moment ago.
-
-Now recall the inversion process from earlier. If Em and F#m work over A7, so
-does every inversion of them, because an inversion only reorders the same
-three notes. On string set `3-2-1`, that gives an Em/F#m pair at each of three
-positions up the neck, and in every pair the two triads are the same shape,
-two frets apart.
+Now recall the inversion process from earlier. If first-inversion Em and F#m
+work over A7, so do the other inversions. Because each pair of chords is
+two frets apart, they are easy to learn together and very practical to use
+in various combinations to spice up and add movement to an A7 harmony.
 
     [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1, title "Em and
     F#m over A7, string set 3-2-1"]
 
-The inversions are not just more of the same. Each one puts a different note
-on top, and the top note is what the ear follows as melody. Moving from Em to
-F#m, the top note goes from `5` to `13` at the open position, from `b7` to `1`
-around the 5th fret, and from `9` to `3` around the 9th fret. Same chords,
-three different melodic gestures.
+    [footnote: credit David Hamburger with teaching me this useful blues move.
+    That example played a big part in pushing me to think about this topic
+    more systematically.]
 
-There is more. Two other minor triads also work over A7, and they too sit two
-frets apart: Bm and Am. In the first-inversion shape we started with, Bm is a
-barre at the 7th fret and Am a barre at the 5th. The whole group, in that one
-shape, is a barre at frets 0, 2, 5, and 7.
-
-Bm (B D F#) supplies the `9`, `11`, and `13`. Its D displaces the C# of the
-A7, so the chord sounds suspended (A13sus4), with a pull back toward the `3`
-that F#m readily supplies. Am (A C E) is spicier. Its C rubs against the C#
-of the A7, producing the `#9` of the "Hendrix chord," A7#9. It can sound
-great, but use it with judgment: in passing, or in songs that embrace that
-edgier sound.
+Two other minor triads also work over A7 — Am and Bm, two frets apart. These
+chords push the tensions bit farther and require judicious use: Bm has `9`,
+`11`, and `13`, which can imply A13sus4; and Am simply adds `#9`, for an A7#9.
 
     [links: reference page, minor triads over a dom7 chord, all string sets]
 
 ## Overlaying triads -- NOTES
+
+Framing decisions:
+
+- Mechanism: we play music in a harmonic context (the base chord) and layer
+  ordinary triads (maj, min, dim, aug) into it to form or imply chord
+  variants. The overlay need not be in the upper voices, and nothing is
+  static while something else moves.
+
+- Naming: labels name the harmony the context implies (consistent with the
+  ref page spelling policy), but acknowledge real ambiguity where it matters
+  (F#m over A7: A13 if the b7 is active, otherwise A6).
+
+- Concreteness: introduce via a specific key (A) and specific shapes. Use
+  note-name triads (Em, F#m), chord tones in backticks, no Roman numerals.
+
+- Scope: the essay focuses on minor triads over a dom7. Everything else
+  (other families, other triad qualities, major-triad singles) gets a
+  high-level mention plus links to the ref page. Rules for the verdicts live
+  only on the ref page; the essay gives the gist of the effort.
+
+Section plan:
+
+1. Opener: the overlay concept. Drafted.
+
+2. Hook, phase 1: first-inversion Em (xxx000) and F#m (xxx222) over A7;
+   A9 and A13/A6. Drafted. Diagram needs the fretwork --invs fix.
+
+3. Hook, phase 2: every inversion works; Em/F#m pairs two frets apart on
+   string set 3-2-1. Drafted. Footnote crediting David Hamburger.
+
+4. Hook, phase 3: Am and Bm also work over A7 (7#9, 13sus4), with more
+   tension and needing judgment. Drafted. Ends with a link to the ref page
+   necks for the dom-min family (every string set). Tables not offered yet.
+
+5. Why minor triads are effective overlays. Placed before item 6 so the
+   other families read as a pattern, not a list. Content: TBD.
+
+6. Guide to the full reference material. Give the reader only what is
+   needed to understand the links; delegate details to the ref page text.
+   - Dimensions: base chord x overlay quality x overlay root = 144
+     combinations.
+   - Notation: the tables give the overlay root relative to the base
+     chord's root (`2`, `b3`, etc.). The essay has used note names so far,
+     so this notation must be introduced here.
+   - What each resource holds: family necks (each family, every string
+     set) vs tables (every combination, with notable ones marked).
+   - Rules: one hand-wave sentence only. Each combination was checked
+     against a test (colors the base chord without changing it), a few
+     calls were made by ear, and verdicts depend on voicing, held vs
+     passing, and the song.
+
+No closing paragraph unless something emerges that is not a recap. The
+next section (Musical applications) carries the reader forward.
+
+Housekeeping:
+
+- Delete previous drafts A and B and the OLD NOTES when no longer needed.
+- fretwork: for overlays, --invs should select the overlay triad's own
+  inversion.
+- Ref page: create the family necks (dom-min first; then maj-min, min-min)
+  under the empty headings in the Overlay families section.
+
+## Overlaying triads -- OLD NOTES
 
 - Concept: a triad played over a bass note; the base chord (maj, min, dom7)
   is carried by the bass and context, even when the triad omits its tones.
