@@ -403,17 +403,27 @@ triads, moved in both directions, shown as tables and fretboard diagrams.
 
 Among such neighboring chords, the dominant 7th deserves special attention,
 because it is common in many musical styles. Like all of the 7-chords and
-6-chords above, these three-string dom7 voicings are necessarily partial: they
-are either rootless (`3 5 b7`) or shell (`1 3 b7`). In many situations, the
-partial chords work fine because the musical context makes the chord's
-identity clear. The playability of these simple voicings — and the fact that
-you can find them all over the neck — tends to outweigh their lack of
-completeness.
+6-chords above, these three-string dom7 voicings are necessarily partial. The
+moves above give two kinds: rootless (`3 5 b7`) and shell (`1 3 b7`). In many
+situations, the partial chords work fine because the musical context makes
+the chord's identity clear. The playability of these simple voicings — and
+the fact that you can find them all over the neck — tends to outweigh their
+lack of completeness.
 
     [diag: fretwork sets 3 5 b7, title "C7, rootless (3 5 b7), by string
     set"]
 
     [diag: fretwork sets 1 3 b7, title "C7, shell (1 3 b7), by string set"]
+
+A third kind comes from moving two voices at once: raise both the `3` and
+the `5` of a major triad by three frets, and `1 3 5` becomes `1 5 b7`. The
+result is a power chord with a `b7` on top. With no 3rd, it does not commit
+to major or minor, which is exactly why it suits the blues, where that line
+is often blurred. On the lower string sets especially, it is a strong,
+punchy voicing of the dominant 7th.
+
+    [diag: fretwork sets 1 5 b7, title "C7, power b7 (1 5 b7), by string
+    set"]
 
 ## Overlaying triads -- A
 
