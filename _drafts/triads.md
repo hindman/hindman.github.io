@@ -425,202 +425,6 @@ punchy voicing of the dominant 7th.
     [diag: fretwork sets 1 5 b7, title "C7, power b7 (1 5 b7), by string
     set"]
 
-## Overlaying triads -- previous draft A
-
-Triads can also be played on top of other chords. The setting is a familiar
-one for guitarists: a bass note holds down the root (from the bass player or
-your own thumb), the band and the song establish the chord, and you play a
-triad above it. The triad need not contain the base chord's tones, because
-the listener already knows what the chord is. A pianist might do something
-similar with a shell voicing in the left hand and a triad in the right. The
-guitarist usually has only the bass note underneath, so context does more of
-the work.
-
-Two examples show the idea. Over an A7 in a blues, Em and F#m triads (the v
-and vi minor triads, relative to the bass) are staple arranging moves: they
-make the chord sound like A9 and A13 and give a static chord some motion.
-Over an Am vamp, a Bm triad (ii over i) produces a lush min6/9.
-
-Jazz players will recognize this as upper-structure triads. That tradition is
-mostly about dominant 7 chords and altered, outside sounds — tension headed
-somewhere. Our scope is different: static harmonies, inside colors, and three
-base chords (major, minor, and dominant 7).
-
-The universe is small enough to enumerate: 3 base chords, 4 triad qualities,
-12 triad roots, for 144 combinations. The Triads Reference Page lists them all,
-and most are not useful. The test we applied is whether an overlay embellishes
-the base chord without changing it: the result should still sound like the
-same chord, enriched, whether you hold it or pass through it. The full rules
-are on the reference page, and a few calls were made by ear, but three ideas
-drive most of the verdicts:
-
-  - Half steps above chord tones clash. A `b9` over the root, a `b13` over
-    the 5th, or an `11` over the 3rd forms a minor 9th, the harshest
-    interval in tonal harmony. Invert the pair — the 4th voiced below the
-    3rd — and it becomes a major 7th, which is fine.
-
-  - The `11` displaces the `3`. Without the 3rd present, the chord becomes a
-    sus. With the root, the overlay sounds like the IV chord (D/A over A).
-    With the 7th, it contains the tritone of the base chord's own V7, and the
-    chord sounds like it wants to resolve somewhere else.
-
-  - Familiar chords become chord changes. An overlay that spells one of the
-    key's familiar chords is heard as a change of harmony, not a color: IV
-    over a major chord, or bIII, bVII, or V over a minor chord.
-
-    [link: reference page, overlays section]
-
-The main finding concerns triad quality: minor triads make the best overlays.
-Major triads tend to take over and sound like a new chord. Minor triads blend
-in, and the base chord simply sounds richer.
-
-The useful minor triads fall into a family for each base chord: the minor
-triads of the matching mode, played over the bass. Roman numerals give the
-overlay's root relative to the bass, and the examples use A as the bass note.
-
-| Base chord | Mode       | Minor triads | Over A           | Spice           |
-| ---------- | ---------- | ------------ | ---------------- | --------------- |
-| Major      | Ionian     | ii iii vi    | Bm C#m F#m       | vii (G#m)       |
-| Dominant 7 | Mixolydian | ii v vi      | Bm Em F#m        | i (Am)          |
-| Minor      | Dorian     | (i) ii v     | (Am) Bm Em       | .               |
-
-Over a major chord, the family yields 6/9sus4 (ii), maj7 (iii), and maj6
-(vi), with vii adding a Lydian maj9#11. Over a dominant 7, it yields 13sus4
-(ii), 9 (v), and 13 (vi), with i producing the 7#9. Over a minor chord, ii
-gives min6/9 and v gives min9; the i in parentheses is the base chord's own
-triad, the home shape the others slide from. Notice that iii and v trade
-places between the major and dominant families. The difference is the 7th:
-the minor iii triad contains the major 7th, which suits a major chord but not
-a dominant one, while the minor v triad contains the `b7`, which works the
-opposite way.
-
-The practical way to learn a family is as a batch of nearby shapes around a
-bass root you already know. The members are often only one or two frets
-apart, so moving among them is a matter of small slides on one string set.
-
-    [diag: fretwork overlays 5 6 1 2 --sets 1, title "Minor triads over A7,
-    string set 3-2-1"]
-
-    [links: reference page, overlay families (all three families, all
-    string sets)]
-
-A few major-triad overlays are worth knowing as singles. Over a major chord,
-the V triad gives a maj9 and the II triad gives a bright Lydian sound
-(6/9#11). Over a dominant 7, the II and bIII triads sit one fret apart and
-produce 13#11 and 7#9.
-
-All of these verdicts come with caveats. Whether an overlay works depends on
-the voicing, on timing (a color that is too strong to hold can work fine in
-passing), and on the song. The 7#9 is the home chord of "Purple Haze" but an
-outside color in many blues contexts.
-
-The payoff is less a discovery than a shortcut. The useful space is small —
-about 25 of the 144 combinations — and much of it consists of moves that
-experienced players already know. But organized this way, a handful of triads
-you already know become a palette of colors for each base chord.
-
-## Overlaying triads -- previous draft B
-
-The previous section changed a triad's notes to reach a new chord. This one
-leaves the triad alone and changes what sits underneath it. Play an Em triad
-while the bass holds an A, at a point in a song where the harmony is A7. The
-result is neither an Em chord nor a clash. Against the A, the triad's notes
-are heard as `5 b7 9`, and the whole thing sounds like an A9. I will call the
-chord established by the bass and the musical context the base chord, and the
-triad played on top of it an overlay.
-
-Notice what that Em triad lacks: the `1` and `3` of the A7 it is coloring. A
-pianist can hold a chord's essential tones in the left hand and put a triad on
-top with the right. A guitarist playing a three-string triad usually cannot,
-so the base chord has to come from somewhere else: a bass player, your own
-thumb on an open string, or simply what the listener has just heard. That
-turns out to be enough.
-
-Jazz teaching covers related ground under the name upper-structure triads, but
-its attention goes mostly to dominant chords on their way to resolving and to
-the altered, outside sounds that suit them. My scope is tamer and, I think,
-more broadly useful: static harmony (a chord that lasts a bar or more, like
-the I chord of a blues or a one-chord vamp), inside colors, and three base
-chords: major, minor, and dominant 7.
-
-Even that scope is a large space: three base chords, four triad qualities, and
-twelve possible roots make 144 combinations. The Triads Reference Page lists
-them all, with a verdict on each. The test is whether the overlay embellishes
-the base chord without changing it, so that you could either sit on the sound
-or pass through it. Most combinations fail, and for a small number of reasons:
-
-  - A note a half step above a chord tone clashes: a `b9` above the root, a
-    `b13` above the `5`, an `11` above a major `3`. The same pair of notes is
-    much milder the other way around, with the chord tone on top.
-
-  - The `11` pushes out the `3`. Over a major or dominant chord, an `11` by
-    itself makes a sus chord, which can be fine. But combined with the root it
-    spells the IV chord, and combined with the `7` it spells the V7 of the
-    base chord.
-
-  - An overlay that spells a familiar chord of the key is heard as a chord
-    change, not as a color. A D triad over an A bass does not decorate an A
-    chord; it is a D chord.
-
-    [link: reference page, overlay tables and the rules behind them]
-
-That last point leads to the main finding. Major triads make assertive
-overlays: they tend to take over and announce a new chord. Minor triads blend
-in. For each base chord, the most useful overlays are a small family of minor
-triads, all drawn from the mode that fits the chord. The table gives the root
-of each minor triad relative to the base chord's root, with examples over an A
-bass.
-
-| Base chord | Mode       | Minor triads on | In A        | Spice         |
-| ---------- | ---------- | --------------- | ----------- | ------------- |
-| maj        | Ionian     | `2`, `3`, `6`   | Bm C#m F#m  | `7` (G#m)     |
-| dom7       | Mixolydian | `2`, `5`, `6`   | Bm Em F#m   | `1` (Am)      |
-| min        | Dorian     | `1`, `2`, `5`   | Am Bm Em    | .             |
-
-The families for major and dominant differ in one member, and the reason is
-the 7th. The minor triad on `3` contains the major `7`, which suits a major
-chord and contradicts a dominant one. The minor triad on `5` contains the
-`b7`, so it does the reverse. The spice column holds overlays that are usable
-but less neutral: over major, the minor triad on `7` adds a Lydian `#11`; over
-dominant, the minor triad on the root supplies the `#9` of a 7#9 chord. In the
-minor family, the triad on `1` is the base chord itself, included as the home
-shape that the others move away from.
-
-Two examples show how this plays out. In a blues in A, the Em and F#m triads
-over the A7 chord produce an A9 and an A13. On any string set the two are the
-same shape, two frets apart, and sliding between them is a staple of blues
-rhythm playing. Over an Am vamp, moving between the Am and Bm triads gives the
-characteristic Dorian sound, with the Bm supplying the `9`, `11`, and `13`.
-
-The practical way to learn the overlays follows from those examples. Do not
-treat them as 144 facts, or even as a list of chord names. Learn each family
-as a batch of nearby shapes located around a bass root you already know. The
-members of a family are often only a fret or two apart, and frequently they
-share a shape.
-
-    [diag: fretwork overlays 5 6 1 2 --sets 1, minor triads over a dom7
-    chord, string set 3-2-1]
-
-    [link: reference page, overlay families: every family on every string
-    set]
-
-A few major triads are worth knowing as individual cases. Over a major chord,
-the major triad on `5` makes a maj9 and the one on `2` gives a bright Lydian
-sound (`9 #11 13`). Over a dominant chord, the major triads on `2` and `b3`
-sit one fret apart and yield a 13#11 and a 7#9.
-
-All of these verdicts come with caveats. They depend on how the notes are
-voiced, on whether the overlay is held or just passed through, and on the
-song. A 7#9 is the home chord of "Purple Haze"; in a different blues the same
-notes are an outside color to be touched and left.
-
-The space of useful overlays is small: about 25 of the 144 combinations, and
-experienced players will recognize many of them as moves they already make.
-The value of seeing them as overlays is that it offers a shortcut. You do not
-need new grips to play a 9, 13, maj7, or min6/9 chord. A few triads you
-already know, placed over the right bass note, give each base chord a palette
-of colors.
-
 ## Overlaying triads
 
 The neighborhoods in the previous section reached new chords by moving one
@@ -643,9 +447,9 @@ an A6 (the former if `b7` is active at the moment).
     overlays, --invs should select the overlay triad's own inversion.]
 
 Now recall the inversion process from earlier. If first-inversion Em and F#m
-work over A7, so do the other inversions. Because each pair of chords is
-two frets apart, they are easy to learn together and very practical to use
-in various combinations to spice up and add movement to an A7 harmony.
+work over A7, so do the other inversions. Because each pair of chords is two
+frets apart, they are easy to learn together and very practical to use in
+various combinations to spice up and add movement to an A7 harmony.
 
     [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1, title "Em and
     F#m over A7, string set 3-2-1"]
@@ -660,118 +464,21 @@ chords push the tensions bit farther and require judicious use: Bm has `9`,
 
     [links: reference page, minor triads over a dom7 chord, all string sets]
 
-## Overlaying triads -- NOTES
+REMAINING:
 
-Framing decisions:
-
-- Mechanism: we play music in a harmonic context (the base chord) and layer
-  ordinary triads (maj, min, dim, aug) into it to form or imply chord
-  variants. The overlay need not be in the upper voices, and nothing is
-  static while something else moves.
-
-- Naming: labels name the harmony the context implies (consistent with the
-  ref page spelling policy), but acknowledge real ambiguity where it matters
-  (F#m over A7: A13 if the b7 is active, otherwise A6).
-
-- Concreteness: introduce via a specific key (A) and specific shapes. Use
-  note-name triads (Em, F#m), chord tones in backticks, no Roman numerals.
-
-- Scope: the essay focuses on minor triads over a dom7. Everything else
-  (other families, other triad qualities, major-triad singles) gets a
-  high-level mention plus links to the ref page. Rules for the verdicts live
-  only on the ref page; the essay gives the gist of the effort.
-
-Section plan:
-
-1. Opener: the overlay concept. Drafted.
-
-2. Hook, phase 1: first-inversion Em (xxx000) and F#m (xxx222) over A7;
-   A9 and A13/A6. Drafted. Diagram needs the fretwork --invs fix.
-
-3. Hook, phase 2: every inversion works; Em/F#m pairs two frets apart on
-   string set 3-2-1. Drafted. Footnote crediting David Hamburger.
-
-4. Hook, phase 3: Am and Bm also work over A7 (7#9, 13sus4), with more
-   tension and needing judgment. Drafted. Ends with a link to the ref page
-   necks for the dom-min family (every string set). Tables not offered yet.
-
-5. Why minor triads are effective overlays. Placed before item 6 so the
-   other families read as a pattern, not a list. Content: TBD.
-
-6. Guide to the full reference material. Give the reader only what is
-   needed to understand the links; delegate details to the ref page text.
-   - Dimensions: base chord x overlay quality x overlay root = 144
-     combinations.
-   - Notation: the tables give the overlay root relative to the base
-     chord's root (`2`, `b3`, etc.). The essay has used note names so far,
-     so this notation must be introduced here.
-   - What each resource holds: family necks (each family, every string
-     set) vs tables (every combination, with notable ones marked).
-   - Rules: one hand-wave sentence only. Each combination was checked
-     against a test (colors the base chord without changing it), a few
-     calls were made by ear, and verdicts depend on voicing, held vs
-     passing, and the song.
-
-No closing paragraph unless something emerges that is not a recap. The
-next section (Musical applications) carries the reader forward.
-
-Housekeeping:
-
-- Delete previous drafts A and B and the OLD NOTES when no longer needed.
-- fretwork: for overlays, --invs should select the overlay triad's own
-  inversion.
-- Ref page: create the family necks (dom-min first; then maj-min, min-min)
-  under the empty headings in the Overlay families section.
-
-## Overlaying triads -- OLD NOTES
-
-- Concept: a triad played over a bass note; the base chord (maj, min, dom7)
-  is carried by the bass and context, even when the triad omits its tones.
-  A guitarist's setting, unlike the piano's shell-plus-triad.
-
-- Relation to upper-structure triads: jazz teaching is dom7-centric and
-  mostly altered/outside. Our scope: static harmonies, inside colors, all
-  three base chords.
-
-- The universe: 3 bases x 4 qualities x 12 roots = 144 combos. Full tables on
-  the reference page; most combos aren't useful.
-
-- Criterion we settled on: the overlay embellishes the base chord without
-  changing it, whether held or in passing. Rules are on the ref page; a few
-  calls were made by ear.
-
-- What drives the verdicts:
-    - Half step above a chord tone (b9, b13, 11 over 3) clashes; the same
-      notes inverted (4 below 3) are fine.
-    - The 11 displaces the 3: alone it's sus; with the root it's IV; with
-      the 7 it's the base chord's own V7.
-    - An overlay that spells a familiar chord of the key becomes a chord
-      change, not a color (IV over I; bIII, bVII, V over minor).
-
-- Main finding: minor triads are the best overlays. Major triads tend to
-  take over and sound like a new chord; minor triads blend in as color.
-
-- Families: the mode's minor triads over the bass.
-    - maj: ii iii vi (Ionian), plus vii as a Lydian spice.
-    - dom7: ii v vi (Mixolydian), plus i (7#9) as spice.
-    - min: (i) ii v (Dorian).
-  iii and v trade places between maj and dom7, because of the 7th.
-
-- Motivating examples: Vm and VIm over I7 (blues arranging); IIm over Im.
-
-- Learning method: learn each family as a batch of nearby shapes around a
-  known bass root; members are often 1-2 fret slides apart. Diagram: dom-min
-  on string set 1; link to the ref page for every family and set.
-
-- Worth a mention (major-triad singles): V over maj = maj9; II over maj =
-  Lydian; II and bIII over dom7, one fret apart (13#11, 7#9).
-
-- Caveats: verdicts depend on voicing, timing (held vs passing), and song
-  (7#9 as home chord in Purple Haze vs. an outside color in a blues).
-
-- Payoff: the useful space is small (about 25 of 144), and much of it is
-  moves experienced players already know. The value is a shortcut: a few
-  triads you already know give each base chord a palette of colors.
+    6. Guide to the full reference material. Give the reader only what is
+       needed to understand the links; delegate details to the ref page text.
+       - Dimensions: base chord x overlay quality x overlay root = 144
+         combinations.
+       - Notation: the tables give the overlay root relative to the base
+         chord's root (`2`, `b3`, etc.). The essay has used note names so far,
+         so this notation must be introduced here.
+       - What each resource holds: family necks (each family, every string
+         set) vs tables (every combination, with notable ones marked).
+       - Rules: one hand-wave sentence only. Each combination was checked
+         against a test (colors the base chord without changing it), a few
+         calls were made by ear, and verdicts depend on voicing, held vs
+         passing, and the song.
 
 ## Musical applications
 
