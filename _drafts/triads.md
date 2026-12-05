@@ -23,7 +23,7 @@ excerpt: >
     ## Triads, by inversion
     ## Practice advice
     ## Triad neighborhoods
-    ## Overlaying triads
+    ## Triad overlays
     ## Musical applications
     ## The power of triads
 
@@ -425,7 +425,7 @@ punchy voicing of the dominant 7th.
     [diag: fretwork sets 1 5 b7, title "C7, power b7 (1 5 b7), by string
     set"]
 
-## Overlaying triads
+## Triad overlays
 
 The neighborhoods in the previous section reached new chords by moving one
 note of a triad. Overlays reach them another way. Music is always played in a

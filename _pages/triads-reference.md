@@ -163,74 +163,79 @@ Notes on neck images:
 
 ## Triad overlays
 
-The tables below list every combination of a base chord (major, minor, or
-dominant 7) with a triad overlay (major, minor, diminished, or augmented)
-built on each of the 12 chromatic degrees: 3 x 4 x 12 = 144 rows, one table
-per base chord.
+The triads essay [add link] introduces overlays: ordinary triads played
+against an underlying chord, so that their notes are heard relative to that
+harmony.[add footnote: "triad overlay" is our term, but it's related to more
+specific things like upper-structure triads, etc] An Em triad within an A7
+harmonic context, for example, supplies chord tones `5`, `b7`, and `9`,
+implying an A9 sound. The underlying chord can be established by a bass note
+beneath the triad, by the band, or simply by the listener's memory of the
+chord from a moment before.
 
-The setting is a guitarist playing triads over a bass note. The bass plays the
-base chord's root, and the base chord itself is carried by context (the band,
-the song, what you just played), even when the triad omits its tones. In each
-table, the Root column gives the triad's root relative to the base chord's
-root; the Tones column gives the triad's notes the same way.
+The three tables below list every triad overlay. Each table covers one
+underlying chord (major, minor, or dominant 7). Each table has four sections,
+one for each type of overlay triad (major, minor, diminished, augmented). And
+every section has twelve rows, one for each of the chromatic scale degrees the
+triad can be built on. The rows have the following values:
 
-A note on spelling. Many of these tones have more than one legitimate name
-(`#9` or `b3`, `#11` or `b5`, `b13` or `#5`), and usage varies across books
-and traditions. The Tones column follows one policy: each tone is named as a
-tension over a complete base chord, since the base chord's own tones are
-assumed present. So a minor 3rd over a major or dominant chord is `#9`, not
-`b3`; a raised 4th is `#11`, not `b5`; and a minor 6th is `b13`, not `#5`. Two
-exceptions: over a minor chord, the minor 3rd is simply `b3`; and an augmented
-triad containing the base chord's root and 3rd is spelled with `#5`, because
-it replaces the 5th rather than adding to it. Tones are always named relative
-to the base chord's root, so a triad's own internal spelling is not
-preserved: a diminished triad on `b2`, for example, appears as `b9 3 5`. Other
-sources make different choices. Altered dominants, for instance, are often
-spelled with `b5` and `#5`, a reasonable convention in that context because
-the altered scale has no perfect 5th.
+- Root: the overlay triad's root (relative to the underlying chord's root)
+- Tones: the triad's notes (also relative).
+- Sound: the chord implied by the overlay; listed only for overlays that
+  embellish the underlying chord without changing its quality substantially.
 
-The Notable column highlights overlays that embellish the base chord without
-changing it, naming the sound each produces: the result still sounds like the
-same chord, enriched, and you could sit on it or use it in passing. Here
-"dominant 7" means a static dom7, such as the I, IV, or V of a blues or a funk
-vamp, not a V chord on its way to resolving; altered dominants are out of
-scope.
+__HERE__
 
 Four rules account for every verdict in the tables:
 
-1. Allowed colors. Every overlay tone must be a base-chord tone or one of
-   these:
+1. Allowed colors. Every overlay tone must be a tone of the underlying
+   chord or one of these:
 
     - Major: `9`, `#11`, `13`, `7` (`11` only as a sus, with the `3` absent).
     - Minor: `9`, `11`, `13`, `b7`, `7`.
     - Dominant: `9`, `13`, `#11`, `#9` (`11` only as a sus).
 
    Two principles produce most of these lists. First, avoid any tone a half
-   step above a base-chord tone (`b9` over the root, `b13` over the 5th, `11`
-   over the 3rd): that interval, a minor 9th when voiced up high, is the
-   harshest in tonal harmony. Second, avoid tones that change the chord's
-   quality (a minor 3rd over major, `b7` over major, `7` over dominant).
+   step above one of the chord's tones (`b9` over the root, `b13` over the
+   5th, `11` over the 3rd): that interval, a minor 9th when voiced up high,
+   is the harshest in tonal harmony. Second, avoid tones that change the
+   chord's quality (a minor 3rd over major, `b7` over major, `7` over
+   dominant).
 
-2. The overlay must add something. A triad identical to the base chord's own
-   triad is excluded.
+2. The overlay must add something. A triad identical to the underlying
+   chord's own triad is excluded.
 
 3. No strong implication of a chord change. Some overlays don't color the
-   base chord; they replace it. Root plus `11` is just the IV chord over its
-   5th (D/A over A). `7` plus `11` contains the dominant tritone of the base
-   chord's own V7 (G#dim over A is a rootless E7), so it sounds like V
+   underlying chord; they replace it. Root plus `11` is just the IV chord
+   over its 5th (D/A over A). `7` plus `11` contains the dominant tritone of
+   the chord's own V7 (G#dim over A is a rootless E7), so it sounds like V
    waiting to resolve.
 
-4. The 7#9 "Hendrix chord" counts as a dominant base chord in its own right,
-   as in much blues and rock. It takes inside colors (`13`) but not further
-   tensions (`#11`).
+4. The 7#9 "Hendrix chord" counts as a dominant underlying chord in its own
+   right, as in much blues and rock. It takes inside colors (`13`) but not
+   further tensions (`#11`).
 
 Three of these calls were made by ear rather than by principle: admitting `#9`
 on dominant, excluding `#11` on minor (the Dorian #4 sounded too exotic), and
 rule 4.
 
+A note on spelling. Many of these tones have more than one legitimate name
+(`#9` or `b3`, `#11` or `b5`, `b13` or `#5`), and usage varies across books
+and traditions. The Tones column follows one policy: each tone is named as a
+tension over a complete underlying chord, since the chord's own tones are
+assumed present. So a minor 3rd over a major or dominant chord is `#9`, not
+`b3`; a raised 4th is `#11`, not `b5`; and a minor 6th is `b13`, not `#5`. Two
+exceptions: over a minor chord, the minor 3rd is simply `b3`; and an augmented
+triad containing the chord's root and 3rd is spelled with `#5`, because it
+replaces the 5th rather than adding to it. Tones are always named relative to
+the chord's root, so a triad's own internal spelling is not preserved: a
+diminished triad on `b2`, for example, appears as `b9 3 5`. Other sources make
+different choices. Altered dominants, for instance, are often spelled with
+`b5` and `#5`, a reasonable convention in that context because the altered
+scale has no perfect 5th.
+
 ### Overlays on a major chord {#ov-maj}
 
-| Quality    | Root   | Tones       | Notable   |
+| Quality    | Root   | Tones       | Sound     |
 | ---------- | ------ | ----------- | --------- |
 | Major      | `1`    | `1 3 5`     | .         |
 | "          | `b2`   | `b9 11 b13` | .         |
@@ -286,7 +291,7 @@ rule 4.
 
 ### Overlays on a minor chord {#ov-min}
 
-| Quality    | Root   | Tones       | Notable   |
+| Quality    | Root   | Tones       | Sound     |
 | ---------- | ------ | ----------- | --------- |
 | Major      | `1`    | `1 3 5`     | .         |
 | "          | `b2`   | `b9 11 b13` | .         |
@@ -342,7 +347,7 @@ rule 4.
 
 ### Overlays on a dominant 7 chord {#ov-dom7}
 
-| Quality    | Root   | Tones       | Notable   |
+| Quality    | Root   | Tones       | Sound     |
 | ---------- | ------ | ----------- | --------- |
 | Major      | `1`    | `1 3 5`     | .         |
 | "          | `b2`   | `b9 11 b13` | .         |
@@ -402,7 +407,7 @@ rule 4.
 
 Notes to ourselves:
   - Families: practical groups of same-quality overlays, learned as a batch
-    of nearby shapes around the base chord's root. All three are minor
+    of nearby shapes around the underlying chord's root. All three are minor
     triads, by overlay root:
 
         Family  | Stable  | Spicy
@@ -410,7 +415,7 @@ Notes to ourselves:
         min-min | (1) 2 5 | .
         dom-min | 2 5 6   | 1
 
-    (1) = the base chord's own triad: the home shape the others slide from.
+    (1) = the underlying chord's own triad: the home shape the others slide from.
   - Each family gets all four string sets: one fretwork overlays diagram
     per set, a neck per root (maj-min 16 necks, min-min 12, dom-min 16).
   - The essay shows only dom-min on string set 1 and links here.
