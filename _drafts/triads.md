@@ -435,12 +435,12 @@ in that context, and the listener can hear its notes relative to the
 prevailing harmony — creating, or at least implying, a variant of the
 underlying chord.
 
-To illustrate, consider a blues sitting on a I chord of A7. The base chord is
-a dom7. Within that context, a first-inversion Em triad consists of the open
-strings on the first string set: `G`, `B`, `E`. Relative to the A7, those
-notes are `b7`, `9`, and `5`, implying an A9. Slide the same shape up two
-frets for an F#m triad, which has `1`, `3`, `13` and implies either an A13 or
-an A6 (the former if `b7` is active at the moment).
+To illustrate, consider a blues sitting on a I chord of A7. The underlying
+chord is a dom7. Within that context, a first-inversion Em triad consists of
+the open strings on the first string set: `G`, `B`, `E`. Relative to the A7,
+those notes are `b7`, `9`, and `5`, implying an A9. Slide the same shape up
+two frets for an F#m triad, which has `1`, `3`, `13` and implies either an A13
+or an A6 (the former if `b7` is active at the moment).
 
     [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1
     --nfrets 5, title "Em and F#m over A7". Needs fretwork change: for
@@ -464,21 +464,29 @@ chords push the tensions bit farther and require judicious use: Bm has `9`,
 
     [links: reference page, minor triads over a dom7 chord, all string sets]
 
-REMAINING:
+__HERE__
 
-    6. Guide to the full reference material. Give the reader only what is
-       needed to understand the links; delegate details to the ref page text.
-       - Dimensions: base chord x overlay quality x overlay root = 144
-         combinations.
-       - Notation: the tables give the overlay root relative to the base
-         chord's root (`2`, `b3`, etc.). The essay has used note names so far,
-         so this notation must be introduced here.
-       - What each resource holds: family necks (each family, every string
-         set) vs tables (every combination, with notable ones marked).
-       - Rules: one hand-wave sentence only. Each combination was checked
-         against a test (colors the base chord without changing it), a few
-         calls were made by ear, and verdicts depend on voicing, held vs
-         passing, and the song.
+Those four minor triads over A7 are one corner of a larger map. The same idea
+works over major and minor chords, and with major, diminished, and augmented
+triads as well as minor ones. To generalize, it helps to stop naming the
+triads by letter and instead name each by where its root sits relative to the
+underlying chord's root. Over A7, Em is the minor triad on `5` and F#m is the
+minor triad on `6`; Bm and Am are the minor triads on `2` and `1`. Put that
+way, the move applies in any key.
+
+The reference page uses that notation in two ways. Its overlay tables [link]
+work through every combination: three underlying chords (major, minor,
+dominant 7), four triad qualities, and twelve possible roots, for 144 overlays
+in all. Each row gives the triad's tones relative to the underlying chord and,
+where the overlay enriches that chord without changing it, names the resulting
+sound. Those verdicts are judgment calls made by ear, and they will shift with
+the voicing, the song, and whether you sit on the chord or just pass through
+it.
+
+The tables are for browsing. For practice, the page also has neck diagrams
+[link] for three families of overlays that are easy to learn as a group, all
+of them minor triads: over a major chord, over a minor chord, and over a
+dominant 7, each on every string set.
 
 ## Musical applications
 
