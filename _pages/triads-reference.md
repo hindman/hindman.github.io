@@ -182,11 +182,10 @@ triad can be built on. The rows have the following values:
 - Tones: the triad's notes (also relative).
 - Sound: the chord implied by the overlay (or blank).
 
-The Sound entries reflect judgment calls, made by ear. A row gets no entry if
-its overlay clashes with the underlying chord, changes its quality, or
-suggests a different chord altogether. The dominant 7 table includes `#9` and
-`#11` colors, but altered dominant sounds built on `b9` or `b13` are out of
-scope.
+The Sound entries reflect judgment calls. A row gets no entry if its overlay
+clashes with the underlying chord, changes its quality, or strongly suggests a
+different chord altogether. The dominant 7 table includes `#9` and `#11`
+colors, but altered dominant sounds built on `b9` or `b13` are out of scope.
 
 ### Overlays on a major chord {#ov-maj}
 
