@@ -21,9 +21,9 @@ excerpt: >
     ## Triads, by string set
     ## Triads, by stack
     ## Triads, by inversion
-    ## Practice advice
     ## Triad neighborhoods
     ## Triad overlays
+    ## Practice advice
     ## Musical applications
     ## The power of triads
 
@@ -199,13 +199,13 @@ Figure syntax:
 ## Triads, by stack
 
 If string sets organize triads horizontally on the neck, stacks organize them
-vertically. A stack extends a triad's chord tones across all six strings, for
-example `1 3 5 1 3 5`, low string to high. Any three adjacent strings in a
-stack hold a close triad, so a stack is just four of the string-set shapes,
-overlapping in one region of the neck. And because a stack is a longer run of
-chord tones, the same string-by-string inversion process can be used to
-convert any stack into its neighbor. That is why there are three stacks: the
-six-string run of chord tones can start on `1`, `3`, or `5`.
+vertically. A stack extends a triad's chord tones across all six strings. Any
+three adjacent strings in a stack hold a close triad, so a stack is just four
+of the string-set shapes, overlapping in one region of the neck. And because a
+stack is a longer run of chord tones, the same string-by-string inversion
+process can be used to convert any stack into its neighbor. That is why there
+are three stacks: the six-string run of chord tones can start on `1`, `3`, or
+`5`.
 
     [diag: maj triad stacks]
 
@@ -254,75 +254,6 @@ chord tone that lands on the B string moves up one fret; and when moving to a
 lower string set, the chord tone that lands on the G string moves down one
 fret. Becoming fluent in this kind of shape shifting is not easy, but close
 triads are an excellent vehicle to practice the skill.
-
-## Practice advice
-
-You now have three ways to organize the major triads (by string set, by stack,
-and by inversion) and links to the same material for minor, diminished, and
-augmented. That might look like a big pile, but it is really one small set of
-shapes viewed from different angles. The practical questions are where to
-start and how to proceed.
-
-Organize the practicing into stages:
-
-  - Major triads: string sets. Start with the highest string set and then work
-    your way down through the sets.
-
-  - Major triads: stacks. At this point the shapes will be known; now you are
-    learning to connect them vertically.
-
-  - Minor triads. Repeat those two steps for minor triads as one-note
-    variations of the major shapes.
-
-  - Diminished triads. Repeat again for diminished triads, this time as
-    one-note variations of minor shapes. [Also helpful: start from major
-    shape and lower everything except the `1`; helps you learn dim triads
-    and focus attention on roots at same time; also keeps maj triads
-    as the reference point across the board.]
-
-  - Augmented triads. Learn them last, as one-note variations of major triads.
-    They are less common, and there is only one shape per string set.
-
-Learn more than just the chord shapes:
-
-  - Chord tones and inversion name. Playing the triad's notes string by string
-    — fingerstyle or with a pick — is a good way to focus your mind on this
-    dimension.
-
-  - Shifts to neighbors. Practice shifting from any triad to its same-triad
-    neighboring shapes, both along a string set and within a stack.
-
-  - Note names. Do not get bogged down in these details in the beginning.
-    Start with shapes, inversions, and chord tones — in other words, the
-    triads as generic, moveable units. That said, practicing triads in
-    specific keys, especially the common guitar keys, is a good way to build
-    up note name fluency across the fretboard.
-
-Practice routines:
-
-  - Progression using every voicing. Start with any chord progression
-    involving triad qualities you have learned. For each chord in the
-    progression, play every triad voicing (either on a string set or within a
-    stack) at a steady tempo you can maintain.
-
-  - Harmonized major scale. If you know how to harmonize a major scale with
-    triads (see the [Carillo][yt_carillo] video), work on playing the full
-    triad scale on a string set. This can be done horizontally, along the full
-    neck, but even more useful is to play a chord scale as compactly as
-    possible within one position on the neck. For this type of practice, you
-    can stay on one string set or use a couple of them to keep the neckwise
-    motion even more confined to one position.
-
-  - Cycle of 4ths. Start with any triad and then proceed through all triads by
-    moving up a perfect 4th (for example: C, F, Bb, Eb, Ab, Db, Gb, B, E, A,
-    D, G, and back to C). There are various ways to do this, but I find that
-    working within a position is especially useful, because it teaches you to
-    know where nearby chords reside. An interval cycle like this can be done
-    with any triad quality, but start with the most common: major and minor.
-
-  - With either of the first two practice approaches, use a bass note as a
-    pedal tone, typically the root of the key you are working in. If needed,
-    alter the tuning of the low E or A strings to facilitate that.
 
 ## Triad neighborhoods
 
@@ -492,6 +423,94 @@ single triad quality throughout, and several members sitting two frets apart,
 each family is fairly easy to learn as a group and to apply in playable ways
 on the guitar.
 
+## Practice advice
+
+You now have three ways to organize the major triads (by string set, by stack,
+and by inversion) and links to the same material for minor, diminished, and
+augmented. That might look like a big pile, but it is really one small set of
+shapes viewed from different angles. The practical questions are where to
+start and how to proceed.
+
+Organize the practicing into stages:
+
+  - Major triads: string sets. Start with the highest string set and then work
+    your way down through the sets.
+
+  - Major triads: stacks. At this point the shapes will be known; now you are
+    learning to connect them vertically.
+
+  - Minor triads. Repeat those two steps for minor triads as one-note
+    variations of the major shapes.
+
+  - Diminished triads. Repeat again for diminished triads, this time as
+    one-note variations of minor shapes. [Also helpful: start from major
+    shape and lower everything except the `1`; helps you learn dim triads
+    and focus attention on roots at same time; also keeps maj triads
+    as the reference point across the board.]
+
+  - Augmented triads. Learn them last, as one-note variations of major triads.
+    They are less common, and there is only one shape per string set.
+
+Learn more than just the chord shapes:
+
+  - Chord tones and inversion name. Playing the triad's notes string by string
+    — fingerstyle or with a pick — is a good way to focus your mind on this
+    dimension.
+
+  - Shifts to neighbors. Practice shifting from any triad to its same-triad
+    neighboring shapes, both along a string set and within a stack.
+
+  - Note names. Do not get bogged down in these details in the beginning.
+    Start with shapes, inversions, and chord tones — in other words, the
+    triads as generic, moveable units. That said, practicing triads in
+    specific keys, especially the common guitar keys, is a good way to build
+    up note name fluency across the fretboard.
+
+Practice routines:
+
+  - Progression using every voicing. Start with any chord progression
+    involving triad qualities you have learned. For each chord in the
+    progression, play every triad voicing (either on a string set or within a
+    stack) at a steady tempo you can maintain.
+
+  - Harmonized major scale. If you know how to harmonize a major scale with
+    triads (see the [Carillo][yt_carillo] video), work on playing the full
+    triad scale on a string set. This can be done horizontally, along the full
+    neck, but even more useful is to play a chord scale as compactly as
+    possible within one position on the neck. For this type of practice, you
+    can stay on one string set or use a couple of them to keep the neckwise
+    motion even more confined to one position.
+
+  - Cycle of 4ths. Start with any triad and then proceed through all triads by
+    moving up a perfect 4th (for example: C, F, Bb, Eb, Ab, Db, Gb, B, E, A,
+    D, G, and back to C). There are various ways to do this, but I find that
+    working within a position is especially useful, because it teaches you to
+    know where nearby chords reside. An interval cycle like this can be done
+    with any triad quality, but start with the most common: major and minor.
+
+  - With either of the first two practice approaches, use a bass note as a
+    pedal tone, typically the root of the key you are working in. If needed,
+    alter the tuning of the low E or A strings to facilitate that.
+
+Prioritization for the time-limited student:
+
+    Reader's state after neighborhoods and overlays: the reluctant are
+    thinking "no way am I doing all of this"; the enthusiastic are building
+    over-ambitious TODO lists. Speak to both: the core is small and enough
+    on its own; the rest is optional and has a priority order.
+
+    Stopping points run along three axes:
+
+      - Quality: major and minor first; dim and aug can wait.
+
+      - String sets: the upper two or three sets cover most real-world
+        use; the lower sets can wait. [Confirm this fits the kind of
+        playing we have in mind for the reader.]
+
+      - Extended topics: essay order is not priority order. The dom7
+        voicings from the neighborhoods section are arguably worth more
+        than aug triads or the lowest string set.
+
 ## Musical applications
 
 An essay can lay out the triad shapes, document how they connect on a
@@ -542,25 +561,6 @@ Finally, a few videos on more advanced or specialized topics:
 [yt_farran_slide]: https://www.youtube.com/watch?v=pnLfSVxWNIE
 
 ## The power of triads
-
-Prioritization for the time-limited student:
-
-    Reader's state after neighborhoods and overlays: the reluctant are
-    thinking "no way am I doing all of this"; the enthusiastic are building
-    over-ambitious TODO lists. Speak to both: the core is small and enough
-    on its own; the rest is optional and has a priority order.
-
-    Stopping points run along three axes:
-
-      - Quality: major and minor first; dim and aug can wait.
-
-      - String sets: the upper two or three sets cover most real-world
-        use; the lower sets can wait. [Confirm this fits the kind of
-        playing we have in mind for the reader.]
-
-      - Extended topics: essay order is not priority order. The dom7
-        voicings from the neighborhoods section are arguably worth more
-        than aug triads or the lowest string set.
 
 Because the technical explanation for triad construction is quite simple, and
 because some readers might already know this material, it is easy to gloss
