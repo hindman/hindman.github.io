@@ -494,67 +494,73 @@ on the guitar.
 
 ## Musical applications
 
-9. Where next. Musical applications delegated to Farran, Alon Albagli, and
-   Jimmy Brewer, with a sentence or two on what each offers. Link to the
-   CAGED essay later. Discuss some of the material they cover: spread
-   triads is one, for example.
+An essay can lay out the triad shapes, document how they connect on a
+fretboard, and relate them to other chord types. It cannot directly illustrate
+their musical potential. For that, the best next step is to watch skilled
+players put the shapes to work. The videos below are the ones I have found
+most useful.
 
-        Alon Albagli: https://www.youtube.com/watch?v=zPI-bp7Hkyg
-        [Musical etude using triad pairs or triplets]
+Start with Alex Farran's [Triad survival guide][yt_farran_survival]. It is a
+full lesson on the basics covered here — the inversions on each string set,
+and the stacks — with play-along exercises for practicing them and a first
+taste of how they sound in real music. Paired with the Triads Reference Page,
+it is a good way to turn the material in this essay into useful practice
+routines.
 
-        Tomo : I V vi IV: G D Em C:
-        https://youtu.be/8FWIjbK2TMg?t=669
+The following videos show musicians using triads in real playing. They start
+with little more than a chord progression and the triad shapes, then turn that
+into music: varying the rhythm, sliding or hammering into triad tones, and
+working nearby scale tones into what they play (the triad neighborhoods idea
+in action).
 
-        Farran
+  - Tomo Fujita: the [Axis progression][yt_fujita] (G D Em C).
 
-            Triad survival guide
-            https://www.youtube.com/watch?v=68PWHbRGSbA
-            Basics and some nice etudes and progressions to practice over.
+  - Alon Albagli: [major triads][yt_albagli] in the key of C (F G C).
 
-            Triads and musical applications
-            https://www.youtube.com/watch?v=lj1rskI26zk
-            Embellishments, nearby tones, etc.
+  - Alex Farran: the [Andalusian cadence][yt_farran_soloing] (Am G F E).
 
-            Spread triads
-            https://www.youtube.com/watch?v=fvvIc93f-EU
-            Start with spread triad:
-                - Take closed position triad.
-                - Raise middle voice 1 octave.
-            Then find the nearby chords by:
-                - Raising 5: 5 > #5 > 6 > b7 > 7
-                - Lowering 1: 6 < b7 < 7 < 1
-                - Lowering 3: 2 < b3 < 3
-                - Etc.
+  - Alex Farran: [minor blues soloing][yt_farran_blues].
 
-            Triads and minor blues soloing
-            https://www.youtube.com/watch?v=oWEF6DPevro
-            @17:00
+  - Alex Farran: the [low string sets][yt_farran_low].
 
-            Low triads
-            https://www.youtube.com/watch?v=NVlo2kE5Ads
+Finally, a few videos on more advanced or specialized topics:
 
-            Triads and slide guitar
-            https://www.youtube.com/watch?v=pnLfSVxWNIE
+  - Alex Farran: [spread triads][yt_farran_spread].
 
-        Matthew Lee: Make Simple Chords Sound Better With Minor Triads
+  - Matthew Lee: [minor triad overlays][yt_lee] over a C major chord.
 
-            https://www.youtube.com/watch?v=3Gnzfe0_tdc
+  - Alex Farran: [slide guitar][yt_farran_slide].
 
-            Very cool. Over C, consider these triads:
-
-                Triad | Implied | Diatonic | Notes
-                ----------------------------------
-                Am    | C6      | Y        | .
-                Em    | Cmaj7   | Y        | .
-                Dm    | Csus6/9 | Y        | .
-                Gm    | C9      | .        | .
-
-            Notice also that the minor triads come in pairs two frets apart:
-
-                Am & Gm | DH idea
-                Em & Dm | .
+[yt_farran_survival]: https://www.youtube.com/watch?v=68PWHbRGSbA
+[yt_albagli]: https://www.youtube.com/watch?v=zPI-bp7Hkyg
+[yt_fujita]: https://youtu.be/8FWIjbK2TMg?t=669
+[yt_farran_soloing]: https://www.youtube.com/watch?v=lj1rskI26zk
+[yt_farran_blues]: https://www.youtube.com/watch?v=oWEF6DPevro
+[yt_farran_low]: https://www.youtube.com/watch?v=NVlo2kE5Ads
+[yt_farran_spread]: https://www.youtube.com/watch?v=fvvIc93f-EU
+[yt_lee]: https://www.youtube.com/watch?v=3Gnzfe0_tdc
+[yt_farran_slide]: https://www.youtube.com/watch?v=pnLfSVxWNIE
 
 ## The power of triads
+
+Prioritization for the time-limited student:
+
+    Reader's state after neighborhoods and overlays: the reluctant are
+    thinking "no way am I doing all of this"; the enthusiastic are building
+    over-ambitious TODO lists. Speak to both: the core is small and enough
+    on its own; the rest is optional and has a priority order.
+
+    Stopping points run along three axes:
+
+      - Quality: major and minor first; dim and aug can wait.
+
+      - String sets: the upper two or three sets cover most real-world
+        use; the lower sets can wait. [Confirm this fits the kind of
+        playing we have in mind for the reader.]
+
+      - Extended topics: essay order is not priority order. The dom7
+        voicings from the neighborhoods section are arguably worth more
+        than aug triads or the lowest string set.
 
 Because the technical explanation for triad construction is quite simple, and
 because some readers might already know this material, it is easy to gloss
