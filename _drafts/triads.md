@@ -24,8 +24,7 @@ excerpt: >
     ## Triad neighborhoods
     ## Triad overlays
     ## Practice advice
-    ## Musical applications
-    ## The power of triads
+    ## Low cost, big payoff
 
 -->
 
@@ -403,7 +402,8 @@ If you learn only one thing from this section, start there. The other two
 families are also minor triads, over major and minor underlying chords. With a
 single triad quality throughout, and several members sitting two frets apart,
 each family is fairly easy to learn as a group and to apply in playable ways
-on the guitar.
+on the guitar. For the family over a major chord, see Matthew Lee's
+[lesson][yt_lee] on minor triad overlays over C major.
 
 ## Practice advice
 
@@ -412,7 +412,8 @@ basics: the triad shapes for each quality, organized by string set, by stack,
 and by inversion. Next are the triad neighborhoods, especially the two paths
 through the 7-chords and 6-chords. Then the overlays, where some experimenting
 with the minor triad families is enough to start. Last, and hardest, is using
-all of it musically, which is the subject of the next section.
+all of it musically. The video lessons at the end of this section are a way
+into that.
 
 You do not need all of that to benefit. If your time is limited, learn the
 major and minor triads and then go straight to the neighborhoods. Diminished
@@ -452,6 +453,12 @@ At every stage, learn more than just the chord shapes:
     specific keys, especially the common guitar keys, is a good way to build
     up note name fluency across the fretboard.
 
+A good companion for this work is Alex Farran's [Triad survival
+guide][yt_farran_survival]. It is a full lesson on the same material — the
+inversions on each string set, and the stacks — with play-along exercises for
+practicing them. Use this essay, the Triads Reference Page, and that video
+together to build up your fluency in the basics.
+
 As a vehicle for all of this practice, use chord progressions and cycles:
 
   - Progression using every voicing. Start with any chord progression
@@ -478,26 +485,12 @@ As a vehicle for all of this practice, use chord progressions and cycles:
     pedal tone, typically the root of the key you are working in. If needed,
     alter the tuning of the low E or A strings to facilitate that.
 
-## Musical applications
-
-An essay can lay out the triad shapes, document how they connect on a
-fretboard, and relate them to other chord types. It cannot directly illustrate
-their musical potential. For that, a useful step is to watch skilled players
-put the shapes to work. The videos below are the ones I have found most
-useful.
-
-Start with Alex Farran's [Triad survival guide][yt_farran_survival]. It is a
-full lesson on the basics covered here — the inversions on each string set,
-and the stacks — with play-along exercises for practicing them and a first
-taste of how they sound in real music. Paired with the Triads Reference Page,
-it is a good way to turn the material in this essay into useful practice
-routines.
-
-The following videos show musicians using triads in real playing. They start
-with little more than a chord progression and the triad shapes, then turn that
-into music: varying the rhythm, sliding or hammering into triad tones, and
-working nearby scale tones into what they play (the triad neighborhoods idea
-in action).
+The harder step is making that kind of practice sound like music. The video
+lessons below help with it. Each starts with little more than a chord
+progression and the triad shapes, played at first like an etude, and then
+moves toward musical phrasing: varying the rhythm, sliding or hammering into
+triad tones, and working nearby scale tones into the lines (the triad
+neighborhoods idea in action).
 
   - Tomo Fujita: the [Axis progression][yt_fujita] (G D Em C).
 
@@ -509,15 +502,7 @@ in action).
 
   - Alex Farran: the [low string sets][yt_farran_low].
 
-Finally, a few videos on more advanced or specialized topics:
-
-  - Alex Farran: [spread triads][yt_farran_spread].
-
-  - Matthew Lee: [minor triad overlays][yt_lee] over a C major chord.
-
-  - Alex Farran: [slide guitar][yt_farran_slide].
-
-## The power of triads
+## Low cost, big payoff
 
 This essay has covered a lot of ground: four triad qualities, three ways of
 organizing them, the neighborhoods, the overlays, and a list of practice
@@ -528,8 +513,8 @@ especially favorable.
 Start with the costs. Each quality has 12 voicings but only 9 unique shapes,
 because the two lowest string sets share theirs. Major and minor together make
 18 shapes. Every one of them sits on three adjacent strings, and all are easy
-to play. They are also closely related: each minor shape is a major shape with
-flattened 3rd. All of the shapes fit easily on a single sheet of paper.
+to play. They also come in pairs: each minor shape is a major shape with its
+3rd lowered one fret. All of the shapes fit easily on a single sheet of paper.
 
 Beyond the shapes, you need to know which chord tone sits on each string. That
 takes some practice to gain fluency, but it is not much to memorize. The
