@@ -425,13 +425,19 @@ on the guitar.
 
 ## Practice advice
 
-You now have three ways to organize the major triads (by string set, by stack,
-and by inversion) and links to the same material for minor, diminished, and
-augmented. That might look like a big pile, but it is really one small set of
-shapes viewed from different angles. The practical questions are where to
-start and how to proceed.
+The material in this essay has a natural learning order. First come the
+basics: the triad shapes for each quality, organized by string set, by stack,
+and by inversion. Next are the triad neighborhoods, especially the two paths
+through the 7-chords and 6-chords. Then the overlays, where some experimenting
+with the minor triad families is enough to start. Last, and hardest, is using
+all of it musically, which is the subject of the next section.
 
-Organize the practicing into stages:
+You do not need all of that to benefit. If your time is limited, learn the
+major and minor triads and then go straight to the neighborhoods. Diminished
+and augmented triads, and the overlays, can wait.
+
+The basics might look like a big pile, but they are really one small set of
+shapes viewed from different angles. Work through them in stages:
 
   - Major triads: string sets. Start with the highest string set and then work
     your way down through the sets.
@@ -442,16 +448,14 @@ Organize the practicing into stages:
   - Minor triads. Repeat those two steps for minor triads as one-note
     variations of the major shapes.
 
-  - Diminished triads. Repeat again for diminished triads, this time as
-    one-note variations of minor shapes. [Also helpful: start from major
-    shape and lower everything except the `1`; helps you learn dim triads
-    and focus attention on roots at same time; also keeps maj triads
-    as the reference point across the board.]
+  - Diminished triads. Repeat again for diminished triads. I find it helpful
+    to visualize them in two ways: like major triads with the both non-root
+    tones lowered one fret; and as one-note variations of minor triads.
 
   - Augmented triads. Learn them last, as one-note variations of major triads.
     They are less common, and there is only one shape per string set.
 
-Learn more than just the chord shapes:
+At every stage, learn more than just the chord shapes:
 
   - Chord tones and inversion name. Playing the triad's notes string by string
     — fingerstyle or with a pick — is a good way to focus your mind on this
@@ -466,7 +470,7 @@ Learn more than just the chord shapes:
     specific keys, especially the common guitar keys, is a good way to build
     up note name fluency across the fretboard.
 
-Practice routines:
+As a vehicle for all of this practice, use chord progressions and cycles:
 
   - Progression using every voicing. Start with any chord progression
     involving triad qualities you have learned. For each chord in the
@@ -492,32 +496,13 @@ Practice routines:
     pedal tone, typically the root of the key you are working in. If needed,
     alter the tuning of the low E or A strings to facilitate that.
 
-Prioritization for the time-limited student:
-
-    Reader's state after neighborhoods and overlays: the reluctant are
-    thinking "no way am I doing all of this"; the enthusiastic are building
-    over-ambitious TODO lists. Speak to both: the core is small and enough
-    on its own; the rest is optional and has a priority order.
-
-    Stopping points run along three axes:
-
-      - Quality: major and minor first; dim and aug can wait.
-
-      - String sets: the upper two or three sets cover most real-world
-        use; the lower sets can wait. [Confirm this fits the kind of
-        playing we have in mind for the reader.]
-
-      - Extended topics: essay order is not priority order. The dom7
-        voicings from the neighborhoods section are arguably worth more
-        than aug triads or the lowest string set.
-
 ## Musical applications
 
 An essay can lay out the triad shapes, document how they connect on a
 fretboard, and relate them to other chord types. It cannot directly illustrate
-their musical potential. For that, the best next step is to watch skilled
-players put the shapes to work. The videos below are the ones I have found
-most useful.
+their musical potential. For that, a useful step is to watch skilled players
+put the shapes to work. The videos below are the ones I have found most
+useful.
 
 Start with Alex Farran's [Triad survival guide][yt_farran_survival]. It is a
 full lesson on the basics covered here — the inversions on each string set,
