@@ -87,8 +87,6 @@ begins. If intervals, chord tones, and scale degree are unfamiliar, see Marco
 Carillo's [overview][yt_carillo], an efficient music theory primer written for
 guitarists.
 
-[yt_carillo]: https://www.youtube.com/watch?v=5EfGXzz3DGc
-
 A 3rd interval comes in two sizes: major (four frets) and minor (three frets).
 Stacking two of them in every possible way yields four combinations, each
 producing a different kind of triad, called its quality. Triads vary in
@@ -165,23 +163,6 @@ Page:
 | Minor      | [LINK]                |
 | Diminished | [LINK]                |
 | Augmented  | [LINK]                |
-
-[^1]: The inversion process also works in the other direction (down the neck)
-    and with larger chords. For example, a common dom7 voicing is `1 x b7 3 5
-    x` (`x` marks an unplayed string). Proceding string by string, advance
-    each chord tone to get `3 x 1 5 b7 x`, the first inversion. Two more steps
-    produce the second and third inversions. Also note that when looking at
-    the triad inversions one might be tempted to think that inversion is a
-    process of rotating chord tones across the relevant strings; and it is for
-    close triads. But rotation does not describe the process for different
-    types of triads (for example, spread triads) or bigger chords (as shown in
-    the dom7 example). So the correct way to think about inversion is via the
-    string-by-string method just described.
-
-[^2]: The augmented triads are further simplified due to their internal
-    symmetry, where all of the chord tones are exactly 4 frets from their
-    neighbors. In practical terms, that translates into having to memorize
-    only one shape per string set.
 
 <!--
 
@@ -535,6 +516,55 @@ Finally, a few videos on more advanced or specialized topics:
 
   - Alex Farran: [slide guitar][yt_farran_slide].
 
+## The power of triads
+
+This essay has covered a lot of ground: four triad qualities, three ways of
+organizing them, the neighborhoods, the overlays, and a list of practice
+routines. It might seem daunting. But focus on the first steps — simply
+learning the major and minor triads — where the cost-benefit comparison is
+especially favorable.
+
+Start with the costs. Each quality has 12 voicings but only 9 unique shapes,
+because the two lowest string sets share theirs. Major and minor together make
+18 shapes. Every one of them sits on three adjacent strings, and all are easy
+to play. They are also closely related: each minor shape is a major shape with
+flattened 3rd. All of the shapes fit easily on a single sheet of paper.
+
+Beyond the shapes, you need to know which chord tone sits on each string. That
+takes some practice to gain fluency, but it is not much to memorize. The
+learning tends to come in a burst of initial study, followed by occasional
+touch-ups as the shapes turn up in your playing. It can be a long-term project
+that never demands much time at once. To be clear, this tally of costs covers
+the knowledge only. Learning how to use the shapes musically is a longer
+project.
+
+Now consider the benefits. Because the 18 shapes are moveable, they can be
+used to express every major and minor chord, in every key, across the full
+neck. Major and minor chords make up a large share of the chords you are
+likely to play, so that single-page worth of knowledge is doing a lot of
+useful work.
+
+The larger benefit is harder to count precisely. Laid out across the neck, the
+shapes form a grid. Wherever your hand happens to be, familiar triads are
+close by. That keeps you oriented, and it lets you spot the musical
+possibilities around you: the next chord in the progression, a melody note, a
+place to land a phrase. This is what I mean by seeing the fretboard through
+triads.
+
+[the ending material drifts off -- it's not working as-is]
+
+The triad neighborhoods and overlays build on that foundation. They are worth
+learning, but they can wait until your are fluent with the major and minor
+triads.
+
+If someone had pointed me toward triads in the early 1980s, instead of toward
+chord books like the one below, I would have learned the guitar a good deal
+faster. As it was, it took me 40 years to find them.
+
+    [image: a page from an old-school chord book]
+
+--------
+
 [yt_farran_survival]: https://www.youtube.com/watch?v=68PWHbRGSbA
 [yt_albagli]: https://www.youtube.com/watch?v=zPI-bp7Hkyg
 [yt_fujita]: https://youtu.be/8FWIjbK2TMg?t=669
@@ -544,51 +574,23 @@ Finally, a few videos on more advanced or specialized topics:
 [yt_farran_spread]: https://www.youtube.com/watch?v=fvvIc93f-EU
 [yt_lee]: https://www.youtube.com/watch?v=3Gnzfe0_tdc
 [yt_farran_slide]: https://www.youtube.com/watch?v=pnLfSVxWNIE
+[yt_carillo]: https://www.youtube.com/watch?v=5EfGXzz3DGc
 
-## The power of triads
+[^1]: The inversion process also works in the other direction (down the neck)
+    and with larger chords. For example, a common dom7 voicing is `1 x b7 3 5
+    x` (`x` marks an unplayed string). Proceding string by string, advance
+    each chord tone to get `3 x 1 5 b7 x`, the first inversion. Two more steps
+    produce the second and third inversions. Also note that when looking at
+    the triad inversions one might be tempted to think that inversion is a
+    process of rotating chord tones across the relevant strings; and it is for
+    close triads. But rotation does not describe the process for different
+    types of triads (for example, spread triads) or bigger chords (as shown in
+    the dom7 example). So the correct way to think about inversion is via the
+    string-by-string method just described.
 
-This essay has covered a lot of ground: four triad qualities, three ways of
-organizing them, the neighborhoods, the overlays, and a list of practice
-routines. Taken together, it might look daunting. It should not. The first
-step of the practice plan, the major and minor triads and nothing more, pays
-for itself, and both its costs and its benefits are easy to state.
+[^2]: The augmented triads are further simplified due to their internal
+    symmetry, where all of the chord tones are exactly 4 frets from their
+    neighbors. In practical terms, that translates into having to memorize
+    only one shape per string set.
 
-Start with the costs. Each quality has 12 voicings but only 9 unique shapes,
-because the two lowest string sets share theirs. Major and minor together
-make 18 shapes. Every one of them sits on three adjacent strings, and all are
-easy to play. They are also closely related: each minor shape is a major
-shape with one note lowered a fret, so the second nine build directly on the
-first. The whole set fits on a single sheet of paper.
-
-    [verify: 18 shapes (or all 24 voicings) on one printed sheet.]
-
-Beyond the shapes, you need to know which chord tone sits on each string.
-That takes some practice, but it is not much to memorize. The learning tends
-to come in a burst of initial study, followed by occasional touch-ups as the
-shapes turn up in your playing. It can be a long-term project that never
-demands much time at once. To be clear, these costs cover the knowledge only.
-Using the shapes musically is open-ended work, like everything else on the
-guitar.
-
-Now the benefits. The shapes are moveable, so 18 shapes are far more than 18
-chords. They give you every major and minor chord, in every key, with 12
-voicings of each spread across the full neck. Major and minor chords make up
-a large share of the chords in the songs you are likely to play, so this is
-knowledge you will use constantly.
-
-The larger benefit is harder to count. Laid out across the neck, the shapes
-form a grid. Wherever your hand happens to be, a familiar triad is close by,
-and you know which of its notes is the `1`, the `3`, and the `5`. That keeps
-you oriented, and it lets you spot the musical possibilities around you: the
-next chord in the progression, a melody note, a place to land a phrase. This
-is what I mean by seeing the fretboard through triads.
-
-The neighborhoods and overlays build on that foundation. They are worth
-learning, but they can wait until the major and minor triads feel like home.
-
-If someone had pointed me toward triads in the early 1980s, instead of toward
-chord books like the one below, I would have learned the guitar a good deal
-faster. As it was, it took me 40 years to find them.
-
-    [image: a page from an old-school chord book]
 
