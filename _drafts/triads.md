@@ -547,18 +547,198 @@ Finally, a few videos on more advanced or specialized topics:
 
 ## The power of triads
 
-Because the technical explanation for triad construction is quite simple, and
-because some readers might already know this material, it is easy to gloss
-over how powerful this knowledge can be. We started with C major triads and we
-have 12 voicings to memorize (or 9 unique shapes, since the two lowest string
-sets are structurally identical). But those shapes are **moveable**, which
-means the same shapes work for all major triads. In other words, at the cost
-of memorizing a tiny amount of information, we have a way to play every major
-triad across the full neck. And the shapes are easy to play. Indeed, they are
-easier to play than most of the full-grip, open-position cowboy chords shoved
-at beginner guitarists in most guitar education. Easy to memorize, easy to
-play, versatile (all major triads, not just specific grips), and exhaustive
-(covering the full neck). If you have ever used an old-school guitar chord
-book, you realize how misconceived and impotent they were relative to teaching
-a beginner about triads.
+This essay has covered a lot of ground: four triad qualities, three ways of
+organizing them, the neighborhoods, the overlays, and a list of practice
+routines. Taken together, it might look daunting. It should not. The first
+step of the practice plan, the major and minor triads and nothing more, pays
+for itself, and both its costs and its benefits are easy to state.
+
+Start with the costs. Each quality has 12 voicings but only 9 unique shapes,
+because the two lowest string sets share theirs. Major and minor together
+make 18 shapes. Every one of them sits on three adjacent strings, and all are
+easy to play. They are also closely related: each minor shape is a major
+shape with one note lowered a fret, so the second nine build directly on the
+first. The whole set fits on a single sheet of paper.
+
+    [verify: 18 shapes (or all 24 voicings) on one printed sheet.]
+
+Beyond the shapes, you need to know which chord tone sits on each string.
+That takes some practice, but it is not much to memorize. The learning tends
+to come in a burst of initial study, followed by occasional touch-ups as the
+shapes turn up in your playing. It can be a long-term project that never
+demands much time at once. To be clear, these costs cover the knowledge only.
+Using the shapes musically is open-ended work, like everything else on the
+guitar.
+
+Now the benefits. The shapes are moveable, so 18 shapes are far more than 18
+chords. They give you every major and minor chord, in every key, with 12
+voicings of each spread across the full neck. Major and minor chords make up
+a large share of the chords in the songs you are likely to play, so this is
+knowledge you will use constantly.
+
+The larger benefit is harder to count. Laid out across the neck, the shapes
+form a grid. Wherever your hand happens to be, a familiar triad is close by,
+and you know which of its notes is the `1`, the `3`, and the `5`. That keeps
+you oriented, and it lets you spot the musical possibilities around you: the
+next chord in the progression, a melody note, a place to land a phrase. This
+is what I mean by seeing the fretboard through triads.
+
+The neighborhoods and overlays build on that foundation. They are worth
+learning, but they can wait until the major and minor triads feel like home.
+
+If someone had pointed me toward triads in the early 1980s, instead of toward
+chord books like the one below, I would have learned the guitar a good deal
+faster. As it was, it took me 40 years to find them.
+
+    [image: a page from an old-school chord book]
+
+PLAN:
+
+    Replaces the old snippet below. Supersedes the raw notes where they
+    differ.
+
+    Framing
+
+      - A cost-benefit argument, not a polemic. The guitar (mis)education
+        gripes are saved for their own essay.
+
+      - Scope: the super-minimal plan only. Just the basics, just major and
+        minor. State outright that this is the first step of the plan in
+        Practice advice, and that even this step alone pays for itself. That
+        keeps the two sections consistent without editing Practice advice.
+
+      - Section title: "The power of triads" fits the old snippet better
+        than this framing. Consider something about a small investment.
+
+    Order of points
+
+      1. Opening. The essay covered a lot, and it could look daunting. It
+         is not, if you think in cost-benefit terms. The YouTube foil
+         (lessons marketed as simple routes into a "difficult" subject) gets
+         a clause at most, or is dropped.
+
+      2. Costs.
+
+         - 18 shapes: 9 unique shapes x 2 qualities. All three-string, all
+           easy to play, and closely related (minor is a one-note variation
+           of major), so the knowledge builds on itself.
+
+         - The full set fits on a single sheet of paper. [Verify. Should be
+           easily true for the 18 shapes, or for all 24 voicings.]
+
+         - Connecting the shapes to chord tones. Takes practice, but not a
+           daunting thing to memorize.
+
+         - How the learning goes: a big burst of initial study, then
+           periodic touch-ups over the long run. Say this once.
+
+         - Concede the limit: the knowledge is cheap; using it musically is
+           open-ended, as with everything on guitar.
+
+      3. Benefits.
+
+         - The shapes are moveable, so 18 shapes buy every major and minor
+           chord, in every key, across the whole neck: 12 voicings each.
+           (Keep this point from the old snippet; it is the multiplier.)
+
+         - A high percentage of the chords in songs are major or minor, and
+           these voicings are all practical.
+
+         - Last, because strongest and because it echoes the title: the
+           neckwide grid of shapes is a mental and visual framework for
+           staying oriented on the fretboard and spotting nearby musical
+           possibilities.
+
+      4. What comes later. One sentence: neighborhoods and overlays are what
+         this foundation makes possible, not part of the deal being priced
+         here.
+
+      5. Close. If only someone had pointed me toward triads in the early
+         1980s instead of those old-school cowboy chord books, my learning
+         would have gone a lot faster. [image: chord book page] One or two
+         sentences, rueful rather than polemical; ties back to the 40 years
+         in "Why triads?".
+
+    Dropped
+
+      - The complaint about full-grip cowboy chords for beginners.
+
+      - Neighborhoods as part of the costs and benefits.
+
+      - The chord-book page as a cost comparison (it moves to the close).
+
+OLD SNIPPET:
+
+    Because the technical explanation for triad construction is quite simple,
+    and because some readers might already know this material, it is easy to
+    gloss over how powerful this knowledge can be. We started with C major
+    triads and we have 12 voicings to memorize (or 9 unique shapes, since the
+    two lowest string sets are structurally identical). But those shapes are
+    **moveable**, which means the same shapes work for all major triads. In
+    other words, at the cost of memorizing a tiny amount of information, we
+    have a way to play every major triad across the full neck. And the shapes
+    are easy to play. Indeed, they are easier to play than most of the
+    full-grip, open-position cowboy chords shoved at beginner guitarists in
+    most guitar education. Easy to memorize, easy to play, versatile (all
+    major triads, not just specific grips), and exhaustive (covering the full
+    neck). If you have ever used an old-school guitar chord book, you realize
+    how misconceived and impotent they were relative to teaching a beginner
+    about triads.
+
+RAW NOTES:
+
+    The current blurb above is a quick burst of thoughts, plus some polemics.
+
+    Although I hold some spicy opinions on the topic of guitar (mis)education,
+    that probably deserves an essay of its own where I can really dig in and
+    push the rhetorical buttons.
+
+    Maybe a better conclusion is not to complain about full-grip cowboy chords
+    (a terrible thing to ask beginners to play: physically difficult and not
+    flexible/powerful knowledge) but to push simultaneously against two
+    things:
+
+      - In spite of my practicing advice, studying triads might seem daunting.
+
+      - And some YouTube guitar instruction promotes itself by offering simple
+        ways to learn the "difficult" subject of triads.
+
+    Both of those are incorrect if you think about the topic in strict
+    cost-benefit terms. The biggest increment of immediate guitar playing
+    improvement -- at least in my experience -- comes from the core program
+    described in the advice section (maj, min, and two of the neighborhoods).
+
+    Benefits:
+
+      - A high % of chords in songs are major or minor. You obtain fluency in
+        playing them across the neck -- 12 voicings each. And the chords are
+        all easy to play -- super practical.
+
+      - That neckwide grid of shapes creates a mental/visual framework for
+        getting yourself oriented on the fretboard and spotting nearby musical
+        possibilities.
+
+      - And you get exposure to the idea of seeing chords nearby those triads
+        -- and fluency in two high-value use examples.
+
+    Costs are quite meagre:
+
+      - 9 shapes x 2 qualities: 18 3-string shapes. Roughly equivalent to one
+        page from one of those old-school chord books [include image]. But
+        this page is even simpler than those books, because they are all
+        three-string shapes, and the shapes are closely related: the knowledge
+        builds upon itself.
+
+      - Some work to connect the shapes to chord tones. Takes some practice,
+        but not a daunting thing to memorize. This is also the kind of thing
+        where you make progress in chunks: big burst in the initial studying;
+        with periodic reminders/touchups to solidify the knowledge and make it
+        more fluent. This can be a long-term project that does not require a
+        huge time commitment.
+
+      - Some work to learn the two neighborhood sequences. Sort of like
+        learning another batch of shapes. More work, yes, but not a massive
+        volume of material -- approx equiv to the 18 shapes above. Same point
+        here: you learn it in one burst of study; periodic refresher/reminder
+        work over the long run as you come across usage opportunities.
 
