@@ -3,12 +3,12 @@ title: "Seeing the fretboard through triads"
 
 excerpt: >
 
-  For 40 years I usually knew no more than a few voicings per chord, clustered
-  in familiar spots. Triads gave me many ways to play every chord, up and down
-  the neck, and they became the way I visualize the fretboard. This essay
-  provides a systematic route to them: why these shapes, how they connect
-  across the neck, how they evolve into other chords, and how to start
-  practicing them.
+  Like many intermediate guitarists, I knew no more than a few voicings per
+  chord, clustered in familiar spots. Triads gave me many ways to play every
+  chord, up and down the neck, and they became the way I visualize the
+  fretboard. This essay provides a systematic route to them: why these shapes,
+  how they connect across the neck, how they evolve into other chords, and how
+  to start practicing them.
 
 ---
 
@@ -43,9 +43,9 @@ Create the other diagrams needed in the essay.
 
 ## Why triads?
 
-I have played guitar for nearly 50 years, and for the first 40 if someone
-asked me to play a basic chord like Am I would have reached mainly for two
-options:
+Before I studied triads, I was a self-taught intermediate guitarist. If
+someone asked me to play a basic chord like Am, I would have reached mainly
+for two options:
 
     [diag: standard Am voicings: open strings and at 5th]
 
@@ -60,16 +60,17 @@ blues scales. Depending on a song's key, I could move around with some freedom
 on limited parts of the fretboard, but there were not many comforts zones and
 I could easily find myself lost.
 
-Now things are much better. I can fluidly play an Am using nine shapes, all of
-them practical, spannning across the full neck. I can do the same for any
-major or minor chord. Those shapes are not just a collection of grips that one
-might see in a standard chord book. To the contrary, the shapes are
-foundational: they help to organize my knowledge of music theory and, even
-more important, provide a lens through which I visualize the fretboard. I tend
-to see most chord voicings in relation to the major and minor triads. When
-learning songs I locate the melody or solo notes relative to the relevant
-triads. And when improvising, the triads provide likely landing spots and
-reference points.
+Now things are much better. Much of that comes from practicing more, and with
+more focus. But the change in how I see the fretboard comes from triads. I can
+fluidly play an Am using nine shapes, all of them practical, spannning across
+the full neck. I can do the same for any major or minor chord. Those shapes
+are not just a collection of grips that one might see in a standard chord
+book. To the contrary, the shapes are foundational: they help to organize my
+knowledge of music theory and, even more important, provide a lens through
+which I visualize the fretboard. I tend to see most chord voicings in relation
+to the major and minor triads. When learning songs I locate the melody or solo
+notes relative to the relevant triads. And when improvising, the triads
+provide likely landing spots and reference points.
 
 The internet has no shortage of triad lessons, some quite good. But most begin
 by handing you the shapes and telling you to memorize them. It is good advice,
@@ -548,20 +549,8 @@ The larger benefit is harder to count precisely. Laid out across the neck, the
 shapes form a grid. Wherever your hand happens to be, familiar triads are
 close by. That keeps you oriented, and it lets you spot the musical
 possibilities around you: the next chord in the progression, a melody note, a
-place to land a phrase. This is what I mean by seeing the fretboard through
+place to land a phrase. That is what it means to see the fretboard through
 triads.
-
-[the ending material drifts off -- it's not working as-is]
-
-The triad neighborhoods and overlays build on that foundation. They are worth
-learning, but they can wait until your are fluent with the major and minor
-triads.
-
-If someone had pointed me toward triads in the early 1980s, instead of toward
-chord books like the one below, I would have learned the guitar a good deal
-faster. As it was, it took me 40 years to find them.
-
-    [image: a page from an old-school chord book]
 
 --------
 
