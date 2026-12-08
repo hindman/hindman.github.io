@@ -3,12 +3,13 @@ title: "Seeing the fretboard through triads"
 
 excerpt: >
 
-  Like many intermediate guitarists, I knew no more than a few voicings per
+  Like many intermediate guitarists, I used to get by on a few voicings per
   chord, clustered in familiar spots. Triads gave me many ways to play every
-  chord, up and down the neck, and they became the way I visualize the
-  fretboard. This essay provides a systematic route to them: why these shapes,
-  how they connect across the neck, how they evolve into other chords, and how
-  to start practicing them.
+  major and minor chord, up and down the neck, and they became the way I
+  visualize the fretboard. This essay provides a systematic route to them:
+  where the shapes come from, how they form a grid across the neck, how they
+  lead to other chords, and how to practice them. A companion reference page
+  has the full set of diagrams.
 
 ---
 
@@ -71,11 +72,15 @@ to the major and minor triads. When learning songs I locate the melody or solo
 notes relative to the relevant triads. And when improvising, the triads
 provide likely landing spots and reference points.
 
-The internet has no shortage of triad lessons, some quite good. But most begin
-by handing you the shapes and telling you to memorize them. It is good advice,
-as far as it goes, but this essay tries to provide a sharper rationale for the
-triad shapes that everyone teaches and points toward some of the connections
-you can make between triads and other chords.
+The internet has no shortage of triad lessons, some quite good. What this
+essay offers is several useful things in one place. It starts with the basics
+that most lessons cover: how the shapes are derived from one another, and how
+they combine into a grid that spans the neck. It then takes a more organized
+look at two extended topics, both of them ways that triads lead to other
+chords: moving a single note, and playing a triad over a different underlying
+harmony. A practice plan follows, with links to video lessons on using triads
+musically. And the Triads Reference Page holds the complete set of diagrams
+and tables.
 
 ## Triad construction
 
