@@ -387,3 +387,65 @@ Notes to ourselves:
 
 #### Minor triads over a dominant 7 chord {#fam-dom-min}
 
+## DIAGRAM METADATA
+
+----
+
+Major C triad
+maj-c-root-set1
+sets 1 3 5 --invs 0 --sets 1
+
+Major triads, by string set (key C)
+sets-maj
+sets 1 3 5
+
+Minor triads, by string set (key C)
+sets-min
+sets 1 b3 5
+
+Diminished triads, by string set (key C)
+sets-dim
+sets 1 b3 b5
+
+Augmented triads, by string set (key C)
+sets-aug
+sets 1 3 #5
+
+----
+
+Major triads, by stack (key C)
+stacks-maj
+invs 1 3 5 1 3 5
+
+Minor triads, by stack (key C)
+stacks-min
+invs 1 b3 5 1 b3 5
+
+Diminished triads, by stack (key C)
+stacks-dim
+invs 1 b3 b5 1 b3 b5
+
+Augmented triads, by stack (key C)
+stacks-aug
+invs 1 3 #5 1 3 #5
+
+----
+
+Major triads, by inversion (key C)
+invs-maj
+invs 1 3 5
+
+Minor triads, by inversion (key C)
+invs-min
+invs 1 b3 5
+
+Diminished triads, by inversion (key C)
+invs-dim
+invs 1 b3 b5
+
+Augmented triads, by inversion (key C)
+invs-aug
+invs 1 3 #5
+
+----
+

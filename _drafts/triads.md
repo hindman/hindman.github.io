@@ -119,16 +119,16 @@ styles, the two upper string sets are where much of the action happens: chord
 voicings that cut through, plus the melodies and solos that sit on top of
 them.
 
-| String set |
-| ---------- |
-| 3-2-1      |
-| 4-3-2      |
-| 5-4-3      |
-| 6-5-4      |
+| String set | Strings |
+| ---------- | ------- |
+| Set 1      | 1-2-3   |
+| Set 2      | 2-3-4   |
+| Set 3      | 3-4-5   |
+| Set 4      | 4-5-6   |
 
 We can start with a root position triad on string set `3-2-1`:
 
-    [img: C maj triad, root position, strings 3-2-1]
+    [img: C maj triad, root position, string set 1]
 
 Starting from any chord voicing, to find its next highest inversion is simple:
 on each string, advance the chord tone to the next one up the neck. In our
@@ -209,12 +209,12 @@ See the Triads Reference Page the full roster of triad stacks:
 When you learn triads, memorizing the shapes tends to go reasonably fast. What
 lags is knowing what is inside them: fluently grabbing a shape without
 immediately knowing which of its notes is the root, or which inversion you are
-playing. This diagram groups the triads by inversion (the rows) across all
-string sets (the columns):
+playing. This diagram groups the triads by inversion: each neck shows one
+inversion, on all four string sets:
 
-    [diag: major triads, as a grid by inversion]
+    [diag: major triads, by inversion (invs-maj)]
 
-In each row, notice what stays the same and what changes. The constant is the
+On each neck, notice what stays the same and what changes. The constant is the
 intervals between each pair of chord tones. Pay attention to the shapes of
 those intervals and you will learn to connect the memorized shapes to the
 inversion name and, thus, its chord tones.
@@ -225,12 +225,21 @@ inversion name and, thus, its chord tones.
 | First inversion  | 3 5 1       | m3, P4    |
 | Second inversion | 5 1 3       | P4, M3    |
 
-What varies within the rows are the shapes — due to the way a guitar is tuned.
+What varies within each neck are the shapes — due to the way a guitar is tuned.
 The rule is simple to state: when a shape moves to a higher string set, the
 chord tone that lands on the B string moves up one fret; and when moving to a
 lower string set, the chord tone that lands on the G string moves down one
 fret. Becoming fluent in this kind of shape shifting is not easy, but close
 triads are an excellent vehicle to practice the skill.
+
+See the Triads Reference Page for all four triad qualities, by inversion:
+
+| Quality    | Triads, by inversion |
+| ---------- | -------------------- |
+| Major      | [LINK]               |
+| Minor      | [LINK]               |
+| Diminished | [LINK]               |
+| Augmented  | [LINK]               |
 
 ## Triad neighborhoods
 
@@ -361,7 +370,7 @@ the two triads easy to learn together and very practical to use in various
 combinations to spice up and add movement to an A7 harmony.
 
     [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1, title "Em and
-    F#m over A7, string set 3-2-1"]
+    F#m over A7, string set 1"]
 
     [footnote: credit David Hamburger with teaching me this useful blues move.
     That example played a big part in pushing me to think about this topic
