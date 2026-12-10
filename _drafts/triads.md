@@ -9,7 +9,7 @@ excerpt: >
   visualize the fretboard. This essay provides a systematic route to them:
   where the shapes come from, how they form a grid across the neck, how they
   lead to other chords, and how to practice them. A companion reference page
-  has the full set of diagrams.
+  has a large set of diagrams.
 
 ---
 
@@ -53,34 +53,25 @@ I understood in an abstract way that there were other ways to voice the chord,
 but I had no fluency with them and they did not affect how I thought about
 what I was playing.
 
-At the same time, I lacked the ability to fluidity navigate the fretboard when
+At the same time, I lacked the ability to fluidly navigate the fretboard when
 trying to improvise. I had learned the common scale diagrams for the major
 scale and its modes, as well as the major pentatonic, minor pentatonic, and
 blues scales. Depending on a song's key, I could move around with some freedom
-on limited parts of the fretboard, but there were not many comforts zones and
+on limited parts of the fretboard, but there were not many comfort zones and
 I could easily find myself lost.
 
 Now things are much better. Much of that comes from practicing more, and with
-more focus. But the change in how I see the fretboard comes from triads. I can
-fluidly play an Am using nine shapes, all of them practical, spannning across
-the full neck. I can do the same for any major or minor chord. Those shapes
-are not just a collection of grips that one might see in a standard chord
-book. To the contrary, the shapes are foundational: they help to organize my
-knowledge of music theory and, even more important, provide a lens through
-which I visualize the fretboard. I tend to see most chord voicings in relation
-to the major and minor triads. When learning songs I locate the melody or solo
-notes relative to the relevant triads. And when improvising, the triads
-provide likely landing spots and reference points.
+more focus, but that takes time, which most of us have in short supply.
+Another change came from something smaller and more tractable: learning
+triads. I can play an Am using nine practical shapes spanning the full neck,
+and I can do the same for any major or minor chord. More important, those shapes have
+become a framework: the lens through which I see the fretboard.
 
-The internet has no shortage of triad lessons, some quite good. What this
-essay offers is several useful things in one place. It starts with the basics
-that most lessons cover: how the shapes are derived from one another, and how
-they combine into a grid that spans the neck. It then takes a more organized
-look at two extended topics, both of them ways that triads lead to other
-chords: moving a single note, and playing a triad over a different underlying
-harmony. A practice plan follows, with links to video lessons on using triads
-musically. And the Triads Reference Page holds the complete set of diagrams
-and tables.
+The internet has no shortage of triad lessons, some quite good. This essay
+gathers the essentials in one place: the shapes and how they fit together; the
+ways triads lead to other chords; how to practice triads; several links to
+video lessons on using them musically; and a triads reference page [add link]
+with many neck diagrams and tables covering the subject.
 
 ## Triad construction
 
@@ -535,12 +526,14 @@ neck. Major and minor chords make up a large share of the chords you are
 likely to play, so that single-page worth of knowledge is doing a lot of
 useful work.
 
-The larger benefit is harder to count precisely. Laid out across the neck, the
-shapes form a grid. Wherever your hand happens to be, familiar triads are
-close by. That keeps you oriented, and it lets you spot the musical
-possibilities around you: the next chord in the progression, a melody note, a
-place to land a phrase. That is what it means to see the fretboard through
-triads.
+The larger benefit is harder to count. Laid out across the neck, the shapes
+form a grid, and that grid becomes a framework for much of what you play.
+Other chord voicings make sense as variations on nearby triads. Melody and
+solo notes have locations relative to the chord of the moment. When
+improvising, the triads offer landing spots and reference points. And wherever
+your hand happens to be, familiar shapes are close by, so you stay oriented
+instead of retreating to a few comfort zones. That is what it means to see the
+fretboard through triads.
 
 --------
 
@@ -571,5 +564,4 @@ triads.
     symmetry, where all of the chord tones are exactly 4 frets from their
     neighbors. In practical terms, that translates into having to memorize
     only one shape per string set.
-
 
