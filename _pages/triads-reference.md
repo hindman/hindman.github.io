@@ -20,6 +20,11 @@ toc_icon: 'guitar'
       ### Minor {#minor-st}
       ### Diminished {#diminished-st}
       ### Augmented {#augmented-st}
+    ## Triads, by inversion
+      ### Major {#major-inv}
+      ### Minor {#minor-inv}
+      ### Diminished {#diminished-inv}
+      ### Augmented {#augmented-inv}
     ## Triad neighborhoods
       ### Major {#major-nb}
       ### Minor {#minor-nb}
@@ -41,6 +46,7 @@ toc_icon: 'guitar'
         #### Minor triads over a major chord {#fam-maj-min}
         #### Minor triads over a minor chord {#fam-min-min}
         #### Minor triads over a dominant 7 chord {#fam-dom-min}
+    ## DIAGRAM METADATA
 
 -->
 
@@ -64,6 +70,16 @@ toc_icon: 'guitar'
 
 ### Augmented {#augmented-st}
 
+## Triads, by inversion
+
+### Major {#major-inv}
+
+### Minor {#minor-inv}
+
+### Diminished {#diminished-inv}
+
+### Augmented {#augmented-inv}
+
 ## Triad neighborhoods
 
 Each section in these tables starts from a major or minor triad and moves one
@@ -72,14 +88,13 @@ chords in full, the Chord column names the chord the tones imply.
 
 <!--
 
-Notes on neck images:
-  - One image per table row:
-    - "Implies" value is the link.
+Notes on neck diagrams:
+  - One `fretwork-sets` diagram per table row:
+    - "Chord" cell values have the links.
     - Do it for all rows: complete is easier than having reasons.
-    - Neck view, not grid.
-  - Key: C.
-  - Starting rows: can link to the regular maj/min necks.
-  - File names and linking mechanism: TBD.
+    - The diagrams go in the next section: "## Neighborhood chords".
+  - Key of C (like the other diagrams).
+  - Starting rows: can link to the regular fretwork-sets maj/min diagrams.
 
 -->
 
@@ -446,6 +461,98 @@ invs 1 b3 b5
 Augmented triads, by inversion (key C)
 invs-aug
 invs 1 3 #5
+
+----
+
+Dom7 rootless chords, by string set (key C, 3 5 b7)
+nb-dom7-rootless
+sets b7 3 5
+
+Dom7 shell chords, by string set (key C, 1 3 b7)
+nb-dom7-shell
+sets 1 3 b7
+
+Dom7 power chords, by string set (key C, 1 5 b7)
+nb-dom7-power
+sets 1 5 b7
+
+Maj7 rootless chords, by string set (key C, 3 5 7)
+nb-maj7-rootless
+sets 7 3 5
+
+Maj7 shell chords, by string set (key C, 1 3 7)
+nb-maj7-shell
+sets 1 3 7
+
+Min7 rootless chords, by string set (key C, b3 5 b7)
+nb-min7-rootless
+sets b7 b3 5
+
+Min7 shell chords, by string set (key C, 1 b3 b7)
+nb-min7-shell
+sets 1 b3 b7
+
+Min(maj7) rootless chords, by string set (key C, b3 5 7)
+nb-minmaj7-rootless
+sets 7 b3 5
+
+Min(maj7) shell chords, by string set (key C, 1 b3 7)
+nb-minmaj7-shell
+sets 1 b3 7
+
+Maj6 rootless chords, by string set (key C, 3 5 6)
+nb-maj6-rootless
+sets 6 3 5
+
+Maj6 shell chords, by string set (key C, 1 3 6)
+nb-maj6-shell
+sets 1 3 6
+
+Min6 rootless chords, by string set (key C, b3 5 6)
+nb-min6-rootless
+sets 6 b3 5
+
+Min6 shell chords, by string set (key C, 1 b3 6)
+nb-min6-shell
+sets 1 b3 6
+
+Sus2 chords, by string set (key C, 1 2 5)
+nb-sus2
+sets 1 2 5
+
+Sus4 chords, by string set (key C, 1 4 5)
+nb-sus4
+sets 1 4 5
+
+Add9 chords, by string set (key C, 3 5 9)
+nb-add9
+sets 9 3 5
+
+Min(add9) chords, by string set (key C, b3 5 9)
+nb-minadd9
+sets 9 b3 5
+
+Dom7b9 chords, by string set (key C, 3 5 b9)
+nb-dom7b9
+sets b9 3 5
+
+Maj(b5) chords, by string set (key C, 1 3 b5)
+nb-majb5
+sets 1 3 b5
+
+Min(b9) chords, by string set (key C, b3 5 b9)
+nb-minb9
+sets b9 b3 5
+
+Min(b6) chords, by string set (key C, 1 b3 #5)
+nb-minb6
+sets 1 b3 #5
+
+----
+
+Major triad, lower the 3 (key C, string set 1)
+maj-lower3-set1
+chords 1 3 5 --voice 3 b3 2 --labels maj min sus2 --sets 1
 
 ----
 

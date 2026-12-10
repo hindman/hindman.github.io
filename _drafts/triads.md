@@ -195,7 +195,7 @@ shapes — running horizontally on string sets and vertically in stacks —
 gives you a neck-spanning grid for visualizing the fretboard and keeping
 yourself oriented.
 
-See the Triads Reference Page the full roster of triad stacks:
+See the Triads Reference Page for the full roster of triad stacks:
 
 | Quality    | Triads, by stack |
 | ---------- | ---------------- |
@@ -253,9 +253,7 @@ of a major triad, made by lowering its `3` by one fret. But we do not have to
 stop there. Lowering the `3` one more fret yields another useful chord
 quality, a sus2.
 
-    [diag: fretwork chords 1 3 5 --voice 3 b3 2 --labels maj min sus2,
-    title "C major: lower the 3". One string set only; pick whichever
-    reads best (default set 1).]
+    [diag: major triad, lower the 3 (maj-lower3-set1)]
 
 Any voice of a triad can be moved this way, up or down, and each move lands on
 some chord quality, common or obscure. Two moves are especially useful —
@@ -278,9 +276,7 @@ ways to play each.
 | "         | 3     | "          | "         | `b7`      | dom7   |
 | "         | 4     | "          | "         | `7`       | maj7   |
 
-    [links: prominent, one line right under the table. Reference page
-    diagrams for the major neighborhoods: lower the 1, raise the 5 (each a
-    fretwork chords diagram, all string sets).]
+    [link: ref page, major neighborhood table (#major-nb)]
 
 Starting from a minor triad, the situation is the analogous: two ways each to
 play min(maj7), min7, and min6.
@@ -298,8 +294,7 @@ play min(maj7), min7, and min6.
 | "         | 3     | "          | "         | `b7`      | min7      |
 | "         | 4     | "          | "         | `7`       | min(maj7) |
 
-    [links: same treatment as the major table. Reference page diagrams for
-    the minor neighborhoods: lower the 1, raise the 5.]
+    [link: ref page, minor neighborhood table (#minor-nb)]
 
 Played in order, these paths are line clichés: one voice moving stepwise
 against an otherwise static chord. You will recognize them as some of the most
@@ -327,10 +322,9 @@ the chord's identity clear. The playability of these simple voicings — and
 the fact that you can find them all over the neck — tends to outweigh their
 lack of completeness.
 
-    [diag: fretwork sets 3 5 b7, title "C7, rootless (3 5 b7), by string
-    set"]
+    [diag: dom7 rootless (nb-dom7-rootless)]
 
-    [diag: fretwork sets 1 3 b7, title "C7, shell (1 3 b7), by string set"]
+    [diag: dom7 shell (nb-dom7-shell)]
 
 A third kind comes from moving two voices at once: raise both the `3` and
 the `5` of a major triad by three frets, and `1 3 5` becomes `1 5 b7`. The
@@ -339,8 +333,7 @@ to major or minor, which is exactly why it suits the blues, where that line
 is often blurred. On the lower string sets especially, it is a strong,
 punchy voicing of the dominant 7th.
 
-    [diag: fretwork sets 1 5 b7, title "C7, power b7 (1 5 b7), by string
-    set"]
+    [diag: dom7 power (nb-dom7-power)]
 
 ## Triad overlays
 
