@@ -19,6 +19,7 @@
 #   inv metrics
 #   inv test
 #   inv render PATH [--print]
+#   inv diagrams NAME
 #
 ####
 
@@ -27,6 +28,7 @@ import os
 import pyperclip
 import re
 import requests
+import shlex
 import time
 import yaml
 
@@ -97,7 +99,7 @@ APPS = cons(
     ),
 )
 
-NOHUP_FMT = "nohup {cmd} > {log_file} 2>&1 & echo $! >| {pid_file}"
+NOHUP_FMT = 'nohup {cmd} > {log_file} 2>&1 & echo $! >| {pid_file}'
 
 KILL_SENTINEL = '0'
 
@@ -447,6 +449,29 @@ def render(c, path, should_print = False):
     else:
         pyperclip.copy(text)
         print('# Page text copied.')
+
+@task
+def diagrams(c, name):
+    '''
+    Creates fretwork SVG diagrams from _data/diagrams/NAME.yml: NAME
+    '''
+    # Each entry has a title, a file name (no extension), and the
+    # fretwork command. Output goes to assets/images/NAME/.
+    entries = yaml.safe_load(read_file(f'_data/diagrams/{name}.yml'))
+    keys = {'title', 'file', 'cmd'}
+    for e in entries:
+        if set(e) != keys:
+            raise ValueError(f'Bad diagram entry: {e}')
+
+    # Create the diagrams.
+    out_dir = f'assets/images/{name}'
+    c.run(f'mkdir -p {out_dir}')
+    for e in entries:
+        # Quote for the shell: a bare #5 would start a comment.
+        cmd = shlex.join(shlex.split(e['cmd']))
+        title = shlex.quote(e['title'])
+        out = f'{out_dir}/{e['file']}.svg'
+        c.run(f'{cmd} --svg --title {title} --out {out}')
 
 ####
 # Helpers.

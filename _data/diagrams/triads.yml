@@ -1,0 +1,213 @@
+# Triads, by string set
+
+- title: "Major C triad"
+  file:  maj-c-root-set1
+  cmd:   "fretwork sets 1 3 5 --invs 0 --sets 1"
+
+- title: "Major triads, by string set (key C)"
+  file:  sets-maj
+  cmd:   "fretwork sets 1 3 5"
+
+- title: "Minor triads, by string set (key C)"
+  file:  sets-min
+  cmd:   "fretwork sets 1 b3 5"
+
+- title: "Diminished triads, by string set (key C)"
+  file:  sets-dim
+  cmd:   "fretwork sets 1 b3 b5"
+
+- title: "Augmented triads, by string set (key C)"
+  file:  sets-aug
+  cmd:   "fretwork sets 1 3 #5"
+
+
+# Triads, by stack
+
+- title: "Major triads, by stack (key C)"
+  file:  stacks-maj
+  cmd:   "fretwork invs 1 3 5 1 3 5"
+
+- title: "Minor triads, by stack (key C)"
+  file:  stacks-min
+  cmd:   "fretwork invs 1 b3 5 1 b3 5"
+
+- title: "Diminished triads, by stack (key C)"
+  file:  stacks-dim
+  cmd:   "fretwork invs 1 b3 b5 1 b3 b5"
+
+- title: "Augmented triads, by stack (key C)"
+  file:  stacks-aug
+  cmd:   "fretwork invs 1 3 #5 1 3 #5"
+
+
+# Triads, by inversion
+
+- title: "Major triads, by inversion (key C)"
+  file:  invs-maj
+  cmd:   "fretwork invs 1 3 5"
+
+- title: "Minor triads, by inversion (key C)"
+  file:  invs-min
+  cmd:   "fretwork invs 1 b3 5"
+
+- title: "Diminished triads, by inversion (key C)"
+  file:  invs-dim
+  cmd:   "fretwork invs 1 b3 b5"
+
+- title: "Augmented triads, by inversion (key C)"
+  file:  invs-aug
+  cmd:   "fretwork invs 1 3 #5"
+
+
+# Neighborhood chords
+
+- title: "Dom7 rootless chords, by string set (key C, 3 5 b7)"
+  file:  nb-dom7-rootless
+  cmd:   "fretwork sets b7 3 5"
+
+- title: "Dom7 shell chords, by string set (key C, 1 3 b7)"
+  file:  nb-dom7-shell
+  cmd:   "fretwork sets 1 3 b7"
+
+- title: "Dom7 power chords, by string set (key C, 1 5 b7)"
+  file:  nb-dom7-power
+  cmd:   "fretwork sets 1 5 b7"
+
+- title: "Maj7 rootless chords, by string set (key C, 3 5 7)"
+  file:  nb-maj7-rootless
+  cmd:   "fretwork sets 7 3 5"
+
+- title: "Maj7 shell chords, by string set (key C, 1 3 7)"
+  file:  nb-maj7-shell
+  cmd:   "fretwork sets 1 3 7"
+
+- title: "Min7 rootless chords, by string set (key C, b3 5 b7)"
+  file:  nb-min7-rootless
+  cmd:   "fretwork sets b7 b3 5"
+
+- title: "Min7 shell chords, by string set (key C, 1 b3 b7)"
+  file:  nb-min7-shell
+  cmd:   "fretwork sets 1 b3 b7"
+
+- title: "Min(maj7) rootless chords, by string set (key C, b3 5 7)"
+  file:  nb-minmaj7-rootless
+  cmd:   "fretwork sets 7 b3 5"
+
+- title: "Min(maj7) shell chords, by string set (key C, 1 b3 7)"
+  file:  nb-minmaj7-shell
+  cmd:   "fretwork sets 1 b3 7"
+
+- title: "Maj6 rootless chords, by string set (key C, 3 5 6)"
+  file:  nb-maj6-rootless
+  cmd:   "fretwork sets 6 3 5"
+
+- title: "Maj6 shell chords, by string set (key C, 1 3 6)"
+  file:  nb-maj6-shell
+  cmd:   "fretwork sets 1 3 6"
+
+- title: "Min6 rootless chords, by string set (key C, b3 5 6)"
+  file:  nb-min6-rootless
+  cmd:   "fretwork sets 6 b3 5"
+
+- title: "Min6 shell chords, by string set (key C, 1 b3 6)"
+  file:  nb-min6-shell
+  cmd:   "fretwork sets 1 b3 6"
+
+- title: "Sus2 chords, by string set (key C, 1 2 5)"
+  file:  nb-sus2
+  cmd:   "fretwork sets 1 2 5"
+
+- title: "Sus4 chords, by string set (key C, 1 4 5)"
+  file:  nb-sus4
+  cmd:   "fretwork sets 1 4 5"
+
+- title: "Add9 chords, by string set (key C, 3 5 9)"
+  file:  nb-add9
+  cmd:   "fretwork sets 9 3 5"
+
+- title: "Min(add9) chords, by string set (key C, b3 5 9)"
+  file:  nb-minadd9
+  cmd:   "fretwork sets 9 b3 5"
+
+- title: "Dom7b9 chords, by string set (key C, 3 5 b9)"
+  file:  nb-dom7b9
+  cmd:   "fretwork sets b9 3 5"
+
+- title: "Maj(b5) chords, by string set (key C, 1 3 b5)"
+  file:  nb-majb5
+  cmd:   "fretwork sets 1 3 b5"
+
+- title: "Min(b9) chords, by string set (key C, b3 5 b9)"
+  file:  nb-minb9
+  cmd:   "fretwork sets b9 b3 5"
+
+- title: "Min(b6) chords, by string set (key C, 1 b3 #5)"
+  file:  nb-minb6
+  cmd:   "fretwork sets 1 b3 #5"
+
+
+# Triad neighborhoods
+
+- title: "Major triad, lower the 3 (key C, string set 1)"
+  file:  maj-lower3-set1
+  cmd:   "fretwork chords 1 3 5 --voice 3 b3 2 --labels maj min sus2 --sets 1"
+
+
+# Triad overlays and overlay families
+
+- title: "Minor triads on 5 and 6 over a dom7 chord, first inversion (key A, string set 1)"
+  file:  ov-dom-min-56-inv1
+  cmd:   "fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1 --nfrets 5"
+
+- title: "Minor triads on 5 and 6 over a dom7 chord (key A, string set 1)"
+  file:  ov-dom-min-56
+  cmd:   "fretwork overlays 5 6 --key A --base dom7 --sets 1"
+
+- title: "Minor triads over a major chord (key C, string set 1)"
+  file:  ovf-maj-min-set1
+  cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 1"
+
+- title: "Minor triads over a major chord (key C, string set 2)"
+  file:  ovf-maj-min-set2
+  cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 2"
+
+- title: "Minor triads over a major chord (key C, string set 3)"
+  file:  ovf-maj-min-set3
+  cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 3"
+
+- title: "Minor triads over a major chord (key C, string set 4)"
+  file:  ovf-maj-min-set4
+  cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 4"
+
+- title: "Minor triads over a minor chord (key C, string set 1)"
+  file:  ovf-min-min-set1
+  cmd:   "fretwork overlays 1 2 5 --base min --sets 1"
+
+- title: "Minor triads over a minor chord (key C, string set 2)"
+  file:  ovf-min-min-set2
+  cmd:   "fretwork overlays 1 2 5 --base min --sets 2"
+
+- title: "Minor triads over a minor chord (key C, string set 3)"
+  file:  ovf-min-min-set3
+  cmd:   "fretwork overlays 1 2 5 --base min --sets 3"
+
+- title: "Minor triads over a minor chord (key C, string set 4)"
+  file:  ovf-min-min-set4
+  cmd:   "fretwork overlays 1 2 5 --base min --sets 4"
+
+- title: "Minor triads over a dom7 chord (key C, string set 1)"
+  file:  ovf-dom-min-set1
+  cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 1"
+
+- title: "Minor triads over a dom7 chord (key C, string set 2)"
+  file:  ovf-dom-min-set2
+  cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 2"
+
+- title: "Minor triads over a dom7 chord (key C, string set 3)"
+  file:  ovf-dom-min-set3
+  cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 3"
+
+- title: "Minor triads over a dom7 chord (key C, string set 4)"
+  file:  ovf-dom-min-set4
+  cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 4"
+
