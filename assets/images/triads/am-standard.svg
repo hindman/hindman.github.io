@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="280" viewBox="0 0 552 280" font-family="Helvetica, Arial, sans-serif">
+<rect width="552" height="280" rx="8" fill="#ffffff"/>
+<text x="16" y="28" fill="#1c1f26" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="central">Standard Am voicings</text>
+<polygon points="156.0,53 159.75,58 156.0,63 152.25,58" fill="#6a6e73"/>
+<polygon points="236.0,53 239.75,58 236.0,63 232.25,58" fill="#6a6e73"/>
+<polygon points="316.0,53 319.75,58 316.0,63 312.25,58" fill="#6a6e73"/>
+<polygon points="396.0,53 399.75,58 396.0,63 392.25,58" fill="#6a6e73"/>
+<polygon points="510.0,53 513.75,58 510.0,63 506.25,58" fill="#6a6e73"/>
+<polygon points="522.0,53 525.75,58 522.0,63 518.25,58" fill="#6a6e73"/>
+<line x1="16" y1="250" x2="536" y2="250" stroke="#b4b9bf" stroke-width="1"/>
+<line x1="16" y1="218" x2="536" y2="218" stroke="#b4b9bf" stroke-width="1"/>
+<line x1="16" y1="186" x2="536" y2="186" stroke="#b4b9bf" stroke-width="1"/>
+<line x1="16" y1="154" x2="536" y2="154" stroke="#b4b9bf" stroke-width="1"/>
+<line x1="16" y1="122" x2="536" y2="122" stroke="#b4b9bf" stroke-width="1"/>
+<line x1="16" y1="90" x2="536" y2="90" stroke="#b4b9bf" stroke-width="1"/>
+<line x1="96" y1="90" x2="96" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="136" y1="90" x2="136" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="176" y1="90" x2="176" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="216" y1="90" x2="216" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="256" y1="90" x2="256" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="296" y1="90" x2="296" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="336" y1="90" x2="336" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="376" y1="90" x2="376" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="416" y1="90" x2="416" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="456" y1="90" x2="456" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="496" y1="90" x2="496" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="536" y1="90" x2="536" y2="250" stroke="#d3d7db" stroke-width="1"/>
+<line x1="56" y1="90" x2="56" y2="250" stroke="#6a6e73" stroke-width="4"/>
+<circle cx="36.0" cy="218" r="14" fill="#eceef1" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="116.0" cy="186" r="14" fill="#eceef1" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="116.0" cy="154" r="14" fill="#eceef1" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="76.0" cy="122" r="14" fill="#eceef1" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="36.0" cy="90" r="14" fill="#eceef1" stroke="#1c1f26" stroke-width="1.5"/>
+<circle cx="236.0" cy="250" r="14" fill="#4a5260"/>
+<circle cx="316.0" cy="218" r="14" fill="#4a5260"/>
+<circle cx="316.0" cy="186" r="14" fill="#4a5260"/>
+<circle cx="236.0" cy="154" r="14" fill="#4a5260"/>
+<circle cx="236.0" cy="122" r="14" fill="#4a5260"/>
+<circle cx="236.0" cy="90" r="14" fill="#4a5260"/>
+</svg>
