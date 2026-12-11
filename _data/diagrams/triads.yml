@@ -6,8 +6,8 @@
 
 # Triads, by string set
 
-- title: "Major C triad"
-  file:  maj-c-root-set1
+- title: "Major triad, root position (key C, string set 1)"
+  file:  maj-root-set1
   cmd:   "fretwork sets 1 3 5 --invs 0 --sets 1"
 
 - title: "Major triads, by string set (key C)"

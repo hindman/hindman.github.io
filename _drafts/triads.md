@@ -88,15 +88,15 @@ guitarists.
 A 3rd interval comes in two sizes: major (four frets) and minor (three frets).
 Stacking two of them in every possible way yields four combinations, each
 producing a different kind of triad, called its quality. Triads vary in
-quality based on their 3 and 5 chord tones, which can be natural, flat (b3 and
-b5), or sharp (#5).
+quality based on their `3` and `5` chord tones, which can be natural, flat
+(`b3` and `b5`), or sharp (`#5`).
 
 | 3rds | Triad quality | Chord tones |
 | ---- | ------------- | ----------- |
-| M M  | Augmented     | 1 3 #5      |
-| M m  | Major (M)     | 1 3 5       |
-| m M  | Minor (m)     | 1 b3 5      |
-| m m  | Diminished    | 1 b3 b5     |
+| M M  | Augmented     | `1 3 #5`    |
+| M m  | Major (M)     | `1 3 5`     |
+| m M  | Minor (m)     | `1 b3 5`    |
+| m m  | Diminished    | `1 b3 b5`   |
 
 This essay focuses on triads in close position (close triads, for short),
 where the three notes sit — you guessed it — as close together as possible, on
@@ -107,16 +107,16 @@ arrangements are called inversions.
 
 | Triad tones  | Inversion         |
 | ------------ | ----------------- |
-| 1 3 5        | Root position     |
-| 3 5 1        | First inversion   |
-| 5 1 3        | Second inversion  |
+| `1 3 5`      | Root position     |
+| `3 5 1`      | First inversion   |
+| `5 1 3`      | Second inversion  |
 
 ## Triads, by string set
 
 An effective way to organize your learning of the triad shapes is to begin
 horizontally along the neck — in other words, learn the triad inversions along
 one group of adjacent strings. There are four such string sets. I recommend
-starting on the highest string set, `3-2-1`, and working down. In many musical
+starting on the highest string set, 1-2-3, and working down. In many musical
 styles, the two upper string sets are where much of the action happens: chord
 voicings that cut through, plus the melodies and solos that sit on top of
 them.
@@ -128,12 +128,12 @@ them.
 | Set 3      | 3-4-5   |
 | Set 4      | 4-5-6   |
 
-We can start with a root position triad on string set `3-2-1`:
+We can start with a root position triad on string set 1-2-3:
 
 {%
     include figure
-    image_path="/assets/images/triads/maj-c-root-set1.svg"
-    alt="Major C triad"
+    image_path="/assets/images/triads/maj-root-set1.svg"
+    alt="Major triad, root position (key C, string set 1)"
 %}
 
 Starting from any chord voicing, to find its next highest inversion is simple:
@@ -226,9 +226,9 @@ inversion name and, thus, its chord tones.
 
 | Inversion        | Chord tones | Intervals |
 | ---------------- | ----------- | --------- |
-| Root position    | 1 3 5       | M3, m3    |
-| First inversion  | 3 5 1       | m3, P4    |
-| Second inversion | 5 1 3       | P4, M3    |
+| Root position    | `1 3 5`     | M3, m3    |
+| First inversion  | `3 5 1`     | m3, P4    |
+| Second inversion | `5 1 3`     | P4, M3    |
 
 What varies within each neck are the shapes — due to the way a guitar is tuned.
 The rule is simple to state: when a shape moves to a higher string set, the
@@ -363,7 +363,7 @@ underlying chord.
 
 To illustrate, consider a blues sitting on a I chord of A7. Within that
 context, a first-inversion Em triad consists of the open strings on the first
-string set: `G`, `B`, `E`. Relative to the A7, those notes are `b7`, `9`, and
+string set: G, B, E. Relative to the A7, those notes are `b7`, `9`, and
 `5`, implying an A9. Slide the same shape up two frets for an F#m triad, which
 has `1`, `3`, `13` and implies either an A13 or an A6 (the former if `b7` is
 active at the moment).
