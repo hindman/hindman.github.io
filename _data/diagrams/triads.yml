@@ -157,7 +157,7 @@
 
 - title: "Minor triads on 5 and 6 over a dom7 chord, first inversion (key A, string set 1)"
   file:  ov-dom-min-56-inv1
-  cmd:   "fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1 --nfrets 5"
+  cmd:   "fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1"
 
 - title: "Minor triads on 5 and 6 over a dom7 chord (key A, string set 1)"
   file:  ov-dom-min-56
