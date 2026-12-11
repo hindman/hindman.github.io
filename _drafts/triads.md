@@ -31,9 +31,11 @@ excerpt: >
 
 # TODO
 
-Diagram: standard Am voicings (Why triads?).
-
 Ref page: link to this essay (once its URL is known).
+
+Footnote: credit David Hamburger (Triad overlays placeholder).
+
+Ref page footnote: "triad overlay" is our term (Triad overlays intro).
 
 # Essay
 
@@ -43,7 +45,11 @@ Before I studied triads, I was a self-taught intermediate guitarist. If
 someone asked me to play a basic chord like Am, I would have reached mainly
 for two options:
 
-    [diag: standard Am voicings: open strings and at 5th]
+{%
+    include figure
+    image_path="/assets/images/triads/am-standard.svg"
+    alt="Standard Am voicings"
+%}
 
 I understood in an abstract way that there were other ways to voice the chord,
 but I had no fluency with them and they did not affect how I thought about
@@ -163,19 +169,6 @@ Page:
 | Minor      | [diagram][ref_ss_min] |
 | Diminished | [diagram][ref_ss_dim] |
 | Augmented  | [diagram][ref_ss_aug] |
-
-<!--
-
-Figure syntax:
-
-    {%
-        include figure
-        image_path="/assets/images/triad-inversions/invs.svg"
-        alt="Test image"
-        caption="Test image"
-    %}
-
--->
 
 ## Triads, by stack
 
@@ -572,9 +565,7 @@ fretboard through triads.
 [yt_farran_soloing]: https://www.youtube.com/watch?v=lj1rskI26zk
 [yt_farran_blues]: https://www.youtube.com/watch?v=oWEF6DPevro
 [yt_farran_low]: https://www.youtube.com/watch?v=NVlo2kE5Ads
-[yt_farran_spread]: https://www.youtube.com/watch?v=fvvIc93f-EU
 [yt_lee]: https://www.youtube.com/watch?v=3Gnzfe0_tdc
-[yt_farran_slide]: https://www.youtube.com/watch?v=pnLfSVxWNIE
 [yt_carillo]: https://www.youtube.com/watch?v=5EfGXzz3DGc
 
 [ref]: /triads-reference/

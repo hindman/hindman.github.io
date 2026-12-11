@@ -1,3 +1,9 @@
+# Why triads?
+
+- title: "Standard Am voicings"
+  file:  am-standard
+  cmd:   "fretwork dots x02210 577555 --plain"
+
 # Triads, by string set
 
 - title: "Major C triad"
