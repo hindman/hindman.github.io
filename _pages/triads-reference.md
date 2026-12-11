@@ -42,10 +42,10 @@ toc_icon: 'guitar'
       ### Overlays on a major chord {#ov-maj}
       ### Overlays on a minor chord {#ov-min}
       ### Overlays on a dominant 7 chord {#ov-dom7}
-      ### Overlay families {#ov-families}
-        #### Minor triads over a major chord {#fam-maj-min}
-        #### Minor triads over a minor chord {#fam-min-min}
-        #### Minor triads over a dominant 7 chord {#fam-dom-min}
+    ## Minor triad overlay families {#ov-families}
+      ### Over a major chord {#fam-maj-min}
+      ### Over a minor chord {#fam-min-min}
+      ### Over a dominant 7 chord {#fam-dom-min}
     ## DIAGRAM METADATA
 
 -->
@@ -370,39 +370,63 @@ colors, but altered dominant sounds built on `b9` or `b13` are out of scope.
 | "          | `b7`   | `b7 9 #11`  | dom9#11   |
 | "          | `7`    | `7 #9 5`    | .         |
 
-### Overlay families {#ov-families}
+## Minor triad overlay families {#ov-families}
+
+An overlay family is a group of triads of one quality that all work over the
+same underlying chord. Several members sit just two frets apart, so a family
+is easy to learn as a batch and to move between in playing. The three
+families here are all minor triads, over a major, minor, or dominant 7
+chord. In the table, Triad on gives each overlay's root relative to the
+underlying chord's root, and Sound names the chord the overlay implies.
+
+Each family has four diagrams, one per string set, all in the key of C. Each
+neck shows one triad's inversions, labeled as chord tones of the underlying
+chord. Small rings mark that chord's root.
+
+| Underlying chord           | Triad on | Sound     |
+| -------------------------- | -------- | --------- |
+| [Major](#fam-maj-min)      | `2`      | 6/9sus4   |
+| "                          | `3`      | maj7      |
+| "                          | `6`      | maj6      |
+| "                          | `7`      | maj9#11   |
+| [Minor](#fam-min-min)      | `1`      | min       |
+| "                          | `2`      | min6/9    |
+| "                          | `5`      | min9      |
+| [Dominant 7](#fam-dom-min) | `5`      | dom9      |
+| "                          | `6`      | dom13     |
+| "                          | `1`      | dom7#9    |
+| "                          | `2`      | dom13sus4 |
+
+### Over a major chord {#fam-maj-min}
+
+### Over a minor chord {#fam-min-min}
+
+### Over a dominant 7 chord {#fam-dom-min}
+
+## DIAGRAM METADATA
 
 <!--
 
-Notes to ourselves:
-  - Families: practical groups of same-quality overlays, learned as a batch
-    of nearby shapes around the underlying chord's root. All three are minor
-    triads, by overlay root:
+Idea to assess later: a one-page cheat sheet of the major and minor shapes.
 
-        Family  | Stable  | Spicy
-        maj-min | 2 3 6   | 7
-        min-min | (1) 2 5 | .
-        dom-min | 2 5 6   | 1
-
-    (1) = the underlying chord's own triad: the home shape the others slide from.
-  - Each family gets all four string sets: one fretwork overlays diagram
-    per set, a neck per root (maj-min 16 necks, min-min 12, dom-min 16).
-  - The essay shows only dom-min on string set 1 and links here.
-  - Diagram commands (key TBD; A used in prototyping):
-        fretwork overlays 2 3 6 7 --sets N --svg
-        fretwork overlays 1 2 5 --base min --sets N --svg
-        fretwork overlays 5 6 1 2 --sets N --svg
-  - Image file naming and location: TBD.
+  - Purpose: back up the essay conclusion's "single sheet of paper" claim;
+    a printable memorization aid, alongside (not replacing) the full-neck
+    diagrams. Link it from that line in the conclusion.
+  - Layout: two blocks side by side, Major and Minor. Each is a 3x3 grid of
+    small moveable shape tiles: columns = Root, 1st, 2nd; rows = Set 1,
+    Set 2, Sets 3+4 (those two sets share shapes). 18 tiles in all.
+  - Tile: a 3-string mini-neck, only the frets the shape needs, no fret
+    numbers. Chord-tone labels on every dot, root highlighted.
+  - Pairing: each minor tile sits in the same grid spot as its major twin,
+    so the 3 -> b3 change is visible at a glance.
+  - Footer: shapes are moveable (place the root on the note you want); sets
+    3 and 4 share shapes.
+  - Cost: fretwork can't draw it; needs a new "tiles" view (fixed-width
+    mini-necks, grid layout). Roughly the size of the overlays view.
+  - Maybe later: a second page for diminished and augmented.
+  - Timing: after the main diagrams exist and the prose settles.
 
 -->
-
-#### Minor triads over a major chord {#fam-maj-min}
-
-#### Minor triads over a minor chord {#fam-min-min}
-
-#### Minor triads over a dominant 7 chord {#fam-dom-min}
-
-## DIAGRAM METADATA
 
 ----
 
@@ -553,6 +577,64 @@ sets 1 b3 #5
 Major triad, lower the 3 (key C, string set 1)
 maj-lower3-set1
 chords 1 3 5 --voice 3 b3 2 --labels maj min sus2 --sets 1
+
+----
+
+Minor triads on 5 and 6 over a dominant 7 chord, first inversion (key A, string set 1)
+ov-dom-min-56-inv1
+overlays 5 6 --key A --base dom7 --sets 1 --invs 1 --nfrets 5
+
+Minor triads on 5 and 6 over a dominant 7 chord (key A, string set 1)
+ov-dom-min-56
+overlays 5 6 --key A --base dom7 --sets 1
+
+Minor triads over a major chord (key C, string set 1)
+ovf-maj-min-set1
+overlays 2 3 6 7 --base maj --sets 1
+
+Minor triads over a major chord (key C, string set 2)
+ovf-maj-min-set2
+overlays 2 3 6 7 --base maj --sets 2
+
+Minor triads over a major chord (key C, string set 3)
+ovf-maj-min-set3
+overlays 2 3 6 7 --base maj --sets 3
+
+Minor triads over a major chord (key C, string set 4)
+ovf-maj-min-set4
+overlays 2 3 6 7 --base maj --sets 4
+
+Minor triads over a minor chord (key C, string set 1)
+ovf-min-min-set1
+overlays 1 2 5 --base min --sets 1
+
+Minor triads over a minor chord (key C, string set 2)
+ovf-min-min-set2
+overlays 1 2 5 --base min --sets 2
+
+Minor triads over a minor chord (key C, string set 3)
+ovf-min-min-set3
+overlays 1 2 5 --base min --sets 3
+
+Minor triads over a minor chord (key C, string set 4)
+ovf-min-min-set4
+overlays 1 2 5 --base min --sets 4
+
+Minor triads over a dominant 7 chord (key C, string set 1)
+ovf-dom-min-set1
+overlays 5 6 1 2 --base dom7 --sets 1
+
+Minor triads over a dominant 7 chord (key C, string set 2)
+ovf-dom-min-set2
+overlays 5 6 1 2 --base dom7 --sets 2
+
+Minor triads over a dominant 7 chord (key C, string set 3)
+ovf-dom-min-set3
+overlays 5 6 1 2 --base dom7 --sets 3
+
+Minor triads over a dominant 7 chord (key C, string set 4)
+ovf-dom-min-set4
+overlays 5 6 1 2 --base dom7 --sets 4
 
 ----
 

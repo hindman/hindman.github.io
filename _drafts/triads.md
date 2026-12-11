@@ -352,9 +352,7 @@ string set: `G`, `B`, `E`. Relative to the A7, those notes are `b7`, `9`, and
 has `1`, `3`, `13` and implies either an A13 or an A6 (the former if `b7` is
 active at the moment).
 
-    [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1
-    --nfrets 5, title "Em and F#m over A7". Needs fretwork change: for
-    overlays, --invs should select the overlay triad's own inversion.]
+    [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1 --nfrets 5]
 
 Now recall the inversion process from earlier. If first-inversion Em and F#m
 work over A7, so do the other inversions (they all consist of the same notes).
@@ -362,8 +360,7 @@ In each inversion, F#m is the same shape as Em, two frets higher. That makes
 the two triads easy to learn together and very practical to use in various
 combinations to spice up and add movement to an A7 harmony.
 
-    [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1, title "Em and
-    F#m over A7, string set 1"]
+    [diag: fretwork overlays 5 6 --key A --base dom7 --sets 1]
 
     [footnote: credit David Hamburger with teaching me this useful blues move.
     That example played a big part in pushing me to think about this topic
@@ -373,14 +370,13 @@ Two other minor triads also work over A7 — Am and Bm, two frets apart. These
 chords push the tensions a bit farther and require judicious use: Bm has `9`,
 `11`, and `13`, which can imply A13sus4; and Am simply adds `#9`, for an A7#9.
 
-    [links: reference page, minor triads over a dom7 chord, all string sets]
-
 The process underlying those four overlays on an A7 harmony can be
 generalized, if we drop the note names and instead label the triad overlays
 using scale degrees relative to the underlying chord's root. In an A7 context,
 Em is rooted on the A7's `5`, F#m on its `6`, Bm on its `2`, and Am on its
 `1`. Over a dom7 underlying chord in any key, we now know that minor triads
-built on those roots will imply the chord qualities discussed above.
+built on those roots will imply the chord qualities discussed above. The
+reference page shows all four, in the key of C, on every string set [link].
 
 Minor triads over a dom7 chord are just one combination among many. The triads
 reference page [link] lists them all: three underlying chords (major, minor,
