@@ -31,7 +31,8 @@ excerpt: >
 
 # TODO
 
-Ref page: text for overlays: needs adjustment.
+fretwork-overlays: small dot for contextual roots; can we do better? If so,
+adjust the ref page text.
 
 Footnote: credit David Hamburger (Triad overlays placeholder).
 
@@ -290,8 +291,8 @@ ways to play each.
 | "         | 3     | "          | "         | `b7`      | dom7   |
 | "         | 4     | "          | "         | `7`       | maj7   |
 
-Starting from a minor triad, the situation is the analogous: two ways each to
-play min(maj7), min7, and min6.
+Starting from a minor triad, the situation is analogous: two ways each to play
+min(maj7), min7, and min6.
 
 | Move      | Frets | Root voice | 3rd voice | 5th voice | Chord     |
 | --------- | ----- | ---------- | --------- | --------- | --------- |

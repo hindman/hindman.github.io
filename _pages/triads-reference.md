@@ -370,220 +370,239 @@ example), match the chord tones in the diagram title to the row.
 
 ## Triad overlays
 
-The triads essay [add link] introduces overlays: ordinary triads played
-against an underlying chord, so that their notes are heard relative to that
-harmony.[add footnote: "triad overlay" is our term, but it's related to more
-specific things like upper-structure triads, etc] An Em triad within an A7
-harmonic context, for example, supplies chord tones `5`, `b7`, and `9`,
-implying an A9 sound. The underlying chord can be established by a bass note
-beneath the triad, by the band, or simply by the listener's memory of the
-chord from a moment before.
+Triad overlays, introduced in the triads essay [add link], are ordinary triads
+played against an underlying chord, so that their notes are heard relative to
+that harmony. "Triad overlay" is our term, but the idea is closely related to
+[upper-structure triads][wiki_ust] in jazz harmony.
 
 The three tables below list every triad overlay. Each table covers one
-underlying chord (major, minor, or dom7). Each table has four sections,
-one for each type of overlay triad (major, minor, diminished, augmented). And
-every section has twelve rows, one for each of the chromatic scale degrees the
-triad can be built on. The rows have the following values:
+underlying chord (major, minor, or dom7) and has four sections, one per
+overlay triad quality. Each section has twelve rows, one for each chromatic
+root the triad can be built on. The columns:
 
-- Root: the overlay triad's root (relative to the underlying chord's root).
-- Tones: the triad's notes (also relative).
-- Sound: the chord implied by the overlay (or blank).
+  - Triad on: the scale degree, relative to the underlying chord, where the
+    overlay triad is rooted.
 
-The Sound entries reflect judgment calls. A row gets no entry if its overlay
+  - Tones: the triad's notes, as chord tones of the underlying chord.
+
+  - Chord: the chord the overlay implies, if any.
+
+The Chord entries reflect judgment calls. A row gets no entry if its overlay
 clashes with the underlying chord, changes its quality, or strongly suggests a
 different chord altogether. The dom7 table includes `#9` and `#11`
 colors, but altered dominant sounds built on `b9` or `b13` are out of scope.
 
 ### On a major chord {#ov-maj}
 
-| Quality    | Root   | Tones       | Sound     |
-| ---------- | ------ | ----------- | --------- |
-| Major      | `1`    | `1 3 5`     | .         |
-| "          | `b2`   | `b9 11 b13` | .         |
-| "          | `2`    | `9 #11 13`  | maj6/9#11 |
-| "          | `b3`   | `#9 5 b7`   | .         |
-| "          | `3`    | `3 b13 7`   | .         |
-| "          | `4`    | `11 13 1`   | .         |
-| "          | `b5`   | `#11 b7 b9` | .         |
-| "          | `5`    | `5 7 9`     | maj9      |
-| "          | `b6`   | `b13 1 #9`  | .         |
-| "          | `6`    | `13 b9 3`   | .         |
-| "          | `b7`   | `b7 9 11`   | .         |
-| "          | `7`    | `7 #9 #11`  | .         |
-| ---------- | ------ | ----------- | --------- |
-| Minor      | `1`    | `1 #9 5`    | .         |
-| "          | `b2`   | `b9 3 b13`  | .         |
-| "          | `2`    | `9 11 13`   | 6/9sus4   |
-| "          | `b3`   | `#9 #11 b7` | .         |
-| "          | `3`    | `3 5 7`     | maj7      |
-| "          | `4`    | `11 b13 1`  | .         |
-| "          | `b5`   | `#11 13 b9` | .         |
-| "          | `5`    | `5 b7 9`    | .         |
-| "          | `b6`   | `b13 7 #9`  | .         |
-| "          | `6`    | `13 1 3`    | maj6      |
-| "          | `b7`   | `b7 b9 11`  | .         |
-| "          | `7`    | `7 9 #11`   | maj9#11   |
-| ---------- | ------ | ----------- | --------- |
-| Diminished | `1`    | `1 #9 #11`  | .         |
-| "          | `b2`   | `b9 3 5`    | .         |
-| "          | `2`    | `9 11 b13`  | .         |
-| "          | `b3`   | `#9 #11 13` | .         |
-| "          | `3`    | `3 5 b7`    | .         |
-| "          | `4`    | `11 b13 7`  | .         |
-| "          | `b5`   | `#11 13 1`  | maj6#11   |
-| "          | `5`    | `5 b7 b9`   | .         |
-| "          | `b6`   | `b13 7 9`   | .         |
-| "          | `6`    | `13 1 #9`   | .         |
-| "          | `b7`   | `b7 b9 3`   | .         |
-| "          | `7`    | `7 9 11`    | .         |
-| ---------- | ------ | ----------- | --------- |
-| Augmented  | `1`    | `1 3 #5`    | .         |
-| "          | `b2`   | `b9 11 13`  | .         |
-| "          | `2`    | `9 #11 b7`  | .         |
-| "          | `b3`   | `#9 5 7`    | .         |
-| "          | `3`    | `3 #5 1`    | .         |
-| "          | `4`    | `11 13 b9`  | .         |
-| "          | `b5`   | `#11 b7 9`  | .         |
-| "          | `5`    | `5 7 #9`    | .         |
-| "          | `b6`   | `#5 1 3`    | .         |
-| "          | `6`    | `13 b9 11`  | .         |
-| "          | `b7`   | `b7 9 #11`  | .         |
-| "          | `7`    | `7 #9 5`    | .         |
+| Quality    | Triad on | Tones       | Chord     |
+| ---------- | -------- | ----------- | --------- |
+| Major      | `1`      | `1 3 5`     | .         |
+| "          | `b2`     | `b9 11 b13` | .         |
+| "          | `2`      | `9 #11 13`  | maj6/9#11 |
+| "          | `b3`     | `#9 5 b7`   | .         |
+| "          | `3`      | `3 b13 7`   | .         |
+| "          | `4`      | `11 13 1`   | .         |
+| "          | `b5`     | `#11 b7 b9` | .         |
+| "          | `5`      | `5 7 9`     | maj9      |
+| "          | `b6`     | `b13 1 #9`  | .         |
+| "          | `6`      | `13 b9 3`   | .         |
+| "          | `b7`     | `b7 9 11`   | .         |
+| "          | `7`      | `7 #9 #11`  | .         |
+| ---------- | -------- | ----------- | --------- |
+| Minor      | `1`      | `1 #9 5`    | .         |
+| "          | `b2`     | `b9 3 b13`  | .         |
+| "          | `2`      | `9 11 13`   | 6/9sus4   |
+| "          | `b3`     | `#9 #11 b7` | .         |
+| "          | `3`      | `3 5 7`     | maj7      |
+| "          | `4`      | `11 b13 1`  | .         |
+| "          | `b5`     | `#11 13 b9` | .         |
+| "          | `5`      | `5 b7 9`    | .         |
+| "          | `b6`     | `b13 7 #9`  | .         |
+| "          | `6`      | `13 1 3`    | maj6      |
+| "          | `b7`     | `b7 b9 11`  | .         |
+| "          | `7`      | `7 9 #11`   | maj9#11   |
+| ---------- | -------- | ----------- | --------- |
+| Diminished | `1`      | `1 #9 #11`  | .         |
+| "          | `b2`     | `b9 3 5`    | .         |
+| "          | `2`      | `9 11 b13`  | .         |
+| "          | `b3`     | `#9 #11 13` | .         |
+| "          | `3`      | `3 5 b7`    | .         |
+| "          | `4`      | `11 b13 7`  | .         |
+| "          | `b5`     | `#11 13 1`  | maj6#11   |
+| "          | `5`      | `5 b7 b9`   | .         |
+| "          | `b6`     | `b13 7 9`   | .         |
+| "          | `6`      | `13 1 #9`   | .         |
+| "          | `b7`     | `b7 b9 3`   | .         |
+| "          | `7`      | `7 9 11`    | .         |
+| ---------- | -------- | ----------- | --------- |
+| Augmented  | `1`      | `1 3 #5`    | .         |
+| "          | `b2`     | `b9 11 13`  | .         |
+| "          | `2`      | `9 #11 b7`  | .         |
+| "          | `b3`     | `#9 5 7`    | .         |
+| "          | `3`      | `3 #5 1`    | .         |
+| "          | `4`      | `11 13 b9`  | .         |
+| "          | `b5`     | `#11 b7 9`  | .         |
+| "          | `5`      | `5 7 #9`    | .         |
+| "          | `b6`     | `#5 1 3`    | .         |
+| "          | `6`      | `13 b9 11`  | .         |
+| "          | `b7`     | `b7 9 #11`  | .         |
+| "          | `7`      | `7 #9 5`    | .         |
 
 ### On a minor chord {#ov-min}
 
-| Quality    | Root   | Tones       | Sound     |
-| ---------- | ------ | ----------- | --------- |
-| Major      | `1`    | `1 3 5`     | .         |
-| "          | `b2`   | `b9 11 b13` | .         |
-| "          | `2`    | `9 #11 13`  | .         |
-| "          | `b3`   | `b3 5 b7`   | min7      |
-| "          | `3`    | `3 b13 7`   | .         |
-| "          | `4`    | `11 13 1`   | .         |
-| "          | `b5`   | `#11 b7 b9` | .         |
-| "          | `5`    | `5 7 9`     | min(maj9) |
-| "          | `b6`   | `b13 1 b3`  | .         |
-| "          | `6`    | `13 b9 3`   | .         |
-| "          | `b7`   | `b7 9 11`   | min11     |
-| "          | `7`    | `7 b3 #11`  | .         |
-| ---------- | ------ | ----------- | --------- |
-| Minor      | `1`    | `1 b3 5`    | .         |
-| "          | `b2`   | `b9 3 b13`  | .         |
-| "          | `2`    | `9 11 13`   | min6/9    |
-| "          | `b3`   | `b3 #11 b7` | .         |
-| "          | `3`    | `3 5 7`     | .         |
-| "          | `4`    | `11 b13 1`  | .         |
-| "          | `b5`   | `#11 13 b9` | .         |
-| "          | `5`    | `5 b7 9`    | min9      |
-| "          | `b6`   | `b13 7 b3`  | .         |
-| "          | `6`    | `13 1 3`    | .         |
-| "          | `b7`   | `b7 b9 11`  | .         |
-| "          | `7`    | `7 9 #11`   | .         |
-| ---------- | ------ | ----------- | --------- |
-| Diminished | `1`    | `1 b3 #11`  | .         |
-| "          | `b2`   | `b9 3 5`    | .         |
-| "          | `2`    | `9 11 b13`  | .         |
-| "          | `b3`   | `b3 #11 13` | .         |
-| "          | `3`    | `3 5 b7`    | .         |
-| "          | `4`    | `11 b13 7`  | .         |
-| "          | `b5`   | `#11 13 1`  | .         |
-| "          | `5`    | `5 b7 b9`   | .         |
-| "          | `b6`   | `b13 7 9`   | .         |
-| "          | `6`    | `13 1 b3`   | min6      |
-| "          | `b7`   | `b7 b9 3`   | .         |
-| "          | `7`    | `7 9 11`    | .         |
-| ---------- | ------ | ----------- | --------- |
-| Augmented  | `1`    | `1 3 #5`    | .         |
-| "          | `b2`   | `b9 11 13`  | .         |
-| "          | `2`    | `9 #11 b7`  | .         |
-| "          | `b3`   | `b3 5 7`    | min(maj7) |
-| "          | `3`    | `3 #5 1`    | .         |
-| "          | `4`    | `11 13 b9`  | .         |
-| "          | `b5`   | `#11 b7 9`  | .         |
-| "          | `5`    | `5 7 b3`    | min(maj7) |
-| "          | `b6`   | `#5 1 3`    | .         |
-| "          | `6`    | `13 b9 11`  | .         |
-| "          | `b7`   | `b7 9 #11`  | .         |
-| "          | `7`    | `7 b3 5`    | min(maj7) |
+| Quality    | Triad on | Tones       | Chord     |
+| ---------- | -------- | ----------- | --------- |
+| Major      | `1`      | `1 3 5`     | .         |
+| "          | `b2`     | `b9 11 b13` | .         |
+| "          | `2`      | `9 #11 13`  | .         |
+| "          | `b3`     | `b3 5 b7`   | min7      |
+| "          | `3`      | `3 b13 7`   | .         |
+| "          | `4`      | `11 13 1`   | .         |
+| "          | `b5`     | `#11 b7 b9` | .         |
+| "          | `5`      | `5 7 9`     | min(maj9) |
+| "          | `b6`     | `b13 1 b3`  | .         |
+| "          | `6`      | `13 b9 3`   | .         |
+| "          | `b7`     | `b7 9 11`   | min11     |
+| "          | `7`      | `7 b3 #11`  | .         |
+| ---------- | -------- | ----------- | --------- |
+| Minor      | `1`      | `1 b3 5`    | .         |
+| "          | `b2`     | `b9 3 b13`  | .         |
+| "          | `2`      | `9 11 13`   | min6/9    |
+| "          | `b3`     | `b3 #11 b7` | .         |
+| "          | `3`      | `3 5 7`     | .         |
+| "          | `4`      | `11 b13 1`  | .         |
+| "          | `b5`     | `#11 13 b9` | .         |
+| "          | `5`      | `5 b7 9`    | min9      |
+| "          | `b6`     | `b13 7 b3`  | .         |
+| "          | `6`      | `13 1 3`    | .         |
+| "          | `b7`     | `b7 b9 11`  | .         |
+| "          | `7`      | `7 9 #11`   | .         |
+| ---------- | -------- | ----------- | --------- |
+| Diminished | `1`      | `1 b3 #11`  | .         |
+| "          | `b2`     | `b9 3 5`    | .         |
+| "          | `2`      | `9 11 b13`  | .         |
+| "          | `b3`     | `b3 #11 13` | .         |
+| "          | `3`      | `3 5 b7`    | .         |
+| "          | `4`      | `11 b13 7`  | .         |
+| "          | `b5`     | `#11 13 1`  | .         |
+| "          | `5`      | `5 b7 b9`   | .         |
+| "          | `b6`     | `b13 7 9`   | .         |
+| "          | `6`      | `13 1 b3`   | min6      |
+| "          | `b7`     | `b7 b9 3`   | .         |
+| "          | `7`      | `7 9 11`    | .         |
+| ---------- | -------- | ----------- | --------- |
+| Augmented  | `1`      | `1 3 #5`    | .         |
+| "          | `b2`     | `b9 11 13`  | .         |
+| "          | `2`      | `9 #11 b7`  | .         |
+| "          | `b3`     | `b3 5 7`    | min(maj7) |
+| "          | `3`      | `3 #5 1`    | .         |
+| "          | `4`      | `11 13 b9`  | .         |
+| "          | `b5`     | `#11 b7 9`  | .         |
+| "          | `5`      | `5 7 b3`    | min(maj7) |
+| "          | `b6`     | `#5 1 3`    | .         |
+| "          | `6`      | `13 b9 11`  | .         |
+| "          | `b7`     | `b7 9 #11`  | .         |
+| "          | `7`      | `7 b3 5`    | min(maj7) |
 
 ### On a dom7 chord {#ov-dom7}
 
-| Quality    | Root   | Tones       | Sound     |
-| ---------- | ------ | ----------- | --------- |
-| Major      | `1`    | `1 3 5`     | .         |
-| "          | `b2`   | `b9 11 b13` | .         |
-| "          | `2`    | `9 #11 13`  | dom13#11  |
-| "          | `b3`   | `#9 5 b7`   | dom7#9    |
-| "          | `3`    | `3 b13 7`   | .         |
-| "          | `4`    | `11 13 1`   | .         |
-| "          | `b5`   | `#11 b7 b9` | .         |
-| "          | `5`    | `5 7 9`     | .         |
-| "          | `b6`   | `b13 1 #9`  | .         |
-| "          | `6`    | `13 b9 3`   | .         |
-| "          | `b7`   | `b7 9 11`   | dom9sus4  |
-| "          | `7`    | `7 #9 #11`  | .         |
-| ---------- | ------ | ----------- | --------- |
-| Minor      | `1`    | `1 #9 5`    | dom7#9    |
-| "          | `b2`   | `b9 3 b13`  | .         |
-| "          | `2`    | `9 11 13`   | dom13sus4 |
-| "          | `b3`   | `#9 #11 b7` | .         |
-| "          | `3`    | `3 5 7`     | .         |
-| "          | `4`    | `11 b13 1`  | .         |
-| "          | `b5`   | `#11 13 b9` | .         |
-| "          | `5`    | `5 b7 9`    | dom9      |
-| "          | `b6`   | `b13 7 #9`  | .         |
-| "          | `6`    | `13 1 3`    | dom13     |
-| "          | `b7`   | `b7 b9 11`  | .         |
-| "          | `7`    | `7 9 #11`   | .         |
-| ---------- | ------ | ----------- | --------- |
-| Diminished | `1`    | `1 #9 #11`  | .         |
-| "          | `b2`   | `b9 3 5`    | .         |
-| "          | `2`    | `9 11 b13`  | .         |
-| "          | `b3`   | `#9 #11 13` | .         |
-| "          | `3`    | `3 5 b7`    | dom7      |
-| "          | `4`    | `11 b13 7`  | .         |
-| "          | `b5`   | `#11 13 1`  | dom13#11  |
-| "          | `5`    | `5 b7 b9`   | .         |
-| "          | `b6`   | `b13 7 9`   | .         |
-| "          | `6`    | `13 1 #9`   | dom13#9   |
-| "          | `b7`   | `b7 b9 3`   | .         |
-| "          | `7`    | `7 9 11`    | .         |
-| ---------- | ------ | ----------- | --------- |
-| Augmented  | `1`    | `1 3 #5`    | .         |
-| "          | `b2`   | `b9 11 13`  | .         |
-| "          | `2`    | `9 #11 b7`  | dom9#11   |
-| "          | `b3`   | `#9 5 7`    | .         |
-| "          | `3`    | `3 #5 1`    | .         |
-| "          | `4`    | `11 13 b9`  | .         |
-| "          | `b5`   | `#11 b7 9`  | dom9#11   |
-| "          | `5`    | `5 7 #9`    | .         |
-| "          | `b6`   | `#5 1 3`    | .         |
-| "          | `6`    | `13 b9 11`  | .         |
-| "          | `b7`   | `b7 9 #11`  | dom9#11   |
-| "          | `7`    | `7 #9 5`    | .         |
+| Quality    | Triad on | Tones       | Chord     |
+| ---------- | -------- | ----------- | --------- |
+| Major      | `1`      | `1 3 5`     | .         |
+| "          | `b2`     | `b9 11 b13` | .         |
+| "          | `2`      | `9 #11 13`  | dom13#11  |
+| "          | `b3`     | `#9 5 b7`   | dom7#9    |
+| "          | `3`      | `3 b13 7`   | .         |
+| "          | `4`      | `11 13 1`   | .         |
+| "          | `b5`     | `#11 b7 b9` | .         |
+| "          | `5`      | `5 7 9`     | .         |
+| "          | `b6`     | `b13 1 #9`  | .         |
+| "          | `6`      | `13 b9 3`   | .         |
+| "          | `b7`     | `b7 9 11`   | dom9sus4  |
+| "          | `7`      | `7 #9 #11`  | .         |
+| ---------- | -------- | ----------- | --------- |
+| Minor      | `1`      | `1 #9 5`    | dom7#9    |
+| "          | `b2`     | `b9 3 b13`  | .         |
+| "          | `2`      | `9 11 13`   | dom13sus4 |
+| "          | `b3`     | `#9 #11 b7` | .         |
+| "          | `3`      | `3 5 7`     | .         |
+| "          | `4`      | `11 b13 1`  | .         |
+| "          | `b5`     | `#11 13 b9` | .         |
+| "          | `5`      | `5 b7 9`    | dom9      |
+| "          | `b6`     | `b13 7 #9`  | .         |
+| "          | `6`      | `13 1 3`    | dom13     |
+| "          | `b7`     | `b7 b9 11`  | .         |
+| "          | `7`      | `7 9 #11`   | .         |
+| ---------- | -------- | ----------- | --------- |
+| Diminished | `1`      | `1 #9 #11`  | .         |
+| "          | `b2`     | `b9 3 5`    | .         |
+| "          | `2`      | `9 11 b13`  | .         |
+| "          | `b3`     | `#9 #11 13` | .         |
+| "          | `3`      | `3 5 b7`    | dom7      |
+| "          | `4`      | `11 b13 7`  | .         |
+| "          | `b5`     | `#11 13 1`  | dom13#11  |
+| "          | `5`      | `5 b7 b9`   | .         |
+| "          | `b6`     | `b13 7 9`   | .         |
+| "          | `6`      | `13 1 #9`   | dom13#9   |
+| "          | `b7`     | `b7 b9 3`   | .         |
+| "          | `7`      | `7 9 11`    | .         |
+| ---------- | -------- | ----------- | --------- |
+| Augmented  | `1`      | `1 3 #5`    | .         |
+| "          | `b2`     | `b9 11 13`  | .         |
+| "          | `2`      | `9 #11 b7`  | dom9#11   |
+| "          | `b3`     | `#9 5 7`    | .         |
+| "          | `3`      | `3 #5 1`    | .         |
+| "          | `4`      | `11 13 b9`  | .         |
+| "          | `b5`     | `#11 b7 9`  | dom9#11   |
+| "          | `5`      | `5 7 #9`    | .         |
+| "          | `b6`     | `#5 1 3`    | .         |
+| "          | `6`      | `13 b9 11`  | .         |
+| "          | `b7`     | `b7 9 #11`  | dom9#11   |
+| "          | `7`      | `7 #9 5`    | .         |
 
 ## Minor triad overlay families {#ov-families}
 
-An overlay family is a group of triads of one quality that all work over the
-same underlying chord. Several members sit just two frets apart, so a family
-is easy to learn as a batch and to move between in playing. The three
-families here are all minor triads, over a major, minor, or dom7
-chord. In the table, Triad on gives each overlay's root relative to the
-underlying chord's root, and Sound names the chord the overlay implies.
+An overlay family is a group of triad overlays of one quality that all work
+over the same underlying chord. "Overlay family" is my own term; for
+overlays in general, see [Triad overlays](#triad-overlays).
 
-Each family has four diagrams, one per string set, all in the key of C. Each
-neck shows one triad's inversions, labeled as chord tones of the underlying
-chord. Small rings mark that chord's root.
+This section covers three families, all of minor triads: over a major, a
+minor, and a dom7 chord. They are a selection — the families I have found most
+useful, especially the one over dom7.
 
-| Underlying chord           | Triad on | Sound     |
+Because a family's members share one triad quality, a family can be learned as
+a batch. And because several members sit two frets apart, they are practical
+to combine in playing: moving back and forth between a pair, or stepping
+chromatically from one to the other.
+
+The table has one section per family, and each row is one member of that
+family. The columns:
+
+  - Underlying chord: the family's underlying chord, linked to its diagrams.
+
+  - Triad on: the scale degree, relative to the underlying chord, where the
+    minor overlay triad is rooted.
+
+  - Chord: the chord the overlay implies.
+
+The diagrams follow the table's structure. Each diagram covers one family on
+one string set, with one neck per row of that family's section. A neck shows
+its overlay triad's inversions, labeled using chord tones of the underlying
+chord rather than of the triad. Small rings mark the underlying chord's root
+on strings outside the string set, as a reference point. Each family has four
+diagrams, one per string set.
+
+| Underlying chord           | Triad on | Chord     |
 | -------------------------- | -------- | --------- |
 | [Major](#fam-maj-min)      | `2`      | 6/9sus4   |
 | "                          | `3`      | maj7      |
 | "                          | `6`      | maj6      |
 | "                          | `7`      | maj9#11   |
+| -------------------------- | -------- | --------- |
 | [Minor](#fam-min-min)      | `1`      | min       |
 | "                          | `2`      | min6/9    |
 | "                          | `5`      | min9      |
+| -------------------------- | -------- | --------- |
 | [Dom7](#fam-dom-min)       | `5`      | dom9      |
 | "                          | `6`      | dom13     |
 | "                          | `1`      | dom7#9    |
@@ -666,4 +685,8 @@ chord. Small rings mark that chord's root.
     image_path="/assets/images/triads/ovf-dom-min-set4.svg"
     alt="Minor triads over a dom7 chord (key C, string set 4)"
 %}
+
+--------
+
+[wiki_ust]: https://en.wikipedia.org/wiki/Upper_structure
 
