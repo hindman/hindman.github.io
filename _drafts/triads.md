@@ -31,11 +31,17 @@ excerpt: >
 
 # TODO
 
-Ref page: link to this essay (once its URL is known).
+Ref page: text for overlays: needs adjustment.
 
 Footnote: credit David Hamburger (Triad overlays placeholder).
 
 Ref page footnote: "triad overlay" is our term (Triad overlays intro).
+
+Single-page cheat sheet for the major and minor shapes.
+
+Edit the prose.
+
+Ref page: link to this essay (once its URL is known).
 
 # Essay
 
@@ -160,15 +166,15 @@ the major triads we started with. The other two triad qualities involve
 similar kinds of adjustments: the diminished triads are like the minor triads,
 but with a `b5`; and augmented triads are like major triads, but with a `#5`.[^2]
 
-The full listing of triads by string set can be found on the Triads Reference
-Page:
+The full listing of triads by string set can be found on the triads reference
+page:
 
-| Quality    | Triads, by string set |
-| ---------- | --------------------- |
-| Major      | [diagram][ref_ss_maj] |
-| Minor      | [diagram][ref_ss_min] |
-| Diminished | [diagram][ref_ss_dim] |
-| Augmented  | [diagram][ref_ss_aug] |
+| Triads, by string set    |
+| ---------------------    |
+| [Major][ref_ss_maj]      |
+| [Minor][ref_ss_min]      |
+| [Diminished][ref_ss_dim] |
+| [Augmented][ref_ss_aug]  |
 
 ## Triads, by stack
 
@@ -196,22 +202,21 @@ shapes — running horizontally on string sets and vertically in stacks —
 gives you a neck-spanning grid for visualizing the fretboard and keeping
 yourself oriented.
 
-See the Triads Reference Page for the full roster of triad stacks:
+See the triads reference page for the full roster of triad stacks:
 
-| Quality    | Triads, by stack      |
-| ---------- | --------------------- |
-| Major      | [diagram][ref_st_maj] |
-| Minor      | [diagram][ref_st_min] |
-| Diminished | [diagram][ref_st_dim] |
-| Augmented  | [diagram][ref_st_aug] |
+| Triads, by stack         |
+| ------------------------ |
+| [Major][ref_st_maj]      |
+| [Minor][ref_st_min]      |
+| [Diminished][ref_st_dim] |
+| [Augmented][ref_ss_aug]  |
 
 ## Triads, by inversion
 
 When you learn triads, memorizing the shapes tends to go reasonably fast. What
-lags is knowing what is inside them: fluently grabbing a shape without
-immediately knowing which of its notes is the root, or which inversion you are
-playing. This diagram groups the triads by inversion: each neck shows one
-inversion, on all four string sets:
+lags is knowing what is inside them: which chord tone sits on each string and
+which inversion the shape represents. This diagram groups the triads by
+inversion. Each neck shows one inversion, on all four string sets:
 
 {%
     include figure
@@ -224,11 +229,11 @@ intervals between each pair of chord tones. Pay attention to the shapes of
 those intervals and you will learn to connect the memorized shapes to the
 inversion name and, thus, its chord tones.
 
-| Inversion        | Chord tones | Intervals |
-| ---------------- | ----------- | --------- |
-| Root position    | `1 3 5`     | M3, m3    |
-| First inversion  | `3 5 1`     | m3, P4    |
-| Second inversion | `5 1 3`     | P4, M3    |
+| Inversion        | Chord tones | Intervals                |
+| ---------------- | ----------- | ------------------------ |
+| Root position    | `1 3 5`     | Major 3rd, minor 3rd     |
+| First inversion  | `3 5 1`     | Minor 3rd, perfect 4th   |
+| Second inversion | `5 1 3`     | Perfect 4th, major 3rd   |
 
 What varies within each neck are the shapes — due to the way a guitar is tuned.
 The rule is simple to state: when a shape moves to a higher string set, the
@@ -237,14 +242,14 @@ lower string set, the chord tone that lands on the G string moves down one
 fret. Becoming fluent in this kind of shape shifting is not easy, but close
 triads are an excellent vehicle to practice the skill.
 
-See the Triads Reference Page for all four triad qualities, by inversion:
+See the triads reference page for all four triad qualities, by inversion:
 
-| Quality    | Triads, by inversion   |
-| ---------- | ---------------------- |
-| Major      | [diagram][ref_inv_maj] |
-| Minor      | [diagram][ref_inv_min] |
-| Diminished | [diagram][ref_inv_dim] |
-| Augmented  | [diagram][ref_inv_aug] |
+| Triads, by inversion      |
+| ------------------------- |
+| [Major][ref_inv_maj]      |
+| [Minor][ref_inv_min]      |
+| [Diminished][ref_inv_dim] |
+| [Augmented][ref_inv_aug]  |
 
 ## Triad neighborhoods
 
@@ -312,10 +317,11 @@ back on itself. Some examples, with the motion of the moving voice:
   - "My Funny Valentine": minor, `1 7 b7 6`.
   - James Bond theme: minor, `5 #5 6 #5`.
 
-The triad neighborhoods discussed above are just a start. Refer to the [Triads
-Reference Page][ref_nb] for the complete set: every chord tone of the
+The triad neighborhoods discussed above are just a start. Refer to the triads
+reference page for the complete set: every chord tone of the
 [major][ref_nb_maj] and [minor][ref_nb_min] triads, moved in both directions,
-shown as tables and fretboard diagrams.
+shown as tables (for the neighborhood as a whole) and fretboard diagrams (for
+each chord quality in a neighborhood).
 
 Among such neighboring chords, the dominant 7th deserves special attention,
 because it is common in many musical styles. Like all of the 7-chords and
@@ -338,12 +344,11 @@ lack of completeness.
     alt="Dom7 shell chords, by string set (key C, 1 3 b7)"
 %}
 
-A third kind comes from moving two voices at once: raise both the `3` and
-the `5` of a major triad by three frets, and `1 3 5` becomes `1 5 b7`. The
-result is a power chord with a `b7` on top. With no 3rd, it does not commit
-to major or minor, which is exactly why it suits the blues, where that line
-is often blurred. On the lower string sets especially, it is a strong,
-punchy voicing of the dominant 7th.
+A third kind of dom7 comes from moving two voices at once: raise both the `3`
+and the `5` of a major triad by three frets, and `1 3 5` becomes `1 5 b7`. The
+result is a power chord with a `b7`. With no 3rd, it does not commit to major
+or minor, which is exactly why it suits the blues, where that line is often
+blurred.
 
 {%
     include figure
@@ -394,23 +399,23 @@ Two other minor triads also work over A7 — Am and Bm, two frets apart. These
 chords push the tensions a bit farther and require judicious use: Bm has `9`,
 `11`, and `13`, which can imply A13sus4; and Am simply adds `#9`, for an A7#9.
 
-The process underlying those four overlays on an A7 harmony can be
-generalized, if we drop the note names and instead label the triad overlays
-using scale degrees relative to the underlying chord's root. In an A7 context,
-Em is rooted on the A7's `5`, F#m on its `6`, Bm on its `2`, and Am on its
-`1`. Over a dom7 underlying chord in any key, we now know that minor triads
-built on those roots will imply the chord qualities discussed above. The
-reference page shows all four, in the key of C, on
-[every string set][ref_ov_dom_min].
+The process underlying those four overlays on an A7 harmony can be generalized
+by dropping the note names and instead labelling the triad overlays using
+scale degrees relative to the underlying chord's root. In an A7 context, Em is
+rooted on the A7's `5`, F#m on its `6`, Bm on its `2`, and Am on its `1`. Over
+a dom7 underlying chord in any key, we now know that minor triads built on
+those roots will imply the chord qualities discussed above. The reference page
+shows all four, in the key of C, on [every string set][ref_ov_dom_min].
 
-Minor triads over a dom7 chord are just one combination among many. The [triads
-reference page][ref_ov] lists them all: three underlying chords (major, minor,
-dominant 7), four triad qualities, and twelve possible roots for the overlays
-(3 x 4 x 12 = 144 overlays in all). Each row gives the triad's tones relative
-to the underlying chord. In cases where the overlay enriches that chord without
-changing its quality substantially, the table names the resulting sound. The
-tables aim to be complete, not selective, and they cover more ground than I
-have explored in my own playing: treat them as a map for your own experiments.
+Minor triads over a dom7 chord are just one combination among many. The
+[triads reference page][ref_ov] lists them all: three underlying chords
+(major, minor, dom7), four triad qualities, and twelve possible roots for the
+overlays (3 x 4 x 12 = 144 overlays in all). Each row gives the triad's tones
+relative to the underlying chord. In cases where the overlay enriches that
+chord without changing its quality substantially, the table names the
+resulting sound. The tables aim to be complete, not selective, and they cover
+more ground than I have explored in my own playing: treat them as a map for
+your own experiments.
 
 The reference page also has [neck diagrams][ref_ov_fam] for three families of
 overlays that I have spent time with and found useful. We discussed the first
@@ -420,8 +425,7 @@ If you learn only one thing from this section, start there. The other two
 families are also minor triads, over major and minor underlying chords. With a
 single triad quality throughout, and several members sitting two frets apart,
 each family is fairly easy to learn as a group and to apply in playable ways
-on the guitar. For the family over a major chord, see Matthew Lee's
-[lesson][yt_lee] on minor triad overlays over C major.
+on the guitar.
 
 ## Practice advice
 
@@ -474,7 +478,7 @@ At every stage, learn more than just the chord shapes:
 A good companion for this work is Alex Farran's [Triad survival
 guide][yt_farran_survival]. It is a full lesson on the same material — the
 inversions on each string set, and the stacks — with play-along exercises for
-practicing them. Use this essay, the Triads Reference Page, and that video
+practicing them. Use this essay, the triads reference page, and that video
 together to build up your fluency in the basics.
 
 As a vehicle for all of this practice, use chord progressions and cycles:
@@ -504,7 +508,7 @@ As a vehicle for all of this practice, use chord progressions and cycles:
     alter the tuning of the low E or A strings to facilitate that.
 
 The harder step is making that kind of practice sound like music. The video
-lessons below help with it. Each starts with little more than a chord
+lessons below help with it. Each starts with little more than a chord or
 progression and the triad shapes, played at first like an etude, and then
 moves toward musical phrasing: varying the rhythm, sliding or hammering into
 triad tones, and working nearby scale tones into the lines (the triad
@@ -519,6 +523,8 @@ neighborhoods idea in action).
   - Alex Farran: [minor blues soloing][yt_farran_blues].
 
   - Alex Farran: the [low string sets][yt_farran_low].
+
+  - Matthew Lee: [minor triad overlays][yt_lee] over a C major chord.
 
 ## Low cost, big payoff
 

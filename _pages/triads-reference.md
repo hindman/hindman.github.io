@@ -153,9 +153,16 @@ toc_icon: 'guitar'
 
 ## Triad neighborhoods
 
-Each section in these tables starts from a major or minor triad and moves one
-voice, one fret at a time. Because three notes cannot spell out most of these
-chords in full, the Chord column names the chord the tones imply.
+Each table maps the neighborhood of one triad, major or minor. Each section
+of a table moves one voice of that triad, in the direction named in the Move
+column. The first row in every section is a regular major or minor triad;
+each later row moves that voice one more fret, as counted in the Frets
+column, while the other voices stay put (shown by ditto marks). Because
+three notes cannot spell out most of these chords in full, the Chord column
+names the chord the tones imply. Each chord name links to neck diagrams of
+that three-note voicing, showing its inversions on every string set. Where
+the linked section has more than one diagram (rootless and shell dom7, for
+example), match the chord tones in the diagram title to the row.
 
 ### Major {#major-nb}
 
