@@ -31,14 +31,14 @@ excerpt: >
 
 # TODO
 
-fretwork-overlays: small dot for contextual roots; can we do better? If so,
-adjust the ref page text.
+fretwork script:
+  - Reference roots (aka ghosts):
+    - Can we improve on this visual device?
+    - Is "ghost" a good term?
 
 Footnote: credit David Hamburger (Triad overlays placeholder).
 
 Ref page footnote: "triad overlay" is our term (Triad overlays intro).
-
-Single-page cheat sheet for the major and minor shapes.
 
 Edit the prose.
 
@@ -539,7 +539,9 @@ Start with the costs. Each quality has 12 voicings but only 9 unique shapes,
 because the two lowest string sets share theirs. Major and minor together make
 18 shapes. Every one of them sits on three adjacent strings, and all are easy
 to play. They also come in pairs: each minor shape is a major shape with its
-3rd lowered one fret. All of the shapes fit easily on a single sheet of paper.
+3rd lowered one fret. The whole batch — [major][ref_ss_maj] and
+[minor][ref_ss_min] — fits on one sheet of paper, even when drawn as roomy,
+full-neck diagrams.
 
 Beyond the shapes, you need to know which chord tone sits on each string. That
 takes some practice to gain fluency, but it is not much to memorize. The
@@ -611,3 +613,4 @@ fretboard through triads.
     symmetry, where all of the chord tones are exactly 4 frets from their
     neighbors. In practical terms, that translates into having to memorize
     only one shape per string set.
+
