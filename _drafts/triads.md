@@ -31,18 +31,9 @@ excerpt: >
 
 # TODO
 
-fretwork script:
-  - Reference roots (aka ghosts):
-    - Can we improve on this visual device?
-    - Is "ghost" a good term?
+Prose: edit.
 
-Footnote: credit David Hamburger (Triad overlays placeholder).
-
-Ref page footnote: "triad overlay" is our term (Triad overlays intro).
-
-Edit the prose.
-
-Ref page: link to this essay (once its URL is known).
+Ref page: link to the essay (when URL is known).
 
 # Essay
 
@@ -384,17 +375,13 @@ Now recall the inversion process from earlier. If first-inversion Em and F#m
 work over A7, so do the other inversions (they all consist of the same notes).
 In each inversion, F#m is the same shape as Em, two frets higher. That makes
 the two triads easy to learn together and very practical to use in various
-combinations to spice up and add movement to an A7 harmony.
+combinations to spice up and add movement to an A7 harmony.[^3]
 
 {%
     include figure
     image_path="/assets/images/triads/ov-dom-min-56.svg"
     alt="Minor triads on 5 and 6 over a dom7 chord (key A, string set 1)"
 %}
-
-    [footnote: credit David Hamburger with teaching me this useful blues move.
-    That example played a big part in pushing me to think about this topic
-    more systematically.]
 
 Two other minor triads also work over A7 — Am and Bm, two frets apart. These
 chords push the tensions a bit farther and require judicious use: Bm has `9`,
@@ -596,6 +583,7 @@ fretboard through triads.
 [ref_ov]: /triads-reference/#triad-overlays
 [ref_ov_dom_min]: /triads-reference/#fam-dom-min
 [ref_ov_fam]: /triads-reference/#ov-families
+[fingerstyle_five]: https://www.fretboardconfidential.com/products/the-fingerstyle-five
 
 [^1]: The inversion process also works in the other direction (down the neck)
     and with larger chords. For example, a common dom7 voicing is `1 x b7 3 5
@@ -613,4 +601,9 @@ fretboard through triads.
     symmetry, where all of the chord tones are exactly 4 frets from their
     neighbors. In practical terms, that translates into having to memorize
     only one shape per string set.
+
+[^3]: I learned this useful blues move from David Hamburger via his
+    [Fingerstyle Five][fingerstyle_five] guitar lesson membership. The
+    specific example in the essay — Em and F#m over an A7 — led me to thinking
+    about this topic more systematically.
 

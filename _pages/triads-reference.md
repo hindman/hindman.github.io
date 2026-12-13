@@ -372,7 +372,7 @@ example), match the chord tones in the diagram title to the row.
 
 Triad overlays, introduced in the triads essay [add link], are ordinary triads
 played against an underlying chord, so that their notes are heard relative to
-that harmony. "Triad overlay" is our term, but the idea is closely related to
+that harmony. "Triad overlay" is my term, but the idea is closely related to
 [upper-structure triads][wiki_ust] in jazz harmony.
 
 The three tables below list every triad overlay. Each table covers one
@@ -563,8 +563,7 @@ colors, but altered dominant sounds built on `b9` or `b13` are out of scope.
 ## Minor triad overlay families {#ov-families}
 
 An overlay family is a group of triad overlays of one quality that all work
-over the same underlying chord. "Overlay family" is my own term; for
-overlays in general, see [Triad overlays](#triad-overlays).
+over the same underlying chord. "Overlay family" is my own term.
 
 This section covers three families, all of minor triads: over a major, a
 minor, and a dom7 chord. They are a selection — the families I have found most
