@@ -49,6 +49,10 @@ toc_icon: 'guitar'
 
 -->
 
+This page is a companion to the essay [Seeing the fretboard through
+triads][seeing_triads_post], which explains how these shapes fit together and
+how to practice them.
+
 ## Triads, by string set
 
 ### Major {#major-ss}

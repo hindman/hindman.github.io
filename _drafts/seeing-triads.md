@@ -15,8 +15,6 @@ excerpt: >
 
 <!-- TOC
 
-  # TODO
-  # Essay
     ## Triad construction
     ## Triads, by string set
     ## Triads, by stack
@@ -27,14 +25,6 @@ excerpt: >
     ## Low cost, big payoff
 
 -->
-
-# TODO
-
-Essay: edit.
-
-Ref page: edit.
-
-# Essay
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
 someone asked me to play a basic chord like Am, I would have reached mainly
@@ -422,36 +412,39 @@ and augmented triads, and the overlays, can wait.
 The basics might look like a big pile, but they are really one small set of
 shapes viewed from different angles. Work through them in stages:
 
-  - Major triads: string sets. Start with the highest string set and then work
-    your way down through the sets.
+  - <span class="phead">Major triads: string sets</span>. Start with the
+    highest string set and then work your way down through the sets.
 
-  - Major triads: stacks. At this point the shapes will be known; now you are
-    learning to connect them vertically.
+  - <span class="phead">Major triads: stacks</span>. At this point the shapes
+    will be known; now you are learning to connect them vertically.
 
-  - Minor triads. Repeat those two steps for minor triads as one-note
-    variations of the major shapes.
+  - <span class="phead">Minor triads</span>. Repeat those two steps for minor
+    triads as one-note variations of the major shapes.
 
-  - Diminished triads. Repeat again for diminished triads. I find it helpful
-    to visualize them in two ways: like major triads with both non-root tones
-    lowered one fret; and as one-note variations of minor triads.
+  - <span class="phead">Diminished triads</span>. Repeat again for diminished
+    triads. I find it helpful to visualize them in two ways: like major triads
+    with both non-root tones lowered one fret; and as one-note variations of
+    minor triads.
 
-  - Augmented triads. Learn them last, as one-note variations of major triads.
-    They are less common, and there is only one shape per string set.
+  - <span class="phead">Augmented triads</span>. Learn them last, as one-note
+    variations of major triads. They are less common, and there is only one
+    shape per string set.
 
 At every stage, learn more than just the chord shapes:
 
-  - Chord tones and inversion name. Playing the triad's notes string by string
-    — fingerstyle or with a pick — is a good way to focus your mind on
-    this dimension.
+  - <span class="phead">Chord tones and inversion name</span>. Playing the
+    triad's notes string by string — fingerstyle or with a pick — is a
+    good way to focus your mind on this dimension.
 
-  - Shifts to neighbors. Practice shifting from any triad to its same-triad
-    neighboring shapes, both along a string set and within a stack.
+  - <span class="phead">Shifts to neighbors</span>. Practice shifting from any
+    triad to its same-triad neighboring shapes, both along a string set and
+    within a stack.
 
-  - Note names. Do not get bogged down in these details in the beginning.
-    Start with shapes, inversions, and chord tones — in other words, the
-    triads as generic, moveable units. That said, practicing triads in
-    specific keys, especially the common guitar keys, is a good way to build
-    up note name fluency across the fretboard.
+  - <span class="phead">Note names</span>. Do not get bogged down in these
+    details in the beginning. Start with shapes, inversions, and chord tones
+    — in other words, the triads as generic, moveable units. That said,
+    practicing triads in specific keys, especially the common guitar keys, is
+    a good way to build up note name fluency across the fretboard.
 
 A good companion for this work is Alex Farran's [Triad survival
 guide][yt_farran_survival]. It is a full lesson on the same material — the
@@ -461,25 +454,26 @@ together to build up your fluency in the basics.
 
 As a vehicle for all of this practice, use chord progressions and cycles:
 
-  - Progression using every voicing. Start with any chord progression
-    involving triad qualities you have learned. For each chord in the
-    progression, play every triad voicing (either on a string set or within a
-    stack) at a steady tempo you can maintain.
+  - <span class="phead">Progression using every voicing</span>. Start with any
+    chord progression involving triad qualities you have learned. For each
+    chord in the progression, play every triad voicing (either on a string set
+    or within a stack) at a steady tempo you can maintain.
 
-  - Harmonized major scale. If you know how to harmonize a major scale with
-    triads (see the [Carillo][yt_carillo] video), work on playing the full
-    triad scale on a string set. This can be done horizontally, along the full
-    neck, but even more useful is to play a triad scale as compactly as
-    possible within one position on the neck. For this type of practice, you
-    can stay on one string set or use a couple of them to keep the neckwise
-    motion even more confined to one position.
+  - <span class="phead">Harmonized major scale</span>. If you know how to
+    harmonize a major scale with triads (see the [Carillo][yt_carillo] video),
+    work on playing the full triad scale on a string set. This can be done
+    horizontally, along the full neck, but even more useful is to play a triad
+    scale as compactly as possible within one position on the neck. For this
+    type of practice, you can stay on one string set or use a couple of them
+    to keep the neckwise motion even more confined to one position.
 
-  - Cycle of 4ths. Start with any triad and then proceed through all triads by
-    moving up a perfect 4th (for example: C, F, Bb, Eb, Ab, Db, Gb, B, E, A,
-    D, G, and back to C). There are various ways to do this, but I find that
-    working within a position is especially useful, because it teaches you to
-    know where nearby chords reside. An interval cycle like this can be done
-    with any triad quality, but start with the most common: major and minor.
+  - <span class="phead">Cycle of 4ths</span>. Start with any triad and then
+    proceed through all triads by moving up a perfect 4th (for example: C, F,
+    Bb, Eb, Ab, Db, Gb, B, E, A, D, G, and back to C). There are various ways
+    to do this, but I find that working within a position is especially
+    useful, because it teaches you to know where nearby chords reside. An
+    interval cycle like this can be done with any triad quality, but start
+    with the most common: major and minor.
 
 With either of the first two practice approaches, use a bass note as a pedal
 tone, typically the root of the key you are working in. If needed, alter the

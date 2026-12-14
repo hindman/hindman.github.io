@@ -6,7 +6,7 @@
 
 # Triads, by string set
 
-- title: "Major triad, root position (key C, string set 1)"
+- title: "Major triad, root position (key C, set 1)"
   file:  maj-root-set1
   cmd:   "fretwork sets 1 3 5 --invs 0 --sets 1"
 
@@ -154,66 +154,66 @@
 
 # Triad neighborhoods
 
-- title: "Major triad, lower the 3 (key C, string set 1)"
+- title: "Major triad, lower the 3 (key C, set 1)"
   file:  maj-lower3-set1
   cmd:   "fretwork chords 1 3 5 --voice 3 b3 2 --labels maj min sus2 --sets 1"
 
 
 # Triad overlays and overlay families
 
-- title: "Minor triads on 5 and 6 over a dom7 chord, first inversion (key A, string set 1)"
+- title: "Minor triads on 5 and 6 over a dom7 chord, 1st inversion (key A, set 1)"
   file:  ov-dom-min-56-inv1
   cmd:   "fretwork overlays 5 6 --key A --base dom7 --sets 1 --invs 1"
 
-- title: "Minor triads on 5 and 6 over a dom7 chord (key A, string set 1)"
+- title: "Minor triads on 5 and 6 over a dom7 chord (key A, set 1)"
   file:  ov-dom-min-56
   cmd:   "fretwork overlays 5 6 --key A --base dom7 --sets 1"
 
-- title: "Minor triads over a major chord (key C, string set 1)"
+- title: "Minor triads over a major chord (key C, set 1)"
   file:  ovf-maj-min-set1
   cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 1"
 
-- title: "Minor triads over a major chord (key C, string set 2)"
+- title: "Minor triads over a major chord (key C, set 2)"
   file:  ovf-maj-min-set2
   cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 2"
 
-- title: "Minor triads over a major chord (key C, string set 3)"
+- title: "Minor triads over a major chord (key C, set 3)"
   file:  ovf-maj-min-set3
   cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 3"
 
-- title: "Minor triads over a major chord (key C, string set 4)"
+- title: "Minor triads over a major chord (key C, set 4)"
   file:  ovf-maj-min-set4
   cmd:   "fretwork overlays 2 3 6 7 --base maj --sets 4"
 
-- title: "Minor triads over a minor chord (key C, string set 1)"
+- title: "Minor triads over a minor chord (key C, set 1)"
   file:  ovf-min-min-set1
   cmd:   "fretwork overlays 1 2 5 --base min --sets 1"
 
-- title: "Minor triads over a minor chord (key C, string set 2)"
+- title: "Minor triads over a minor chord (key C, set 2)"
   file:  ovf-min-min-set2
   cmd:   "fretwork overlays 1 2 5 --base min --sets 2"
 
-- title: "Minor triads over a minor chord (key C, string set 3)"
+- title: "Minor triads over a minor chord (key C, set 3)"
   file:  ovf-min-min-set3
   cmd:   "fretwork overlays 1 2 5 --base min --sets 3"
 
-- title: "Minor triads over a minor chord (key C, string set 4)"
+- title: "Minor triads over a minor chord (key C, set 4)"
   file:  ovf-min-min-set4
   cmd:   "fretwork overlays 1 2 5 --base min --sets 4"
 
-- title: "Minor triads over a dom7 chord (key C, string set 1)"
+- title: "Minor triads over a dom7 chord (key C, set 1)"
   file:  ovf-dom-min-set1
   cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 1"
 
-- title: "Minor triads over a dom7 chord (key C, string set 2)"
+- title: "Minor triads over a dom7 chord (key C, set 2)"
   file:  ovf-dom-min-set2
   cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 2"
 
-- title: "Minor triads over a dom7 chord (key C, string set 3)"
+- title: "Minor triads over a dom7 chord (key C, set 3)"
   file:  ovf-dom-min-set3
   cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 3"
 
-- title: "Minor triads over a dom7 chord (key C, string set 4)"
+- title: "Minor triads over a dom7 chord (key C, set 4)"
   file:  ovf-dom-min-set4
   cmd:   "fretwork overlays 5 6 1 2 --base dom7 --sets 4"
 

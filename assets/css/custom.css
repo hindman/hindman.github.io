@@ -203,3 +203,17 @@ nav.pagination[aria-label="Post pagination"] .pagination--pager:hover {
 .page__content tbody + tbody {
   border-top: 3px solid rgba(255, 255, 255, 0.45);
 }
+
+/* SVG figures (fretwork diagrams): show at natural size instead of the
+   theme's stretch to column width, so all diagrams share one scale. Images
+   wider than the column still shrink to fit. fretwork's DISPLAY_SCALE keeps
+   typical diagrams narrower than the column. */
+.page__content figure img[src$=".svg"] {
+  width: auto;
+  max-width: 100%;
+}
+/* More space between the page header (title, plus meta line if any) and the
+   content, so a heading right after the title doesn't crowd it. */
+.page__inner-wrap > header {
+  margin-bottom: 2em;
+}
