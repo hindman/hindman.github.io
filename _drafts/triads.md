@@ -202,7 +202,7 @@ See the triads reference page for the full roster of triad stacks:
 | [Major][tri_ref_st_maj]      |
 | [Minor][tri_ref_st_min]      |
 | [Diminished][tri_ref_st_dim] |
-| [Augmented][tri_ref_ss_aug]  |
+| [Augmented][tri_ref_st_aug]  |
 
 ## Triads, by inversion
 
@@ -555,15 +555,8 @@ fretboard through triads.
 
 --------
 
-[yt_farran_survival]: https://www.youtube.com/watch?v=68PWHbRGSbA
-[yt_albagli]: https://www.youtube.com/watch?v=zPI-bp7Hkyg
-[yt_fujita]: https://youtu.be/8FWIjbK2TMg?t=669
-[yt_farran_soloing]: https://www.youtube.com/watch?v=lj1rskI26zk
-[yt_farran_blues]: https://www.youtube.com/watch?v=oWEF6DPevro
-[yt_farran_low]: https://www.youtube.com/watch?v=NVlo2kE5Ads
-[yt_lee]: https://www.youtube.com/watch?v=3Gnzfe0_tdc
-[yt_carillo]: https://www.youtube.com/watch?v=5EfGXzz3DGc
 [tri_ref]: /triads-reference/
+[yt_carillo]: https://www.youtube.com/watch?v=5EfGXzz3DGc
 [tri_ref_ss_maj]: /triads-reference/#major-ss
 [tri_ref_ss_min]: /triads-reference/#minor-ss
 [tri_ref_ss_dim]: /triads-reference/#diminished-ss
@@ -576,12 +569,18 @@ fretboard through triads.
 [tri_ref_inv_min]: /triads-reference/#minor-inv
 [tri_ref_inv_dim]: /triads-reference/#diminished-inv
 [tri_ref_inv_aug]: /triads-reference/#augmented-inv
-[tri_ref_nb]: /triads-reference/#triad-neighborhoods
 [tri_ref_nb_maj]: /triads-reference/#major-nb
 [tri_ref_nb_min]: /triads-reference/#minor-nb
-[tri_ref_ov]: /triads-reference/#triad-overlays
 [tri_ref_ov_dom_min]: /triads-reference/#fam-dom-min
+[tri_ref_ov]: /triads-reference/#triad-overlays
 [tri_ref_ov_fam]: /triads-reference/#ov-families
+[yt_farran_survival]: https://www.youtube.com/watch?v=68PWHbRGSbA
+[yt_fujita]: https://youtu.be/8FWIjbK2TMg?t=669
+[yt_albagli]: https://www.youtube.com/watch?v=zPI-bp7Hkyg
+[yt_farran_soloing]: https://www.youtube.com/watch?v=lj1rskI26zk
+[yt_farran_blues]: https://www.youtube.com/watch?v=oWEF6DPevro
+[yt_farran_low]: https://www.youtube.com/watch?v=NVlo2kE5Ads
+[yt_lee]: https://www.youtube.com/watch?v=3Gnzfe0_tdc
 [fingerstyle_five]: https://www.fretboardconfidential.com/products/the-fingerstyle-five
 
 [^1]: The inversion process also works in the other direction (down the neck)
