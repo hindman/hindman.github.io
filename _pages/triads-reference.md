@@ -370,10 +370,10 @@ example), match the chord tones in the diagram title to the row.
 
 ## Triad overlays
 
-Triad overlays, introduced in the triads essay [add link], are ordinary triads
-played against an underlying chord, so that their notes are heard relative to
-that harmony. "Triad overlay" is my term, but the idea is closely related to
-[upper-structure triads][wiki_ust] in jazz harmony.
+Triad overlays, introduced in the [triads essay][seeing_triads_post], are
+ordinary triads played against an underlying chord, so that their notes are
+heard relative to that harmony. "Triad overlay" is my term, but the idea is
+closely related to [upper-structure triads][wiki_ust] in jazz harmony.
 
 The three tables below list every triad overlay. Each table covers one
 underlying chord (major, minor, or dom7) and has four sections, one per
@@ -688,4 +688,5 @@ diagrams, one per string set.
 --------
 
 [wiki_ust]: https://en.wikipedia.org/wiki/Upper_structure
+[seeing_triads_post]: /seeing-triads/
 

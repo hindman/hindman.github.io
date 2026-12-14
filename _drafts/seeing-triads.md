@@ -31,9 +31,9 @@ excerpt: >
 
 # TODO
 
-Prose: edit.
+Essay: edit.
 
-Ref page: link to the essay (when URL is known).
+Ref page: edit.
 
 # Essay
 
@@ -61,11 +61,12 @@ on limited parts of the fretboard, but there were not many comfort zones and I
 could easily find myself lost.
 
 Now things are much better. Much of that comes from practicing more, and with
-more focus, but that takes time, which most of us have in short supply.
+more focus. But that takes time, which most of us have in short supply.
 Another change came from something smaller and more tractable: learning
-triads. I can play an Am using nine practical shapes spanning the full neck,
-and I can do the same for any major or minor chord. More important, those
-shapes have become a framework: the lens through which I see the fretboard.
+triads. Now I fluently can play an Am using nine practical shapes spanning the
+full neck, and I can do the same for any major or minor chord. More important,
+those shapes have become a framework: the lens through which I see the
+fretboard.
 
 The internet has no shortage of triad lessons, some quite good. This essay
 gathers the essentials in one place: the shapes and how they fit together; the
