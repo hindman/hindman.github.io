@@ -17,7 +17,6 @@ excerpt: >
 
   # TODO
   # Essay
-    ## Why triads?
     ## Triad construction
     ## Triads, by string set
     ## Triads, by stack
@@ -26,126 +25,6 @@ excerpt: >
     ## Triad overlays
     ## Practice advice
     ## Low cost, big payoff
-
-Intro is titled "Why triads?" but holds no argument for triads.
-  - Location: "## Why triads?"
-  - Level: high.
-  - Detail: The section is personal backstory plus a roadmap. The actual case
-    for triads (low cost, big payoff) comes in the final section. A reader
-    expecting reasons gets a memoir, and the essay's best argument sits at the
-    end without being previewed.
-  - Fix: Do one of the following.
-    - Rename the heading to match what the section does (e.g., "Where I
-      started"), or drop it.
-    - Or keep the heading and add one sentence before the roadmap paragraph
-      that previews the payoff:
-
-        The cost is modest: for major and minor chords, eighteen shapes that
-        fit on a single page. The payoff is a framework for the whole neck.
-
-The improvisation problem from the intro barely comes back.
-  - Location: "I lacked the ability to fluidly navigate the fretboard when
-    trying to improvise"; payoff at "Melody and solo notes have locations
-    relative to the chord of the moment."
-  - Level: high.
-  - Detail: The intro sets up two problems: few voicings, and getting lost
-    when improvising with scale patterns. The body handles the first
-    thoroughly. The second shows up only as a few lines in the closing
-    paragraph, which states the claim without showing it. The essay's title
-    ("Seeing the fretboard") rests on that second problem.
-  - Fix: At a minimum, make the callback in the closing paragraph explicit.
-    Insert after "chord of the moment.":
-
-        The scale patterns that once left me lost now hang on that grid, with
-        the chord tones as landmarks.
-
-  - Alternative: Add a short concrete illustration earlier, in the stacks section where the grid claim first appears. For example, show a scale position with the triad tones highlighted.
-
-"Neighborhood" is never defined.
-  - Location: "## Triad neighborhoods"; first use in body: "The triad
-    neighborhoods discussed above are just a start."
-  - Level: mid.
-  - Fix: Define the term in the opening paragraph:
-
-        Triads are useful not only as chords in their own right. They also
-        supply reference points for learning many other chord types: learn a
-        new chord relative to a triad you already know. Move one note of a
-        triad up or down by a fret or more and you land on a nearby chord.
-        Together, those nearby chords make up the triad's neighborhood.
-
-Faulty causal link in the stacks paragraph.
-  - Location: "That is why there are three stacks"
-  - Level: mid.
-  - Detail: "That" points back to the inversion process. But the actual reason
-    there are three stacks is the three possible starting tones, which the
-    sentence gives only afterward.
-  - Fix:
-
-        There are three stacks, because the six-string run of chord tones can
-        start on `1`, `3`, or `5`, and the same string-by-string inversion
-        process converts each stack into the next.
-
-The neighborhoods section breaks off for the reference pointer.
-  - Location: "The triad neighborhoods discussed above are just a start."
-  - Level: mid.
-  - Detail: Every other section puts its reference pointer at the end. Here
-    the pointer sits between the line clichés and the dom7 material, so the
-    section reads as if it ends and then starts again.
-  - Fix: Move that paragraph to the end of the section, after the power-chord
-    figure.
-
-The conclusion repeats the practice section's prioritizing.
-  - Location: "This essay has covered a lot of ground ... It might seem
-    daunting."; compare "If your time is limited, learn the major and minor
-    triads".
-  - Level: mid.
-  - Fix: Compress the conclusion's opener so it hands off directly to the
-    cost/benefit tally:
-
-        This essay has covered a lot of ground, but the first step, learning
-        the major and minor triads, is where the cost-benefit comparison is
-        most favorable.
-
-"Finally" introduces a new concept instead of closing a list.
-  - Location: "Finally, there are three ways to arrange a triad's chord tones"
-  - Level: low.
-  - Fix:
-
-        On adjacent strings, a close triad can be arranged three ways,
-        depending on which chord tone is lowest. Those arrangements are called
-        inversions.
-
-Reference-link tables are heavy and inconsistent with the later sections.
-  - Location: "| Triads, by string set |", "| Triads, by stack |", "| Triads,
-    by inversion |"
-  - Level: low.
-  - Optional: yes.
-  - Detail: Three one-column tables of four links each, plus a lead-in
-    sentence for each. The neighborhoods and overlays sections link inline
-    instead.
-  - Fix: Replace each table with one sentence, e.g.:
-
-        The triads reference page has the full set by string set:
-        [major][tri_ref_ss_maj], [minor][tri_ref_ss_min],
-        [diminished][tri_ref_ss_dim], and [augmented][tri_ref_ss_aug].
-
-The pedal-tone bullet modifies the other bullets rather than adding a new
-routine.
-  - Location: "With either of the first two practice approaches, use a bass
-    note"
-  - Level: low.
-  - Fix: Take it out of the list and make it a plain sentence after the list.
-
-Footnote 1 includes a digression on rotation.
-  - Location: "Also note that when looking at the triad inversions one might
-    be tempted"
-  - Level: low.
-  - Optional: yes.
-  - Fix: Cut that part down to one sentence:
-
-        For close triads, inversion looks like rotating chord tones across the
-        strings, but that view breaks down for spread triads and larger
-        chords; the string-by-string method works for all of them.
 
 -->
 
@@ -156,8 +35,6 @@ Essay: edit.
 Ref page: edit.
 
 # Essay
-
-## Why triads?
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
 someone asked me to play a basic chord like Am, I would have reached mainly
@@ -171,14 +48,9 @@ for two options:
 
 I understood in an abstract way that there were other ways to voice the chord,
 but I had no fluency with them and they did not affect how I thought about
-what I was playing.
-
-At the same time, I lacked the ability to fluidly navigate the fretboard when
-trying to improvise. I had learned the common scale diagrams for the major
-scale and its modes, as well as the major pentatonic, minor pentatonic, and
-blues scales. Depending on a song's key, I could move around with some freedom
-on limited parts of the fretboard, but there were not many comfort zones and I
-could easily find myself lost.
+what I was playing. Improvising was similar: I knew the common scale patterns,
+but I had only a few comfort zones on the neck and could easily lose my
+bearings outside them.
 
 Now things are much better. Much of that comes from practicing more, and with
 more focus. But that takes time, which most of us have in short supply.
@@ -218,11 +90,10 @@ quality based on their `3` and `5` chord tones, which can be natural, flat
 | m m  | Diminished    | `1 b3 b5`   |
 
 This essay focuses on triads in close position (close triads, for short),
-where the three notes sit — you guessed it — as close together as
-possible, on adjacent strings. Close triads are easy to play, widely used, and
-readily connected to one another across the neck. Finally, there are three
-ways to arrange a triad's chord tones in a playable form on adjacent strings.
-Those arrangements are called inversions.
+where the three notes sit — you guessed it — as close together as possible, on
+adjacent strings. Close triads are easy to play, widely used, and readily
+connected to one another across the neck. The chord tones in such triads can
+be arranged three ways, and the arrangements are called inversions.
 
 | Triad tones  | Inversion         |
 | ------------ | ----------------- |
@@ -283,8 +154,8 @@ but with a `b5`; and augmented triads are like major triads, but with a
 The full listing of triads by string set can be found on the triads reference
 page:
 
-| Triads, by string set    |
-| ---------------------    |
+| Triads, by string set        |
+| ---------------------------- |
 | [Major][tri_ref_ss_maj]      |
 | [Minor][tri_ref_ss_min]      |
 | [Diminished][tri_ref_ss_dim] |
@@ -297,9 +168,7 @@ vertically. A stack extends a triad's chord tones across all six strings. Any
 three adjacent strings in a stack hold a close triad, so a stack is just four
 of the string-set shapes, overlapping in one region of the neck. And because a
 stack is a longer run of chord tones, the same string-by-string inversion
-process can be used to convert any stack into its neighbor. That is why there
-are three stacks: the six-string run of chord tones can start on `1`, `3`, or
-`5`.
+process can be used to convert any stack into its neighbor.
 
 {%
     include figure
@@ -318,8 +187,8 @@ yourself oriented.
 
 See the triads reference page for the full roster of triad stacks:
 
-| Triads, by stack         |
-| ------------------------ |
+| Triads, by stack             |
+| ---------------------------- |
 | [Major][tri_ref_st_maj]      |
 | [Minor][tri_ref_st_min]      |
 | [Diminished][tri_ref_st_dim] |
@@ -358,8 +227,8 @@ close triads are an excellent vehicle to practice the skill.
 
 See the triads reference page for all four triad qualities, by inversion:
 
-| Triads, by inversion      |
-| ------------------------- |
+| Triads, by inversion          |
+| ----------------------------- |
 | [Major][tri_ref_inv_maj]      |
 | [Minor][tri_ref_inv_min]      |
 | [Diminished][tri_ref_inv_dim] |
@@ -612,9 +481,9 @@ As a vehicle for all of this practice, use chord progressions and cycles:
     know where nearby chords reside. An interval cycle like this can be done
     with any triad quality, but start with the most common: major and minor.
 
-  - With either of the first two practice approaches, use a bass note as a
-    pedal tone, typically the root of the key you are working in. If needed,
-    alter the tuning of the low E or A strings to facilitate that.
+With either of the first two practice approaches, use a bass note as a pedal
+tone, typically the root of the key you are working in. If needed, alter the
+tuning of the low E or A strings to facilitate that.
 
 The harder step is making that kind of practice sound like music. The video
 lessons below help with it. Each starts with little more than a chord or
@@ -708,13 +577,10 @@ fretboard through triads.
     and with larger chords. For example, a common dom7 voicing is `1 x b7 3 5
     x` (`x` marks an unplayed string). Proceeding string by string, advance
     each chord tone to get `3 x 1 5 b7 x`, the first inversion. Two more steps
-    produce the second and third inversions. Also note that when looking at
-    the triad inversions one might be tempted to think that inversion is a
-    process of rotating chord tones across the relevant strings; and it is for
-    close triads. But rotation does not describe the process for different
-    types of triads (for example, spread triads) or bigger chords (as shown in
-    the dom7 example). So the correct way to think about inversion is via the
-    string-by-string method just described.
+    produce the second and third inversions. For close triads, inversion looks
+    like rotating chord tones across the strings, but that view breaks down
+    for spread triads and larger chords; the string-by-string method works for
+    all of them.
 
 [^2]: The augmented triads are further simplified due to their internal
     symmetry, where all of the chord tones are exactly 4 frets from their
