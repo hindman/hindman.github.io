@@ -221,7 +221,7 @@ example), match the chord tones in the diagram title to the row.
 | "           | 1       | "            | "           | `b5`        | [dim](#diminished-ss)       |
 | ----------- | ------- | ------------ | ----------- | ----------- | --------------------------- |
 | Raise `5`   | 0       | `1`          | `b3`        | `5`         | [min](#minor-ss)            |
-| "           | 1       | "            | "           | `#5`        | [min(b6)](#nb-other)        |
+| "           | 1       | "            | "           | `b6`        | [min(b6)](#nb-other)        |
 | "           | 2       | "            | "           | `6`         | [min6](#nb-min6)            |
 | "           | 3       | "            | "           | `b7`        | [min7](#nb-min7)            |
 | "           | 4       | "            | "           | `7`         | [min(maj7)](#nb-min-maj7)   |
@@ -233,19 +233,19 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7-rootless.svg"
-    alt="Dom7 rootless chords, by string set (key C, 3 5 b7)"
+    alt="Dom7 rootless chords, by string set (key C; 3 5 b7)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7-shell.svg"
-    alt="Dom7 shell chords, by string set (key C, 1 3 b7)"
+    alt="Dom7 shell chords, by string set (key C; 1 3 b7)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7-power.svg"
-    alt="Dom7 power chords, by string set (key C, 1 5 b7)"
+    alt="Dom7 power chords, by string set (key C; 1 5 b7)"
 %}
 
 ### Maj7 {#nb-maj7}
@@ -253,13 +253,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-maj7-rootless.svg"
-    alt="Maj7 rootless chords, by string set (key C, 3 5 7)"
+    alt="Maj7 rootless chords, by string set (key C; 3 5 7)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-maj7-shell.svg"
-    alt="Maj7 shell chords, by string set (key C, 1 3 7)"
+    alt="Maj7 shell chords, by string set (key C; 1 3 7)"
 %}
 
 ### Min7 {#nb-min7}
@@ -267,13 +267,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-min7-rootless.svg"
-    alt="Min7 rootless chords, by string set (key C, b3 5 b7)"
+    alt="Min7 rootless chords, by string set (key C; b3 5 b7)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-min7-shell.svg"
-    alt="Min7 shell chords, by string set (key C, 1 b3 b7)"
+    alt="Min7 shell chords, by string set (key C; 1 b3 b7)"
 %}
 
 ### Min(maj7) {#nb-min-maj7}
@@ -281,13 +281,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-minmaj7-rootless.svg"
-    alt="Min(maj7) rootless chords, by string set (key C, b3 5 7)"
+    alt="Min(maj7) rootless chords, by string set (key C; b3 5 7)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-minmaj7-shell.svg"
-    alt="Min(maj7) shell chords, by string set (key C, 1 b3 7)"
+    alt="Min(maj7) shell chords, by string set (key C; 1 b3 7)"
 %}
 
 ### Maj6 {#nb-maj6}
@@ -295,13 +295,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-maj6-rootless.svg"
-    alt="Maj6 rootless chords, by string set (key C, 3 5 6)"
+    alt="Maj6 rootless chords, by string set (key C; 3 5 6)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-maj6-shell.svg"
-    alt="Maj6 shell chords, by string set (key C, 1 3 6)"
+    alt="Maj6 shell chords, by string set (key C; 1 3 6)"
 %}
 
 ### Min6 {#nb-min6}
@@ -309,13 +309,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-min6-rootless.svg"
-    alt="Min6 rootless chords, by string set (key C, b3 5 6)"
+    alt="Min6 rootless chords, by string set (key C; b3 5 6)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-min6-shell.svg"
-    alt="Min6 shell chords, by string set (key C, 1 b3 6)"
+    alt="Min6 shell chords, by string set (key C; 1 b3 6)"
 %}
 
 ### Sus {#nb-sus}
@@ -323,13 +323,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-sus2.svg"
-    alt="Sus2 chords, by string set (key C, 1 2 5)"
+    alt="Sus2 chords, by string set (key C; 1 2 5)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-sus4.svg"
-    alt="Sus4 chords, by string set (key C, 1 4 5)"
+    alt="Sus4 chords, by string set (key C; 1 4 5)"
 %}
 
 ### Add9 {#nb-add9}
@@ -337,13 +337,13 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-add9.svg"
-    alt="Add9 chords, by string set (key C, 3 5 9)"
+    alt="Add9 chords, by string set (key C; 3 5 9)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-minadd9.svg"
-    alt="Min(add9) chords, by string set (key C, b3 5 9)"
+    alt="Min(add9) chords, by string set (key C; b3 5 9)"
 %}
 
 ### Other {#nb-other}
@@ -351,25 +351,25 @@ example), match the chord tones in the diagram title to the row.
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7b9.svg"
-    alt="Dom7b9 chords, by string set (key C, 3 5 b9)"
+    alt="Dom7b9 chords, by string set (key C; 3 5 b9)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-majb5.svg"
-    alt="Maj(b5) chords, by string set (key C, 1 3 b5)"
+    alt="Maj(b5) chords, by string set (key C; 1 3 b5)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-minb9.svg"
-    alt="Min(b9) chords, by string set (key C, b3 5 b9)"
+    alt="Min(b9) chords, by string set (key C; b3 5 b9)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-minb6.svg"
-    alt="Min(b6) chords, by string set (key C, 1 b3 #5)"
+    alt="Min(b6) chords, by string set (key C; 1 b3 b6)"
 %}
 
 ## Triad overlays
@@ -393,8 +393,9 @@ root the triad can be built on. The columns:
 
 The Chord entries reflect judgment calls. A row gets no entry if its overlay
 clashes with the underlying chord, changes its quality, or strongly suggests a
-different chord altogether. The dom7 table includes `#9` and `#11`
-colors, but altered dominant sounds built on `b9` or `b13` are out of scope.
+different chord altogether. The dom7 table includes a single `#9` or `#11`
+color; altered dominant sounds — built on `b9`, `b13`, or `#9` and `#11`
+together — are out of scope.
 
 ### On a major chord {#ov-maj}
 
@@ -471,7 +472,7 @@ colors, but altered dominant sounds built on `b9` or `b13` are out of scope.
 | ---------- | -------- | ----------- | --------- |
 | Minor      | `1`      | `1 b3 5`    | .         |
 | "          | `b2`     | `b9 3 b13`  | .         |
-| "          | `2`      | `9 11 13`   | min6/9    |
+| "          | `2`      | `9 11 13`   | min13     |
 | "          | `b3`     | `b3 #11 b7` | .         |
 | "          | `3`      | `3 5 7`     | .         |
 | "          | `4`      | `11 b13 1`  | .         |
@@ -591,9 +592,8 @@ family. The columns:
 The diagrams follow the table's structure. Each diagram covers one family on
 one string set, with one neck per row of that family's section. A neck shows
 its overlay triad's inversions, labeled using chord tones of the underlying
-chord rather than of the triad. Small rings mark the underlying chord's root
-on strings outside the string set, as a reference point. Each family has four
-diagrams, one per string set.
+chord rather than of the triad. Each family has four diagrams, one per string
+set.
 
 | Underlying chord           | Triad on | Chord     |
 | -------------------------- | -------- | --------- |
@@ -603,7 +603,7 @@ diagrams, one per string set.
 | "                          | `7`      | maj9#11   |
 | -------------------------- | -------- | --------- |
 | [Minor](#fam-min-min)      | `1`      | min       |
-| "                          | `2`      | min6/9    |
+| "                          | `2`      | min13     |
 | "                          | `5`      | min9      |
 | -------------------------- | -------- | --------- |
 | [Dom7](#fam-dom-min)       | `5`      | dom9      |
@@ -616,25 +616,25 @@ diagrams, one per string set.
 {%
     include figure
     image_path="/assets/images/triads/ovf-maj-min-set1.svg"
-    alt="Minor triads over a major chord (key C, string set 1)"
+    alt="Minor triads over a major chord (key C; set 1)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-maj-min-set2.svg"
-    alt="Minor triads over a major chord (key C, string set 2)"
+    alt="Minor triads over a major chord (key C; set 2)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-maj-min-set3.svg"
-    alt="Minor triads over a major chord (key C, string set 3)"
+    alt="Minor triads over a major chord (key C; set 3)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-maj-min-set4.svg"
-    alt="Minor triads over a major chord (key C, string set 4)"
+    alt="Minor triads over a major chord (key C; set 4)"
 %}
 
 ### Over a minor chord {#fam-min-min}
@@ -642,25 +642,25 @@ diagrams, one per string set.
 {%
     include figure
     image_path="/assets/images/triads/ovf-min-min-set1.svg"
-    alt="Minor triads over a minor chord (key C, string set 1)"
+    alt="Minor triads over a minor chord (key C; set 1)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-min-min-set2.svg"
-    alt="Minor triads over a minor chord (key C, string set 2)"
+    alt="Minor triads over a minor chord (key C; set 2)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-min-min-set3.svg"
-    alt="Minor triads over a minor chord (key C, string set 3)"
+    alt="Minor triads over a minor chord (key C; set 3)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-min-min-set4.svg"
-    alt="Minor triads over a minor chord (key C, string set 4)"
+    alt="Minor triads over a minor chord (key C; set 4)"
 %}
 
 ### Over a dom7 chord {#fam-dom-min}
@@ -668,25 +668,25 @@ diagrams, one per string set.
 {%
     include figure
     image_path="/assets/images/triads/ovf-dom-min-set1.svg"
-    alt="Minor triads over a dom7 chord (key C, string set 1)"
+    alt="Minor triads over a dom7 chord (key C; set 1)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-dom-min-set2.svg"
-    alt="Minor triads over a dom7 chord (key C, string set 2)"
+    alt="Minor triads over a dom7 chord (key C; set 2)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-dom-min-set3.svg"
-    alt="Minor triads over a dom7 chord (key C, string set 3)"
+    alt="Minor triads over a dom7 chord (key C; set 3)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/ovf-dom-min-set4.svg"
-    alt="Minor triads over a dom7 chord (key C, string set 4)"
+    alt="Minor triads over a dom7 chord (key C; set 4)"
 %}
 
 --------

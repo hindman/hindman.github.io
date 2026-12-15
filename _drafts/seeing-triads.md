@@ -113,7 +113,7 @@ We can start with a root position triad on string set 1-2-3:
 {%
     include figure
     image_path="/assets/images/triads/maj-root-set1.svg"
-    alt="Major triad, root position (key C, string set 1)"
+    alt="Major triad, root position (key C; set 1)"
 %}
 
 From any chord voicing, finding its next highest inversion is simple:
@@ -238,7 +238,7 @@ quality, a sus2.
 {%
     include figure
     image_path="/assets/images/triads/maj-lower3-set1.svg"
-    alt="Major triad, lower the 3 (key C, string set 1)"
+    alt="Major triad, lower the 3 (key C; set 1)"
 %}
 
 Any voice of a triad can be moved this way, up or down, and each move lands on
@@ -273,7 +273,7 @@ min(maj7), min7, and min6.
 | "         | 3     | `6`        | "         | "         | min6      |
 | --------- | ----- | -----------| ----------| ----------| --------- |
 | Raise `5` | 0     | `1`        | `b3`      | `5`       | min       |
-| "         | 1     | "          | "         | `#5`      | min(b6)   |
+| "         | 1     | "          | "         | `b6`      | min(b6)   |
 | "         | 2     | "          | "         | `6`       | min6      |
 | "         | 3     | "          | "         | `b7`      | min7      |
 | "         | 4     | "          | "         | `7`       | min(maj7) |
@@ -307,13 +307,13 @@ of completeness.
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7-rootless.svg"
-    alt="Dom7 rootless chords, by string set (key C, 3 5 b7)"
+    alt="Dom7 rootless chords, by string set (key C; 3 5 b7)"
 %}
 
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7-shell.svg"
-    alt="Dom7 shell chords, by string set (key C, 1 3 b7)"
+    alt="Dom7 shell chords, by string set (key C; 1 3 b7)"
 %}
 
 A third kind of dom7 comes from moving two voices at once: raise both the `3`
@@ -325,7 +325,7 @@ blurred.
 {%
     include figure
     image_path="/assets/images/triads/nb-dom7-power.svg"
-    alt="Dom7 power chords, by string set (key C, 1 5 b7)"
+    alt="Dom7 power chords, by string set (key C; 1 5 b7)"
 %}
 
 ## Triad overlays
@@ -348,7 +348,7 @@ active at the moment).
 {%
     include figure
     image_path="/assets/images/triads/ov-dom-min-56-inv1.svg"
-    alt="Minor triads on 5 and 6 over a dom7 chord, first inversion (key A, string set 1)"
+    alt="Minor triads on 5 and 6 over a dom7 chord, 1st inversion (key A; set 1)"
 %}
 
 Now recall the inversion process from earlier. If first-inversion Em and F#m
@@ -360,7 +360,7 @@ combinations to spice up and add movement to an A7 harmony.[^3]
 {%
     include figure
     image_path="/assets/images/triads/ov-dom-min-56.svg"
-    alt="Minor triads on 5 and 6 over a dom7 chord (key A, string set 1)"
+    alt="Minor triads on 5 and 6 over a dom7 chord (key A; set 1)"
 %}
 
 Two other minor triads also work over A7 — Am and Bm, two frets apart. These
