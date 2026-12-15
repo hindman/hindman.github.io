@@ -24,6 +24,127 @@ excerpt: >
     ## Practice advice
     ## Low cost, big payoff
 
+REVIEW:
+
+    The conclusion's opening repeats the practice advice.
+      - Location: "This essay has covered a lot of ground" (in "Low cost, big
+        payoff").
+      - Level: high.
+      - Detail: The section opens by listing the essay's contents, then says
+        it "might seem daunting," then says to start with major and minor
+        triads. "Practice advice" has just made the same point: "You do not
+        need all of that to benefit. If your time is limited, learn the major
+        and minor triads."
+      - Fix: Shorten the opening to a one-line bridge into the cost-benefit
+        argument.
+
+        This essay has covered a lot of ground, but the case for triads rests
+        on the first step: learning the major and minor triads. There the
+        cost-benefit comparison is especially favorable.
+
+    The essay uses "family" without defining it.
+      - Location: "The reference page also has [neck diagrams][tri_ref_ov_fam]
+        for three families".
+      - Level: mid.
+      - Detail: This is the essay's first use of "family." The definition
+        exists only on the ref page.
+      - Fix:
+
+        The reference page also has [neck diagrams][tri_ref_ov_fam] for three
+        overlay families: groups of overlays of one triad quality that all
+        work over the same underlying chord. These are the three I have spent
+        time with and found useful. We discussed the first family above: minor
+        triads over a dom7 chord.
+
+    The generalization paragraph is wordy.
+      - Location: "The process underlying those four overlays on an A7 harmony
+        can be generalized".
+      - Level: mid.
+      - Detail: Long opening clause, and "we now know that" is filler. It also
+        spells "labelling"; the ref page uses "labeled."
+      - Fix:
+
+        To generalize, drop the note names and label each overlay by where its
+        root sits relative to the underlying chord. Over A7, Em is rooted on
+        the `5`, F#m on the `6`, Bm on the `2`, and Am on the `1`. Minor
+        triads on those degrees imply the same chord qualities over a dom7
+        chord in any key. The reference page shows all four, in the key of C,
+        on [every string set][tri_ref_ov_dom_min].
+
+    The cost paragraph is muddled by "project."
+      - Location: "It can be a long-term project that never demands much time
+        at once."
+      - Level: mid.
+      - Detail: The memorizing is called a "long-term project," and two
+        sentences later the musical use is called "a longer project." The
+        contrast blurs, and "To be clear" is filler.
+      - Fix:
+
+        Beyond the shapes, you need to know which chord tone sits on each
+        string. That takes practice, but it is not much to memorize. The
+        learning tends to come in a burst of initial study, followed by
+        occasional touch-ups as the shapes turn up in your playing. This tally
+        covers the knowledge only; learning to use the shapes musically takes
+        longer.
+
+    The video lessons are previewed twice.
+      - Location: "The video lessons at the end of this section are a way into
+        that." and "The harder step is making that kind of practice sound like
+        music."
+      - Level: low.
+      - Fix: Delete the first sentence. The second introduces the videos where
+        they appear.
+
+    The ref page intro is missing a word and is clunky.
+      - Location: "This page originated a companion to the [triads post]".
+      - Level: mid.
+      - Detail: "Originated" needs "as." "[triads post] on seeing the
+        fretboard through triads" says "triads" twice and doesn't name the
+        essay.
+      - Fix:
+
+        This page began as a companion to the essay [Seeing the fretboard
+        through triads][seeing_triads_post], which explains how these shapes
+        fit together and how to practice them.
+
+    The ref page refers to the essay three different ways.
+      - Location: "[triads post]", "[triads essay][seeing_triads_post]", "(see
+        [essay][ess_ov])".
+      - Level: low.
+      - Fix:
+        - Use "essay" throughout.
+        - In "Triad overlays", point the link at the essay's overlay section,
+          so it reads "introduced in the [essay][ess_ov]".
+
+    The essay's inversion description still says "shows one inversion."
+      - Location: "Each neck shows one inversion, on all four string sets:".
+      - Level: low.
+      - Fix: Match the ref page wording.
+
+        Each neck covers one inversion, showing it on all four string sets:
+
+    "Each pair" is inaccurate.
+      - Location: "The constant is the intervals between each pair of chord
+        tones."
+      - Level: low.
+      - Detail: The table lists the intervals between adjacent tones, not
+        between every pair.
+      - Fix: Change "each pair of chord tones" to "adjacent chord tones".
+
+    The overlay headings use a different preposition from the family headings.
+      - Location: "### On a major chord" (overlays) vs. "### Over a major
+        chord" (families).
+      - Level: low.
+      - Fix: Use "Over" in both places. The essay also says "over A7." The
+        anchors can stay as they are.
+
+    The family diagram count is repeated.
+      - Location: "Each family has four diagrams, one per string set."
+      - Level: low.
+      - Optional: The opening, "Each diagram covers one family on one string
+        set," already implies four per family.
+      - Fix: Delete the sentence.
+
 -->
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
@@ -62,7 +183,7 @@ A triad is a three-note chord built by stacking two 3rd intervals: start on a
 note (the chord root), add the note a 3rd above it (the chord's 3rd), then the
 note a 3rd above that (the chord's 5th). Stacking 3rds is the basis of most
 chord building in Western music, so triads are where nearly every chord
-begins. If intervals, chord tones, and scale degree are unfamiliar, see Marco
+begins. If intervals, chord tones, and scale degrees are unfamiliar, see Marco
 Carillo's [overview][yt_carillo], an efficient music theory primer written for
 guitarists.
 
@@ -116,7 +237,7 @@ We can start with a root position triad on string set 1-2-3:
     alt="Major triad, root position (key C; set 1)"
 %}
 
-From any chord voicing, finding its next highest inversion is simple:
+From any chord voicing, finding its next higher inversion is simple:
 on each string, advance the chord tone to the next one up the neck. In our
 current example, the `1` advances to `3` (on string 3), the `3` advances to
 `5` (on string 2), and the `5` advances, in wrap-around fashion, to `1` (on
@@ -166,7 +287,7 @@ process can be used to convert any stack into its neighbor.
     alt="Major triads, by stack (key C)"
 %}
 
-Although none of the stacks are easily played in full, four-string and
+Although none of the stacks is easily played in full, four-string and
 five-string subsets of them are, and they overlap significantly with common
 chord grips you probably already know.
 
@@ -292,7 +413,7 @@ turn back on itself. Some examples, with the motion of the moving voice:
 The triad neighborhoods discussed above are just a start. Refer to the triads
 reference page for the complete set: every chord tone of the
 [major][tri_ref_nb_maj] and [minor][tri_ref_nb_min] triads, moved in both
-directions, shown as tables (for the neighborhood as a whole) and fretboard
+directions, shown as tables (for the neighborhood as a whole) and neck
 diagrams (for each chord quality in a neighborhood).
 
 Among such neighboring chords, the dominant 7th deserves special attention,
@@ -422,7 +543,7 @@ shapes viewed from different angles. Work through them in stages:
     triads as one-note variations of the major shapes.
 
   - <span class="phead">Diminished triads</span>. Repeat again for diminished
-    triads. I find it helpful to visualize them in two ways: like major triads
+    triads. I find it helpful to visualize them in two ways: as major triads
     with both non-root tones lowered one fret; and as one-note variations of
     minor triads.
 
@@ -461,11 +582,15 @@ As a vehicle for all of this practice, use chord progressions and cycles:
 
   - <span class="phead">Harmonized major scale</span>. If you know how to
     harmonize a major scale with triads (see the [Carillo][yt_carillo] video),
-    work on playing the full triad scale on a string set. This can be done
-    horizontally, along the full neck, but even more useful is to play a triad
-    scale as compactly as possible within one position on the neck. For this
-    type of practice, you can stay on one string set or use a couple of them
-    to keep the neckwise motion even more confined to one position.
+    work on playing the full triad scale on a string set.
+
+  - <span class="phead">Harmonized major scale</span>. If you know how to
+    harmonize a major scale with triads (see the [Carillo][yt_carillo] video),
+    you can practice triad scales in two ways. Horizontally: use the same
+    inversion for every triad, on one string set, so the triads march up or
+    down the neck through a full octave. Positionally: choose each triad's
+    inversion to stay as close to one neck position as you can. One string set
+    works; using multiple sets keeps you even more tightly in position.
 
   - <span class="phead">Cycle of 4ths</span>. Start with any triad and then
     proceed through all triads by moving up a perfect 4th (for example: C, F,
