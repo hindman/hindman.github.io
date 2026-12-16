@@ -107,44 +107,6 @@ REVIEW:
         through triads][seeing_triads_post], which explains how these shapes
         fit together and how to practice them.
 
-    The ref page refers to the essay three different ways.
-      - Location: "[triads post]", "[triads essay][seeing_triads_post]", "(see
-        [essay][ess_ov])".
-      - Level: low.
-      - Fix:
-        - Use "essay" throughout.
-        - In "Triad overlays", point the link at the essay's overlay section,
-          so it reads "introduced in the [essay][ess_ov]".
-
-    The essay's inversion description still says "shows one inversion."
-      - Location: "Each neck shows one inversion, on all four string sets:".
-      - Level: low.
-      - Fix: Match the ref page wording.
-
-        Each neck covers one inversion, showing it on all four string sets:
-
-    "Each pair" is inaccurate.
-      - Location: "The constant is the intervals between each pair of chord
-        tones."
-      - Level: low.
-      - Detail: The table lists the intervals between adjacent tones, not
-        between every pair.
-      - Fix: Change "each pair of chord tones" to "adjacent chord tones".
-
-    The overlay headings use a different preposition from the family headings.
-      - Location: "### On a major chord" (overlays) vs. "### Over a major
-        chord" (families).
-      - Level: low.
-      - Fix: Use "Over" in both places. The essay also says "over A7." The
-        anchors can stay as they are.
-
-    The family diagram count is repeated.
-      - Location: "Each family has four diagrams, one per string set."
-      - Level: low.
-      - Optional: The opening, "Each diagram covers one family on one string
-        set," already implies four per family.
-      - Fix: Delete the sentence.
-
 -->
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
@@ -310,7 +272,7 @@ See the triads reference page for the full roster of triad stacks:
 When you learn triads, memorizing the shapes tends to go reasonably fast. What
 lags is knowing what is inside them: which chord tone sits on each string and
 which inversion the shape represents. This diagram groups the triads by
-inversion. Each neck shows one inversion, on all four string sets:
+inversion. Each neck covers one inversion, showing it on all four string sets:
 
 {%
     include figure
@@ -319,9 +281,9 @@ inversion. Each neck shows one inversion, on all four string sets:
 %}
 
 On each neck, notice what stays the same and what changes. The constant is the
-intervals between each pair of chord tones. Pay attention to the shapes of
-those intervals and you will learn to connect the memorized shapes to the
-inversion name and, thus, its chord tones.
+intervals between adjacent chord tones. Pay attention to the shapes of those
+intervals and you will learn to connect the memorized shapes to the inversion
+name and, thus, its chord tones.
 
 | Inversion        | Chord tones | Intervals                |
 | ---------------- | ----------- | ------------------------ |

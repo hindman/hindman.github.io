@@ -39,9 +39,9 @@ toc_icon: 'guitar'
       ### Add9 {#nb-add9}
       ### Other {#nb-other}
     ## Triad overlays
-      ### On a major chord {#ov-maj}
-      ### On a minor chord {#ov-min}
-      ### On a dom7 chord {#ov-dom7}
+      ### Over a major chord {#ov-maj}
+      ### Over a minor chord {#ov-min}
+      ### Over a dom7 chord {#ov-dom7}
     ## Minor triad overlay families {#ov-families}
       ### Over a major chord {#fam-maj-min}
       ### Over a minor chord {#fam-min-min}
@@ -49,14 +49,14 @@ toc_icon: 'guitar'
 
 -->
 
-This page originated a companion to the [triads post][seeing_triads_post] on
-seeing the fretboard through triads, which explains how these shapes fit
-together and how to practice them.
+This page originated a companion to the triads [essay][tri_ess] on seeing the
+fretboard through triads, which explains how these shapes fit together and how
+to practice them.
 
 ## Triads, by string set
 
 Each neck in these diagrams shows one string set, with the triad's inversions
-running along it (see [essay][ess_ss]).
+running along it (see [essay][tri_ess_ss]).
 
 ### Major {#major-ss}
 
@@ -93,7 +93,7 @@ running along it (see [essay][ess_ss]).
 ## Triads, by stack
 
 Each neck in these diagrams shows one triad stack: a triad's chord tones
-extended across all six strings (see [essay][ess_st]).
+extended across all six strings (see [essay][tri_ess_st]).
 
 ### Major {#major-st}
 
@@ -130,7 +130,7 @@ extended across all six strings (see [essay][ess_st]).
 ## Triads, by inversion
 
 Each neck in these diagrams covers one inversion, showing it on all four
-string sets (see [essay][ess_inv]).
+string sets (see [essay][tri_ess_inv]).
 
 ### Major {#major-inv}
 
@@ -398,10 +398,10 @@ inversions running along it (see [neighborhood tables](#triad-neighborhoods)).
 
 ## Triad overlays
 
-Triad overlays, introduced in the [triads essay][seeing_triads_post], are
-ordinary triads played against an underlying chord, so that their notes are
-heard relative to that harmony. "Triad overlay" is my term, but the idea is
-closely related to [upper-structure triads][wiki_ust] in jazz harmony.
+Triad overlays, introduced in the triads [essay][tri_ess], are ordinary triads
+played against an underlying chord, so that their notes are heard relative to
+that harmony. "Triad overlay" is my term, but the idea is closely related to
+[upper-structure triads][wiki_ust] in jazz harmony.
 
 The three tables below list every triad overlay. Each table covers one
 underlying chord (major, minor, or dom7) and has four sections, one per
@@ -421,7 +421,7 @@ root the triad can be built on. The columns:
     milder colors, its entries allow a single `#9` or `#11`, but not both, and
     nothing built on `b9` or `b13`.
 
-### On a major chord {#ov-maj}
+### Over a major chord {#ov-maj}
 
 | Quality    | Triad on | Tones       | Chord     |
 | ---------- | -------- | ----------- | --------- |
@@ -477,7 +477,7 @@ root the triad can be built on. The columns:
 | "          | `b7`     | `b7 9 #11`  | .         |
 | "          | `7`      | `7 #9 5`    | .         |
 
-### On a minor chord {#ov-min}
+### Over a minor chord {#ov-min}
 
 | Quality    | Triad on | Tones       | Chord     |
 | ---------- | -------- | ----------- | --------- |
@@ -533,7 +533,7 @@ root the triad can be built on. The columns:
 | "          | `b7`     | `b7 9 #11`  | .         |
 | "          | `7`      | `7 b3 5`    | min(maj7) |
 
-### On a dom7 chord {#ov-dom7}
+### Over a dom7 chord {#ov-dom7}
 
 | Quality    | Triad on | Tones       | Chord     |
 | ---------- | -------- | ----------- | --------- |
@@ -592,7 +592,7 @@ root the triad can be built on. The columns:
 ## Minor triad overlay families {#ov-families}
 
 An overlay family is a group of triad overlays of one quality that all work
-over the same underlying chord (see [essay][ess_ov]). "Overlay family" is my
+over the same underlying chord (see [essay][tri_ess_ov]). "Overlay family" is my
 own term.
 
 This section covers three families, all of minor triads: over a major, a
@@ -602,35 +602,32 @@ most useful, especially the one over dom7.
 The table has one section per family, and each row is one member of that
 family. The columns:
 
-  - <span class="phead">Underlying chord</span>: the family's underlying
-    chord, linked to its diagrams.
+  - <span class="phead">Overlay family</span>: the overlay triad quality and
+    the underlying chord, linked to the family's diagrams (one per string
+    set). Each neck in a diagram shows one member's inversions on the
+    diagram's string set, labeled with chord tones of the underlying chord
+    rather than of the triad.
 
   - <span class="phead">Triad on</span>: the scale degree, relative to the
-    underlying chord, where the minor overlay triad is rooted.
+    underlying chord, where the overlay triad is rooted.
 
   - <span class="phead">Chord</span>: the chord the overlay implies.
 
-The diagrams follow the table's structure. Each diagram covers one family on
-one string set, with one neck per row of that family's section. A neck shows
-its overlay triad's inversions, labeled using chord tones of the underlying
-chord rather than of the triad. Each family has four diagrams, one per string
-set.
-
-| Underlying chord      | Triad on | Chord     |
-| --------------------- | -------- | --------- |
-| [Major](#fam-maj-min) | `2`      | 6/9sus4   |
-| "                     | `3`      | maj7      |
-| "                     | `6`      | maj6      |
-| "                     | `7`      | maj9#11   |
-| --------------------- | -------- | --------- |
-| [Minor](#fam-min-min) | `1`      | min       |
-| "                     | `2`      | min13     |
-| "                     | `5`      | min9      |
-| --------------------- | -------- | --------- |
-| [Dom7](#fam-dom-min)  | `5`      | dom9      |
-| "                     | `6`      | dom13     |
-| "                     | `1`      | dom7#9    |
-| "                     | `2`      | dom13sus4 |
+| Overlay family                   | Triad on | Chord     |
+| -------------------------------- | -------- | --------- |
+| [Minor over major](#fam-maj-min) | `2`      | 6/9sus4   |
+| "                                | `3`      | maj7      |
+| "                                | `6`      | maj6      |
+| "                                | `7`      | maj9#11   |
+| -------------------------------- | -------- | --------- |
+| [Minor over minor](#fam-min-min) | `1`      | min       |
+| "                                | `2`      | min13     |
+| "                                | `5`      | min9      |
+| -------------------------------- | -------- | --------- |
+| [Minor over dom7](#fam-dom-min)  | `5`      | dom9      |
+| "                                | `6`      | dom13     |
+| "                                | `1`      | dom7#9    |
+| "                                | `2`      | dom13sus4 |
 
 ### Over a major chord {#fam-maj-min}
 
@@ -712,10 +709,10 @@ set.
 
 --------
 
-[seeing_triads_post]: /seeing-triads/
-[ess_ss]: /seeing-triads/#triads-by-string-set
-[ess_st]: /seeing-triads/#triads-by-stack
-[ess_inv]: /seeing-triads/#triads-by-inversion
+[tri_ess]: /seeing-triads/
+[tri_ess_ss]: /seeing-triads/#triads-by-string-set
+[tri_ess_st]: /seeing-triads/#triads-by-stack
+[tri_ess_inv]: /seeing-triads/#triads-by-inversion
 [wiki_ust]: https://en.wikipedia.org/wiki/Upper_structure
-[ess_ov]: /seeing-triads/#triad-overlays
+[tri_ess_ov]: /seeing-triads/#triad-overlays
 
