@@ -90,9 +90,9 @@ Call that value N. There is a Guitar Pro file for every value of N from 0
 through 8.
 
 When N equals 1, the fingers play a melody note exactly once per bar. There
-are eight possible positions for that single note: any of the on-beats (1, 2,
+are 8 possible positions for that single note: any of the on-beats (1, 2,
 3, or 4) or the off-beats (1&, 2&, 3&, or 4&). Thus the file
-"rhythmic-rudiments-ex1.gp" contains eight rudiments, Ex1.1 through Ex1.8.
+"rhythmic-rudiments-ex1.gp" contains 8 rudiments, Ex1.1 through Ex1.8.
 
 When N equals 2, the fingers play twice per bar. As you might recall from math
 class, the number of possible combinations grows rapidly, giving us Ex2.1

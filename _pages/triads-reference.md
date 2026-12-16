@@ -403,10 +403,10 @@ inversions running along it (see [neighborhood tables](#triad-neighborhoods)).
 
 ## Triad overlays
 
-Triad overlays, introduced in the triads [essay][tri_ess], are ordinary triads
-played against an underlying chord, so that their notes are heard relative to
-that harmony. "Triad overlay" is my term, but the idea is closely related to
-[upper-structure triads][wiki_ust] in jazz harmony.
+Triad overlays, introduced in the triads [essay][tri_ess_ov], are ordinary
+triads played against an underlying chord, so that their notes are heard
+relative to that harmony. "Triad overlay" is my term, but the idea is closely
+related to [upper-structure triads][wiki_ust] in jazz harmony.
 
 The three tables below list every triad overlay. Each table covers one
 underlying chord (major, minor, or dom7) and has four sections, one per
@@ -601,8 +601,8 @@ over the same underlying chord (see [essay][tri_ess_ov]). "Overlay family" is my
 own term.
 
 This section covers three families, all of minor triads: over a major, a
-minor, and a dom7 chord. They are a selection — the families I have found
-most useful, especially the one over dom7.
+minor, and a dom7 chord. They are a selection — the families that look most
+promising to me. The dom7 family is the one I use most.
 
 The table has one section per family, and each row is one member of that
 family. The columns:
