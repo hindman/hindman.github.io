@@ -422,9 +422,13 @@ root the triad can be built on. The columns:
   - <span class="phead">Chord</span>: the chord the overlay implies, if any.
     The entries reflect judgment calls. A row gets no entry if its overlay
     clashes with the underlying chord, changes its quality, or strongly
-    suggests a different chord altogether. To keep the dom7 table confined to
-    milder colors, its entries allow a single `#9` or `#11`, but not both, and
-    nothing built on `b9` or `b13`.
+    suggests a different chord altogether. A triad identical to the
+    underlying chord (major on `1` over a major chord, minor on `1` over a
+    minor chord) also gets no entry, since it adds nothing. Subsets that keep
+    the underlying chord's quality do get an entry: over a dom7 chord, the
+    diminished triad on `3` (`3 5 b7`) is a compact, practical dom7 voicing.
+    To keep the dom7 table confined to milder colors, its entries allow a
+    single `#9` or `#11`, but not both, and nothing built on `b9` or `b13`.
 
 ### Over a major chord {#ov-maj}
 
@@ -616,7 +620,10 @@ family. The columns:
   - <span class="phead">Triad on</span>: the scale degree, relative to the
     underlying chord, where the overlay triad is rooted.
 
-  - <span class="phead">Chord</span>: the chord the overlay implies.
+  - <span class="phead">Chord</span>: the chord the overlay implies. A family
+    can include the underlying chord's own triad (minor on `1` over a minor
+    chord). It adds no color, but it is one of the shapes you can move among
+    when using the family.
 
 | Overlay family                   | Triad on | Chord     |
 | -------------------------------- | -------- | --------- |

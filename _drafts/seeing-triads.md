@@ -24,18 +24,6 @@ excerpt: >
     ## Practice advice
     ## Low cost, big payoff
 
-REVIEW:
-
-    Reference page: the minor-on-`1` row differs between two tables.
-      - Location: "| [Minor over minor](#fam-min-min) | `1` | min |".
-      - Detail: The "Over a minor chord" table gives the same row "." in its
-        Chord column. The cause may be that members of a family include the
-        chord's own triad, which is fine, but nothing on the page says so.
-      - Optional.
-      - Fix: either add a line to the family-table notes ("A family can
-        include the underlying chord's own triad") or make the two cells
-        match.
-
 -->
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
