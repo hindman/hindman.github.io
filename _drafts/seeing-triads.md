@@ -24,89 +24,6 @@ excerpt: >
     ## Practice advice
     ## Low cost, big payoff
 
-REVIEW:
-
-    The conclusion's opening repeats the practice advice.
-      - Location: "This essay has covered a lot of ground" (in "Low cost, big
-        payoff").
-      - Level: high.
-      - Detail: The section opens by listing the essay's contents, then says
-        it "might seem daunting," then says to start with major and minor
-        triads. "Practice advice" has just made the same point: "You do not
-        need all of that to benefit. If your time is limited, learn the major
-        and minor triads."
-      - Fix: Shorten the opening to a one-line bridge into the cost-benefit
-        argument.
-
-        This essay has covered a lot of ground, but the case for triads rests
-        on the first step: learning the major and minor triads. There the
-        cost-benefit comparison is especially favorable.
-
-    The essay uses "family" without defining it.
-      - Location: "The reference page also has [neck diagrams][tri_ref_ov_fam]
-        for three families".
-      - Level: mid.
-      - Detail: This is the essay's first use of "family." The definition
-        exists only on the ref page.
-      - Fix:
-
-        The reference page also has [neck diagrams][tri_ref_ov_fam] for three
-        overlay families: groups of overlays of one triad quality that all
-        work over the same underlying chord. These are the three I have spent
-        time with and found useful. We discussed the first family above: minor
-        triads over a dom7 chord.
-
-    The generalization paragraph is wordy.
-      - Location: "The process underlying those four overlays on an A7 harmony
-        can be generalized".
-      - Level: mid.
-      - Detail: Long opening clause, and "we now know that" is filler. It also
-        spells "labelling"; the ref page uses "labeled."
-      - Fix:
-
-        To generalize, drop the note names and label each overlay by where its
-        root sits relative to the underlying chord. Over A7, Em is rooted on
-        the `5`, F#m on the `6`, Bm on the `2`, and Am on the `1`. Minor
-        triads on those degrees imply the same chord qualities over a dom7
-        chord in any key. The reference page shows all four, in the key of C,
-        on [every string set][tri_ref_ov_dom_min].
-
-    The cost paragraph is muddled by "project."
-      - Location: "It can be a long-term project that never demands much time
-        at once."
-      - Level: mid.
-      - Detail: The memorizing is called a "long-term project," and two
-        sentences later the musical use is called "a longer project." The
-        contrast blurs, and "To be clear" is filler.
-      - Fix:
-
-        Beyond the shapes, you need to know which chord tone sits on each
-        string. That takes practice, but it is not much to memorize. The
-        learning tends to come in a burst of initial study, followed by
-        occasional touch-ups as the shapes turn up in your playing. This tally
-        covers the knowledge only; learning to use the shapes musically takes
-        longer.
-
-    The video lessons are previewed twice.
-      - Location: "The video lessons at the end of this section are a way into
-        that." and "The harder step is making that kind of practice sound like
-        music."
-      - Level: low.
-      - Fix: Delete the first sentence. The second introduces the videos where
-        they appear.
-
-    The ref page intro is missing a word and is clunky.
-      - Location: "This page originated a companion to the [triads post]".
-      - Level: mid.
-      - Detail: "Originated" needs "as." "[triads post] on seeing the
-        fretboard through triads" says "triads" twice and doesn't name the
-        essay.
-      - Fix:
-
-        This page began as a companion to the essay [Seeing the fretboard
-        through triads][seeing_triads_post], which explains how these shapes
-        fit together and how to practice them.
-
 -->
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
@@ -450,13 +367,11 @@ Two other minor triads also work over A7 — Am and Bm, two frets apart. These
 chords push the tensions a bit farther and require judicious use: Bm has `9`,
 `11`, and `13`, which can imply A13sus4; and Am simply adds `#9`, for an A7#9.
 
-The process underlying those four overlays on an A7 harmony can be generalized
-by dropping the note names and instead labelling the triad overlays using
-scale degrees relative to the underlying chord's root. In an A7 context, Em is
-rooted on the A7's `5`, F#m on its `6`, Bm on its `2`, and Am on its `1`. Over
-a dom7 underlying chord in any key, we now know that minor triads built on
-those roots will imply the chord qualities discussed above. The reference page
-shows all four, in the key of C, on [every string set][tri_ref_ov_dom_min].
+We can generalize the process: drop the note names and label each overlay by
+where its root sits relative to the underlying chord. Over A7, Em is rooted on
+the `5`, F#m on the `6`, Bm on the `2`, and Am on the `1`. Minor triads on
+those degrees imply the same chord qualities over a dom7 chord in any key. The
+[reference page][tri_ref_ov_dom_min] shows all four on every string set.
 
 Minor triads over a dom7 chord are just one combination among many. The
 [triads reference page][tri_ref_ov] lists them all: three underlying chords
@@ -468,15 +383,16 @@ resulting sound. The tables aim to be complete, not selective, and they cover
 more ground than I have explored in my own playing: treat them as a map for
 your own experiments.
 
-The reference page also has [neck diagrams][tri_ref_ov_fam] for three families
-of overlays that I have spent time with and found useful. We discussed the
-first family above: minor triads over a dom7 chord. I use those overlays
-regularly in my arranging and playing, especially the triads rooted on the `5`
-and `6`. If you learn only one thing from this section, start there. The other
-two families are also minor triads, over major and minor underlying chords.
-With a single triad quality throughout, and several members sitting two frets
-apart, each family is fairly easy to learn as a group and to apply in playable
-ways on the guitar.
+The four minor triads over A7 form what I call an overlay family: triads of
+one quality that all work over the same underlying chord. Of the many possible
+families, three strike me as the most promising, all of minor triads: over
+dom7, major, and minor chords. The reference page has [neck
+diagrams][tri_ref_ov_fam] for each. The dom7 family is the one I have explored
+most and use regularly in my arranging and playing, especially the minor
+triads rooted on the `5` and `6`. If you learn only one thing from this
+section, start there. With a single triad quality throughout, and several
+members sitting two frets apart, each family is fairly easy to learn as a
+group and to apply in playable ways on the guitar.
 
 ## Practice advice
 
@@ -485,8 +401,7 @@ basics: the triad shapes for each quality, organized by string set, by stack,
 and by inversion. Next are the triad neighborhoods, especially the two paths
 through the 7-chords and 6-chords. Then the overlays, where some experimenting
 with the minor triad families is enough to start. Last, and hardest, is using
-all of it musically. The video lessons at the end of this section are a way
-into that.
+all of it musically.
 
 You do not need all of that to benefit. If your time is limited, learn the
 major and minor triads and then go straight to the neighborhoods. Diminished
@@ -589,25 +504,23 @@ neighborhoods idea in action).
 
 This essay has covered a lot of ground: four triad qualities, three ways of
 organizing them, the neighborhoods, the overlays, and a list of practice
-routines. It might seem daunting. But focus on the first steps — simply
-learning the major and minor triads — where the cost-benefit comparison is
-especially favorable.
+routines. It might seem daunting. But the first step — simply learning the
+major and minor triads — is where the cost-benefit comparison is especially
+favorable.
 
 Start with the costs. Each quality has 12 voicings but only 9 unique shapes,
 because the two lowest string sets share theirs. Major and minor together make
 18 shapes. Every one of them sits on three adjacent strings, and all are easy
 to play. They also come in pairs: each minor shape is a major shape with its
 3rd lowered one fret. The whole batch — [major][tri_ref_ss_maj] and
-[minor][tri_ref_ss_min] — fits on one sheet of paper, even when drawn as
-roomy, full-neck diagrams.
+[minor][tri_ref_ss_min] — fits on a double-sided sheet of paper, even when
+drawn as roomy, full-neck diagrams.
 
 Beyond the shapes, you need to know which chord tone sits on each string. That
-takes some practice to gain fluency, but it is not much to memorize. The
-learning tends to come in a burst of initial study, followed by occasional
-touch-ups as the shapes turn up in your playing. It can be a long-term project
-that never demands much time at once. To be clear, this tally of costs covers
-the knowledge only. Learning how to use the shapes musically is a longer
-project.
+takes practice, but it is not much to memorize. The learning tends to come in
+a burst of initial study, followed by occasional touch-ups as the shapes turn
+up in your playing. One caveat: this tally covers the knowledge only; learning
+to use the shapes musically is a longer project.
 
 Now consider the benefits. Because the 18 shapes are moveable, they can be
 used to express every major and minor chord, in every key, across the full

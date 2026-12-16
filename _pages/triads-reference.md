@@ -49,9 +49,14 @@ toc_icon: 'guitar'
 
 -->
 
-This page originated a companion to the triads [essay][tri_ess] on seeing the
-fretboard through triads, which explains how these shapes fit together and how
-to practice them.
+This page began as a companion to "[Seeing the fretboard through
+triads][tri_ess]," an essay that explains how these shapes fit together and
+how to practice them.
+
+Although the neck diagrams are drawn in the key of C, the key is not the
+point. The shapes are moveable and work in any key. A fixed key places every
+shape at a real fret, so you can learn the distances between shapes, not just
+the shapes themselves.
 
 ## Triads, by string set
 
