@@ -26,6 +26,12 @@ excerpt: >
 
 -->
 
+<!--
+
+REVIEW:
+
+-->
+
 Before I studied triads, I was a self-taught intermediate guitarist. If
 someone asked me to play a basic chord like Am, I would have reached mainly
 for two options:
@@ -63,8 +69,8 @@ note (the chord root), add the note a 3rd above it (the chord's 3rd), then the
 note a 3rd above that (the chord's 5th). Stacking 3rds is the basis of most
 chord building in Western music, so triads are where nearly every chord
 begins. If intervals, chord tones, and scale degrees are unfamiliar, see Marco
-Carillo's [overview][yt_carillo], an efficient music theory primer written for
-guitarists.
+Carillo's [overview][yt_carillo], an efficient video primer on music theory
+aimed at guitarists.
 
 A 3rd interval comes in two sizes: major (four frets) and minor (three frets).
 Stacking two of them in every possible way yields four combinations, each
@@ -158,7 +164,7 @@ vertically. A stack extends a triad's chord tones across all six strings. Any
 three adjacent strings in a stack hold a close triad, so a stack is just four
 of the string-set shapes, overlapping in one region of the neck. And because a
 stack is a longer run of chord tones, the same string-by-string inversion
-process can be used to convert any stack into its neighbor.
+process can be used to convert any stack into the next one.
 
 {%
     include figure
@@ -197,10 +203,10 @@ inversion. Each neck covers one inversion, showing it on all four string sets:
     alt="Major triads, by inversion (key C)"
 %}
 
-On each neck, notice what stays the same and what changes. The constant is the
-intervals between adjacent chord tones. Learn to recognize those intervals,
-and you will connect each memorized shape to its inversion name and, thus, its
-chord tones.
+On each neck, notice what stays the same and what changes. What remains
+constant are the intervals between adjacent chord tones. Learn to recognize
+those intervals, and you will connect each memorized shape to its inversion
+name and, thus, its chord tones.
 
 | Inversion        | Chord tones | Intervals                |
 | ---------------- | ----------- | ------------------------ |
@@ -287,7 +293,7 @@ turn back on itself. Some examples, with the motion of the moving voice:
   - "Something": major, `1 7 b7 6`.
   - "Danny Boy": major, `1 7 6`.
   - "My Funny Valentine": minor, `1 7 b7 6`.
-  - James Bond theme: minor, `5 #5 6 #5`.
+  - James Bond theme: minor, `5 b6 6 b6`.
 
 The two paths above are just a start. A triad's full neighborhood comes from
 moving each of its tones, one fret at a time, in both directions, as far as
@@ -343,8 +349,8 @@ To illustrate, consider a blues sitting on a I chord of A7. Within that
 context, a first-inversion Em triad consists of the open strings on the first
 string set: G, B, E. Relative to the A7, those notes are `b7`, `9`, and `5`,
 implying an A9. Slide the same shape up two frets for an F#m triad, which has
-`1`, `3`, `13` and implies either an A13 or an A6 (the former if `b7` is
-active at the moment).
+`1`, `3`, and `13`, which implies either an A13 or an A6 (the former if `b7`
+is active at the moment).
 
 {%
     include figure
@@ -355,8 +361,10 @@ active at the moment).
 Now recall the inversion process from earlier. If first-inversion Em and F#m
 work over A7, so do the other inversions (they all consist of the same notes).
 In each inversion, F#m is the same shape as Em, two frets higher. That makes
-the two triads easy to learn together and very practical to use in various
-combinations to spice up and add movement to an A7 harmony.[^3]
+the two triads easy to learn as a pair, and easy to move between: rock back
+and forth, slide chromatically from one to the other, or jump between
+inversions. Combined in ways like these, they add color and movement to an
+A7.[^3]
 
 {%
     include figure
@@ -376,7 +384,7 @@ they form what I call an overlay family: triads of one quality that all work
 over the same underlying chord.
 
 Of the many possible families, three strike me as the most promising, all
-using minor triads: over dom7, major, and minor chords. The triads reference
+using minor triads: over major, minor, and dom7 chords. The triads reference
 page has [neck diagrams][tri_ref_ov_fam] for each. The dom7 family is the one
 I have explored most and use regularly in my arranging and playing, especially
 the minor triads rooted on the `5` and `6`. If you take only one thing from
@@ -393,11 +401,11 @@ explored in my own playing: treat them as a map for your own experiments.
 ## Practice advice
 
 The material in this essay has a natural learning order. First come the
-basics: the triad shapes for each quality, organized by string set, by stack,
-and by inversion. Next are the triad neighborhoods, especially the two paths
-through the 7-chords and 6-chords. Then the overlays, where some experimenting
-with the minor triad families is enough to start. Last, and hardest, is using
-all of it musically.
+basics: the triad shapes for each quality, organized by string set and by
+stack, along with the chord tones and inversion behind each shape. Next are
+the triad neighborhoods, especially the two paths through the 7-chords and
+6-chords. Then the overlays, where some experimenting with the minor triad
+families is enough to start. Last, and hardest, is using all of it musically.
 
 You do not need all of that to benefit. If your time is limited, learn the
 major and minor triads and then go straight to the neighborhoods. Diminished
@@ -430,9 +438,9 @@ At every stage, learn more than just the chord shapes:
     triad's notes string by string — fingerstyle or with a pick — is a
     good way to focus your mind on this dimension.
 
-  - <span class="phead">Shifts to neighbors</span>. Practice shifting from any
-    triad to its same-triad neighboring shapes, both along a string set and
-    within a stack.
+  - <span class="phead">Shifts between inversions</span>. Practice shifting
+    from any triad to the adjacent inversions of the same triad, both along a
+    string set and within a stack.
 
   - <span class="phead">Note names</span>. Do not get bogged down in these
     details in the beginning. Start with shapes, inversions, and chord tones
@@ -464,9 +472,9 @@ As a vehicle for all of this practice, use chord progressions and cycles:
     proceed through all triads by moving up a perfect 4th (for example: C, F,
     Bb, Eb, Ab, Db, Gb, B, E, A, D, G, and back to C). There are various ways
     to do this, but I find that working within a position is especially
-    useful, because it teaches you to know where nearby chords reside. An
-    interval cycle like this can be done with any triad quality, but start
-    with the most common: major and minor.
+    useful, because it teaches you where nearby chords reside. An interval
+    cycle like this can be done with any triad quality, but start with the
+    most common: major and minor.
 
 With either of the first two practice approaches, use a bass note as a pedal
 tone, typically the root of the key you are working in. If needed, alter the

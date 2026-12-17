@@ -171,9 +171,10 @@ string sets (see [essay][tri_ess_inv]).
 
 ## Triad neighborhoods
 
-Each table maps the neighborhood of one triad, major or minor. Each section of
-a table moves one voice of that triad. The first row in every section is a
-regular major or minor triad; each later row moves that voice one more fret.
+Each table maps the neighborhood of one triad, major or minor (see
+[essay][tri_ess_nb]). Each section of a table moves one voice of that triad.
+The first row in every section is a regular major or minor triad; each later
+row moves that voice one more fret.
 The columns:
 
   - <span class="phead">Move</span>: the voice being moved, and in which
@@ -255,7 +256,9 @@ The columns:
 
 Each diagram in this section covers one three-note voicing, with its chord
 tones in the diagram title. Each neck shows one string set, with the voicing's
-inversions running along it (see [neighborhood tables](#triad-neighborhoods)).
+inversions running along it. All but one of these voicings appear in the
+[neighborhood tables](#triad-neighborhoods). The exception is the dom7 power
+chord (`1 5 b7`), which moves two voices of a major triad at once.
 
 ### Dom7 {#nb-dom7}
 
@@ -725,6 +728,7 @@ family. The columns:
 [tri_ess_ss]: /seeing-triads/#triads-by-string-set
 [tri_ess_st]: /seeing-triads/#triads-by-stack
 [tri_ess_inv]: /seeing-triads/#triads-by-inversion
+[tri_ess_nb]: /seeing-triads/#triad-neighborhoods
 [wiki_ust]: https://en.wikipedia.org/wiki/Upper_structure
 [tri_ess_ov]: /seeing-triads/#triad-overlays
 
