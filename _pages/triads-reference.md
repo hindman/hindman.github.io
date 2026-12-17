@@ -416,6 +416,9 @@ underlying chord (major, minor, or dom7) and has four sections, one per
 overlay triad quality. Each section has twelve rows, one for each chromatic
 root the triad can be built on. The columns:
 
+  - <span class="phead">Quality</span>: the overlay triad's quality, which
+    defines the table section.
+
   - <span class="phead">Triad on</span>: the scale degree, relative to the
     underlying chord, where the overlay triad is rooted.
 

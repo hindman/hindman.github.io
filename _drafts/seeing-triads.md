@@ -30,121 +30,6 @@ excerpt: >
 
 REVIEW:
 
-    "Within that context" misattached.
-      - Location: "Within that context, a first-inversion Em triad consists of
-        the open strings".
-      - Detail: Em's notes don't depend on the A7 context. Only the next
-        sentence's interval labels do.
-      - Fix:
-
-        To illustrate, consider a blues sitting on a I chord of A7. On the
-        first string set, a first-inversion Em triad is just the open strings:
-        G, B, E.
-
-    Two "which" clauses in a row.
-      - Location: "for an F#m triad, which has `1`, `3`, and `13`, which
-        implies".
-      - Fix:
-
-        Slide the same shape up two frets for an F#m triad: `1`, `3`, and
-        `13`, implying either an A13 or an A6 (the former if `b7` is active at
-        the moment).
-
-    "Voice" introduced without a gloss.
-      - Location: "Any voice of a triad can be moved this way".
-      - Detail: Until this point the essay says "note" or "chord tone". The
-        tables right after it then use "Root voice" and so on.
-      - Fix:
-
-        Any voice of a triad (any one of its three notes, tracked as it moves)
-        can be moved this way, up or down, ...
-
-    Practice advice partly contradicts the overlays section.
-      - Location: "Diminished and augmented triads, and the overlays, can
-        wait." versus "If you take only one thing from this section, make it
-        that pair."
-      - Level: mid.
-      - Detail: The overlays section calls the Em/F#m pair the one thing to
-        keep. The practice section then defers all overlays.
-      - Fix:
-
-        Diminished and augmented triads can wait, and so can most of the
-        overlays -- though the dom7 pair, minor triads on the `5` and `6`, is
-        cheap to learn once you know the minor shapes.
-
-      - Optional: you may mean "can wait" to include the pair.
-
-    Inconsistent articles in a paired clause.
-      - Location: "the diminished triads are like the minor triads, but with a
-        `b5`; and augmented triads are like major triads".
-      - Level: low.
-      - Fix: drop "the" from the first half: "diminished triads are like minor
-        triads, but with a `b5`; and augmented triads are like major triads,
-        but with a `#5`."
-
-    Table header term differs from the rest of the essay.
-      - Location: "| Triad tones (low to high) |".
-      - Level: low.
-      - Fix: change it to "Chord tones (low to high)" to match the other
-        tables and the prose.
-
-    Wordy opener.
-      - Location: "An effective way to organize your learning of the triad
-        shapes is to begin horizontally".
-      - Level: low.
-      - Fix:
-
-        A good way to start learning the triad shapes is horizontally along
-        the neck: the inversions along one group of adjacent strings.
-
-    "Spread triads" used but never defined.
-      - Location: footnote 1, "breaks down for spread triads and larger
-        chords".
-      - Level: low.
-      - Fix: add "(triads with notes on non-adjacent strings)" after "spread
-        triads".
-
-    Awkward phrasing in footnote 2.
-      - Location: "The augmented triads are further simplified due to their
-        internal symmetry, where".
-      - Level: low.
-      - Fix:
-
-        Augmented triads are symmetrical: each chord tone is exactly four
-        frets from its neighbors. In practical terms, that means memorizing
-        only one shape per string set.
-
-    Footnote refers to "the essay" from inside the essay.
-      - Location: footnote 3, "The specific example in the essay".
-      - Level: low.
-      - Fix: change it to "The specific example above".
-
-    Reference page: the column list says "Voices", but the tables have three
-    columns.
-      - Location: reference page, "<span class="phead">Voices</span>: each
-        voice is named".
-      - Fix: change the label to "Root voice, 3rd voice, 5th voice". Keep the
-        rest of the description.
-
-    Reference page: overlay column list leaves out "Quality".
-      - Location: reference page, "root the triad can be built on. The
-        columns:".
-      - Detail: The overlay tables have a Quality column first, but the list
-        starts at "Triad on".
-      - Fix: add this as the first bullet:
-
-          - <span class="phead">Quality</span>: the overlay triad's quality,
-            which defines the table section.
-
-    Reference page: overlay definition repeated.
-      - Location: reference page, "An overlay family is a group of triad
-        overlays of one quality that all work over the same underlying chord".
-      - Level: low.
-      - Optional: this repeats the essay's definition almost word for word.
-        It's reasonable on a standalone reference page. If you want it
-        shorter, merge the two "my own term" sentences in the two overlay
-        sections into one note at the top of "Triad overlays".
-
 -->
 
 Before I studied triads, I was a self-taught intermediate guitarist. If
@@ -205,7 +90,7 @@ adjacent strings. Close triads are easy to play, widely used, and readily
 connected to one another across the neck. The chord tones in such triads can
 be arranged three ways, and the arrangements are called inversions.
 
-| Triad tones (low to high) | Inversion         |
+| Chord tones (low to high) | Inversion         |
 | ------------------------- | ----------------- |
 | `1 3 5`                   | Root position     |
 | `3 5 1`                   | First inversion   |
@@ -213,13 +98,12 @@ be arranged three ways, and the arrangements are called inversions.
 
 ## Triads, by string set
 
-An effective way to organize your learning of the triad shapes is to begin
-horizontally along the neck — in other words, learn the triad inversions
-along one group of adjacent strings. There are four such string sets. I
-recommend starting on the highest string set, 1-2-3, and working down. In many
-musical styles, the two upper string sets are where much of the action
-happens: chord voicings that cut through, plus the melodies and solos that sit
-on top of them.
+An effective way to start learning the triad shapes is horizontally along the
+neck: the inversions along one group of adjacent strings. There are four such
+string sets. I recommend starting on the highest string set, 1-2-3, and
+working down. In many musical styles, the two upper string sets are where much
+of the action happens: chord voicings that cut through, plus the melodies and
+solos that sit on top of them.
 
 | String set | Strings |
 | ---------- | ------- |
@@ -258,9 +142,8 @@ major triads across the full neck.
 Since a minor triad differs from a major triad by only one note (a `b3` rather
 than a natural `3`), the minor triads can be memorized as small variations of
 the major triads we started with. The other two triad qualities involve
-similar kinds of adjustments: the diminished triads are like the minor triads,
-but with a `b5`; and augmented triads are like major triads, but with a
-`#5`.[^2]
+similar kinds of adjustments: diminished triads are like minor triads, but
+with a `b5`; and augmented triads are like major triads, but with a `#5`.[^2]
 
 The full listing of triads by string set can be found on the triads reference
 page:
@@ -362,13 +245,13 @@ quality, a sus2.
     alt="Major triad, lower the 3 (key C; set 1)"
 %}
 
-Any voice of a triad can be moved this way, up or down, and each move lands on
-some chord quality, common or obscure. Two moves are especially useful —
-lowering the `1` and raising the `5` — because they reach the `7` and `6`
-chord tones and thus the most commonly played chords beyond basic major and
-minor: 7-chords of various flavors and the closely related 6-chords. Starting
-from a major triad, both paths pass through maj7, dom7, and maj6, giving two
-ways to play each.
+Any voice of a triad — any one of its three notes — can be moved this way, up
+or down, and each move lands on some chord quality, common or obscure. Two
+moves are especially useful — lowering the `1` and raising the `5` — because
+they reach the `7` and `6` chord tones and thus the most commonly played
+chords beyond basic major and minor: 7-chords of various flavors and the
+closely related 6-chords. Starting from a major triad, both paths pass through
+maj7, dom7, and maj6, giving two ways to play each.
 
 | Move      | Frets | Root voice | 3rd voice | 5th voice | Chord  |
 | --------- | ----- | ---------- | --------- | --------- | ------ |
@@ -460,12 +343,11 @@ in that context, and the listener can hear its notes relative to the
 prevailing harmony — creating, or at least implying, a variant of the
 underlying chord.
 
-To illustrate, consider a blues sitting on a I chord of A7. Within that
-context, a first-inversion Em triad consists of the open strings on the first
-string set: G, B, E. Relative to the A7, those notes are `b7`, `9`, and `5`,
-implying an A9. Slide the same shape up two frets for an F#m triad, which has
-`1`, `3`, and `13`, which implies either an A13 or an A6 (the former if `b7`
-is active at the moment).
+To illustrate, consider a blues sitting on a I chord of A7. On the first
+string set, a first-inversion Em triad is just the open strings: G, B, E.
+Relative to the A7, those notes are `b7`, `9`, and `5`, implying an A9. Slide
+the same shape up two frets for an F#m triad, which has `1`, `3`, and `13`,
+implying either an A13 or an A6 (the former if `b7` is active at the moment).
 
 {%
     include figure
@@ -685,16 +567,15 @@ fretboard through triads.
     each chord tone to get `3 x 1 5 b7 x`, the first inversion. Two more steps
     produce the second and third inversions. For close triads, inversion looks
     like rotating chord tones across the strings, but that view breaks down
-    for spread triads and larger chords; the string-by-string method works for
-    all of them.
+    for spread triads (with notes on non-adjacent strings) and larger chords;
+    the string-by-string method works for all of them.
 
-[^2]: The augmented triads are further simplified due to their internal
-    symmetry, where all of the chord tones are exactly four frets from their
-    neighbors. In practical terms, that translates into having to memorize
-    only one shape per string set.
+[^2]: Augmented triads are symmetrical: each chord tone is exactly four frets
+    from its neighbors. In practical terms, that means memorizing only one
+    shape per string set.
 
 [^3]: I learned this useful blues move from David Hamburger via his
     [Fingerstyle Five][fingerstyle_five] guitar lesson membership. The
-    specific example in the essay — Em and F#m over an A7 — led me to think
-    about this topic more systematically.
+    specific example above — Em and F#m over an A7 — led me to think about
+    this topic more systematically.
 
