@@ -8,8 +8,7 @@ excerpt: >
   major and minor chord, up and down the neck, and they became the way I
   visualize the fretboard. This essay provides a systematic route to them:
   where the shapes come from, how they form a grid across the neck, how they
-  lead to other chords, and how to practice them. A companion reference page
-  has a large set of diagrams.
+  lead to other chords, and how to practice them.
 
 ---
 
@@ -26,15 +25,9 @@ excerpt: >
 
 -->
 
-<!--
-
-REVIEW:
-
--->
-
 Before I studied triads, I was a self-taught intermediate guitarist. If
 someone asked me to play a basic chord like Am, I would have reached mainly
-for two options:
+for two options, one in open position and one barred at the 5th fret:
 
 {%
     include figure
@@ -77,12 +70,12 @@ Stacking two of them in every possible way yields four combinations, each
 producing a different triad quality. The qualities differ in their `3` and `5`
 chord tones, which can be natural, flat (`b3` and `b5`), or sharp (`#5`).
 
-| 3rds | Triad quality | Chord tones |
-| ---- | ------------- | ----------- |
-| M M  | Augmented     | `1 3 #5`    |
-| M m  | Major (M)     | `1 3 5`     |
-| m M  | Minor (m)     | `1 b3 5`    |
-| m m  | Diminished    | `1 b3 b5`   |
+| 3rds (low to high) | Triad quality | Chord tones |
+| ------------------ | ------------- | ----------- |
+| M M                | Augmented     | `1 3 #5`    |
+| M m                | Major (M)     | `1 3 5`     |
+| m M                | Minor (m)     | `1 b3 5`    |
+| m m                | Diminished    | `1 b3 b5`   |
 
 This essay focuses on triads in close position (close triads, for short),
 where the three notes sit — you guessed it — as close together as possible, on
@@ -160,9 +153,9 @@ page:
 If string sets organize triads horizontally on the neck, stacks organize them
 vertically. A stack extends a triad's chord tones across all six strings. Any
 three adjacent strings in a stack hold a close triad, so a stack is just four
-of the string-set shapes, overlapping in one region of the neck. And because a
-stack is a longer run of chord tones, the same string-by-string inversion
-process can be used to convert any stack into the next one.
+of the string-set shapes, overlapping in one region of the neck. Like triads,
+stacks can be inverted: the same string-by-string process converts any stack
+into the next one.
 
 {%
     include figure
@@ -237,7 +230,12 @@ rests on a simple idea: learn a new chord relative to one you already know.
 We have applied this idea already: each minor triad is a one-note variation of
 a major triad, made by lowering its `3` by one fret. But we do not have to
 stop there. Lowering the `3` one more fret yields another useful chord
-quality, a sus2.
+quality, a sus2. The diagram below traces that path on string set 1. The first
+neck shows a major triad in its three inversions. On the next neck, the `3` in
+each inversion drops one fret to a `b3`, giving a minor triad. On the last
+neck, the same voice drops again, to a `2`, giving a sus2. In diagrams like
+this one, the moving voice is shown in red, and the arrows between necks show
+the direction it moves.
 
 {%
     include figure
@@ -245,13 +243,13 @@ quality, a sus2.
     alt="Major triad, lower the 3 (key C; set 1)"
 %}
 
-Any voice of a triad — any one of its three notes — can be moved this way, up
-or down, and each move lands on some chord quality, common or obscure. Two
-moves are especially useful — lowering the `1` and raising the `5` — because
-they reach the `7` and `6` chord tones and thus the most commonly played
-chords beyond basic major and minor: 7-chords of various flavors and the
-closely related 6-chords. Starting from a major triad, both paths pass through
-maj7, dom7, and maj6, giving two ways to play each.
+Any voice of a triad can be moved this way, up or down, and each move lands on
+some chord quality, common or obscure. Two moves are especially useful —
+lowering the `1` and raising the `5` — because they reach the `7` and `6`
+chord tones and thus the most commonly played chords beyond basic major and
+minor: 7-chords of various flavors and the closely related 6-chords. Starting
+from a major triad, both paths pass through maj7, dom7, and maj6, giving two
+ways to play each.
 
 | Move      | Frets | Root voice | 3rd voice | 5th voice | Chord  |
 | --------- | ----- | ---------- | --------- | --------- | ------ |
@@ -294,8 +292,8 @@ turn back on itself. Some examples, with the motion of the moving voice:
   - James Bond theme: minor, `5 b6 6 b6`.
 
 The two paths above are just a start. A triad's full neighborhood comes from
-moving each of its tones, one fret at a time, in both directions, as far as
-the results stay useful. The triads reference page maps the complete
+moving each of its voices one fret at a time, in both directions, as far as
+the results remain useful. The triads reference page maps the complete
 neighborhoods of the [major][tri_ref_nb_maj] and [minor][tri_ref_nb_min]
 triads, shown as tables (for the neighborhood as a whole) and neck diagrams
 (for each chord quality in a neighborhood).
@@ -478,11 +476,11 @@ tone, typically the root of the key you are working in. If needed, alter the
 tuning of the low E or A strings to facilitate that.
 
 The harder step is making that kind of practice sound like music. The video
-lessons below help with it. Each starts with little more than a chord or
-progression and the triad shapes, played at first like an etude, and then
-moves toward musical phrasing: varying the rhythm, sliding or hammering into
-triad tones, and working nearby scale tones into the lines (the triad
-neighborhoods idea in action).
+lessons below help with that. Each lesson begins with a chord or progression,
+plays the triad shapes over it like an etude, and then moves toward musical
+phrasing: varying the rhythm, sliding or hammering into triad tones, and
+working nearby scale tones into the lines (the triad neighborhoods idea in
+action).
 
   - Tomo Fujita: the [Axis progression][yt_fujita] (G D Em C).
 
@@ -500,7 +498,7 @@ neighborhoods idea in action).
 
 This essay has covered a lot of ground: four triad qualities, three ways of
 organizing them, the neighborhoods, the overlays, and a list of practice
-routines. It might seem daunting. But the first step — simply learning the
+resources. It might seem daunting. But the first step — simply learning the
 major and minor triads — is where the cost-benefit comparison is especially
 favorable.
 
