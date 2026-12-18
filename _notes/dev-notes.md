@@ -226,6 +226,10 @@ Commit and push.
 Request Google indexing for relevant posts/pages:
   - Google Search Console > URL Inspection > paste URL > Request Indexing.
 
+Announce:
+  - Fingerstyle Five.
+  - Etc.
+
 ## Testing scenarios
 
 ### Deleting all video stashes
