@@ -9,6 +9,7 @@
       ### High-level review
       ### Mid-level review
       ### Low-level review
+    ## Publishing a post
     ## Testing scenarios
       ### Deleting all video stashes
       ### Creating a cloud-newer video
@@ -207,6 +208,23 @@ Excluded (unless something glaring jumps out):
     (mid-level).
   - Argument, structure, factual claims (high-level).
   - Essay title, section titles, excerpt — nailed down at higher levels.
+
+## Publishing a post or page
+
+Final checks:
+  - Finish editing.
+  - If present, remove `published: false` from frontmatter.
+
+Move the draft into _posts:
+  - Add a non-future DATE to the file name.
+  - But preserve the file's prior SLUG if it was used for linking.
+  - Add file names to f5-ll-road-map.md.
+
+Commit and push.
+  - Check the public F5 site after Github Action finishes.
+
+Request Google indexing for relevant posts/pages:
+  - Google Search Console > URL Inspection > paste URL > Request Indexing.
 
 ## Testing scenarios
 

@@ -1,10 +1,6 @@
 
 ## TODO
 
-Notes when releasing a post:
-  - Document process.
-  - Include note to manually request page indexing at Google Search Console.
-
 Posts:
   - On fartsniffing
     - https://www.nytimes.com/2026/11/11/opinion/post-trump-republicans.html
@@ -28,9 +24,11 @@ Post/pages:
     2026-05-30-ai-employment.md
     2026-05-31-mice-menus.md
     2026-10-08-giuliani-120.md
+    2026-12-18-seeing-triads.md
 
     loopllama-v2-help.md
     loopllama-v2-keybindings.md
+    triads-reference.md
 
 ---------------------------
 

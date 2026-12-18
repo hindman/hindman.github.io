@@ -2,7 +2,6 @@
 title: 'Triads reference'
 permalink: /triads-reference/
 layout: single
-published: false
 toc: true
 toc_label: 'Contents'
 toc_icon: 'guitar'
