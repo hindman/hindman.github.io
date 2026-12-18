@@ -388,10 +388,7 @@ this section, make it that pair.
 Minor triad families are only a small corner of the overlay territory. The
 reference page also has [tables][tri_ref_ov] listing every overlay: 3
 underlying chords (major, minor, dom7), 4 triad qualities, and 12 possible
-roots, for 144 in all. Where an overlay enriches the underlying chord without
-substantially changing its quality, the tables name the resulting sound. They
-aim to be complete, not selective, and they cover more ground than I have
-explored in my own playing: treat them as a map for your own experiments.
+roots, for 144 in all.
 
 ## Practice advice
 
@@ -498,9 +495,8 @@ action).
 
 This essay has covered a lot of ground: four triad qualities, three ways of
 organizing them, the neighborhoods, the overlays, and a list of practice
-resources. It might seem daunting. But the first step — simply learning the
-major and minor triads — is where the cost-benefit comparison is especially
-favorable.
+resources. It might seem daunting. But the cost-benefit case for the first
+step — simply learning the major and minor triads — is compelling.
 
 Start with the costs. Each of those qualities has 12 voicings but only 9
 unique shapes, because the two lowest string sets share theirs. Major and
@@ -508,27 +504,18 @@ minor together make 18 shapes. Every one of them sits on three adjacent
 strings, and all are easy to play. They also come in pairs: each minor shape
 is a major shape with its 3rd lowered one fret. The whole batch —
 [major][tri_ref_ss_maj] and [minor][tri_ref_ss_min] — fits on a double-sided
-sheet of paper, even when drawn as roomy, full-neck diagrams.
-
-Beyond the shapes, you need to know which chord tone sits on each string. That
-takes practice, but it is not much to memorize. The learning tends to come in
-a burst of initial study, followed by occasional touch-ups as the shapes turn
-up in your playing. One caveat: this tally covers the knowledge only; learning
-to use the shapes musically is a longer project.
+sheet of paper, even when drawn as roomy, full-neck diagrams. In addition to
+the shapes, you need to know the chord tones in them, so that you can
+recognize them at a glance. Building up that fluency requires some effort, but
+the amount of information is modest. Of course, this tally of costs covers
+only the knowledge; learning to use triads musically is a longer project.
 
 Now consider the benefits. Because the 18 shapes are moveable, they can be
-used to express every major and minor chord, in every key, across the full
-neck. Major and minor chords make up a large share of the chords you are
-likely to play, so that sheet of knowledge is doing a lot of useful work.
-
-The larger benefit is harder to count. Laid out across the neck, the shapes
-form a grid, and that grid becomes a framework for much of what you play.
-Other chord voicings make sense as variations on nearby triads. Melody and
-solo notes have locations relative to the chord of the moment. When
-improvising, the triads offer landing spots and reference points. And wherever
-your hand happens to be, familiar shapes are close by, so you stay oriented
-instead of retreating to a few comfort zones. That is what it means to see the
-fretboard through triads.
+used to express every major and minor chord. Laid out across the neck, the
+shapes provide a set of reference points: landing spots for melody or soloing,
+as well as points of departure for finding other chord voicings. Wherever your
+hand happens to be, familiar shapes are nearby. The entire neck becomes a
+comfort zone. That is what it means to see the fretboard through triads.
 
 --------
 

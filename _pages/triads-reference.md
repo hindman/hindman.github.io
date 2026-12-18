@@ -53,10 +53,11 @@ This page began as a companion to "[Seeing the fretboard through
 triads][tri_ess]," an essay that explains how these shapes fit together and
 how to practice them.
 
-Although the neck diagrams are drawn in the key of C, the key is not the
-point. The shapes are moveable and work in any key. A fixed key places every
-shape at a real fret, so you can learn the distances between shapes, not just
-the shapes themselves.
+The diagrams show the chords on a full guitar neck, rather than as
+free-floating boxes like those in a chord book, so you can learn not just the
+shapes but the distances between. Drawing them that way requires a key, and
+these use C, but the key is not the point: the shapes are moveable and work in
+any key.
 
 ## Triads, by string set
 
@@ -408,16 +409,14 @@ chord (`1 5 b7`), which moves two voices of a major triad at once.
 
 Triad overlays, introduced in the triads [essay][tri_ess_ov], are ordinary
 triads played against an underlying chord, so that their notes are heard
-relative to that harmony. "Triad overlay" is my term, but the idea is closely
-related to [upper-structure triads][wiki_ust] in jazz harmony.
+relative to that harmony. Although "triad overlay" is my term, the concept is
+related to [upper-structure triads][wiki_ust].
 
-The three tables below list every triad overlay. Each table covers one
-underlying chord (major, minor, or dom7) and has four sections, one per
-overlay triad quality. Each section has twelve rows, one for each chromatic
-root the triad can be built on. The columns:
+The tables below list every triad overlay. Each covers one underlying chord
+(major, minor, or dom7) and has four sections, one per overlay triad quality.
+The columns:
 
-  - <span class="phead">Quality</span>: the overlay triad's quality, which
-    defines the table section.
+  - <span class="phead">Quality</span>: the overlay triad's quality.
 
   - <span class="phead">Triad on</span>: the scale degree, relative to the
     underlying chord, where the overlay triad is rooted.
@@ -425,16 +424,10 @@ root the triad can be built on. The columns:
   - <span class="phead">Tones</span>: the triad's notes, as chord tones of the
     underlying chord.
 
-  - <span class="phead">Chord</span>: the chord the overlay implies, if any.
-    The entries reflect judgment calls. A row gets no entry if its overlay
-    clashes with the underlying chord, changes its quality, or strongly
-    suggests a different chord altogether. A triad identical to the
-    underlying chord (major on `1` over a major chord, minor on `1` over a
-    minor chord) also gets no entry, since it adds nothing. Subsets that keep
-    the underlying chord's quality do get an entry: over a dom7 chord, the
-    diminished triad on `3` (`3 5 b7`) is a compact, practical dom7 voicing.
-    To keep the dom7 table confined to milder colors, its entries allow a
-    single `#9` or `#11`, but not both, and nothing built on `b9` or `b13`.
+  - <span class="phead">Chord</span>: a chord the overlay suggests, if any. A
+    row has an entry only if its overlay reads as an enrichment of the
+    underlying chord. I also confined the dom7 entries to milder
+    embellishments.
 
 ### Over a major chord {#ov-maj}
 
