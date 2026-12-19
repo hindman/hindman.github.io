@@ -12,7 +12,9 @@ excerpt: >
 
 <!-- TOC
 
+  # Essay material
     ## TODO
+  # RAW MATERIAL: OLD STUFF
     ## Post form
     ## Post outline
     ## History
@@ -23,12 +25,14 @@ excerpt: >
       ### Relevance to the essay
       ### History sources
     ## What CAGED is trying to do
+      ### The common version
       ### The narrow version
       ### The broad version
       ### What it doesn't give you
       ### The honest deliverable
     ## How proponents define the kernel
     ## CAGED vs. a triad system
+      ### Both systems to use chord voicings to visualize the neck
       ### Triad system (user's statement)
       ### CAGED, framing 2 (visual map), stated as strictly
       ### Where the strict statement goes soft
@@ -50,7 +54,6 @@ excerpt: >
       ### Visual vs. motor transfer
       ### Building blocks: triads and power chords
       ### What survives: almost nothing
-      ### On calling it bogus
     ## CAGED at advanced levels
       ### Jens Larsen: CAGED-labeled scale diagrams
     ## Case study: Paul Davids
@@ -80,7 +83,30 @@ excerpt: >
 
 -->
 
+# Essay material
+
 ## TODO
+
+Create a workable outline.
+
+fretwork script:
+  - Create a proper test suite.
+  - It could start from the usages in `inv diagrams triads`:
+    - Not literally: the test suite materials should live elsewhere.
+    - But those diagrams have been checked fairly closely and we strongly
+      suspect they are true.
+  - It should add other runs as well:
+    - Spread triads: eg `sets 1 x x 3 5 x` revealed a bug recently.
+    - Other keys.
+    - Other command-line options.
+
+# RAW MATERIAL: OLD STUFF
+
+The notes in this section have become unwieldy and do not necessarily reflect
+my current thinking on how to frame the essay. Although many of the factual
+claims are narrowly true and a large fraction of the analysis is probably
+convincing, statements about how to craft the essay, which lines of argument
+to emphasize, and so forth should be viewed as subject to revision.
 
 ## Post form
 
@@ -577,10 +603,42 @@ modest footprint there likely reflects sourcing, not importance.
 
 ## CAGED vs. a triad system
 
-__HERE__
-
 Taking the "system" claim seriously means comparing CAGED against an
 alternative, stated with equal strictness and no extensions.
+
+### Both systems to use chord voicings to visualize the neck
+
+CAGED and triads -- at least if framed with some care -- are aiming for the
+same general goal, in the following way.
+
+The problem. A beginner guitarist knows a little bit -- most typically the
+common chords in open position. Most of the guitar neck is not familiar/fluent
+for the student. And the student has only one way to play any chord.
+
+Both CAGED and triads make the following moves:
+
+  - Here are some simple shapes (or, more correctly, chord voicings).
+
+    - Triads: the voicings are the close trids.
+    - CAGED: the voicings are the 5 shapes built around the 5 octave patterns.
+
+  - Those shapes offer you several ways to play every chord (assume major for
+    now). [Playability varies by system and shape -- an evaluation matter, not
+    a goal difference.]
+
+  - The major voicings can then be modified slightly to get the other three
+    qualities (minor, dim, aug). [How successfully this step occurs in
+    practice varies between triads and CAGED -- another evaluation matter.]
+
+  - And those voicings knit together to create a grid/framework/visual-map, on
+    top of which many other musical facts can be attached (scales, other chord
+    embellishments, etc). But this added material is -- strictly speaking --
+    outside of both systems (triads and CAGED).
+
+So both systems are like this schematic:
+  - simple chord shapes =>
+  - many voicing alternatives =>
+  - visual reference map for the full neck
 
 ### Triad system (user's statement)
 
@@ -753,11 +811,10 @@ make them unnecessary.
 
 ### Triads and their homes within CAGED shapes
 
-Command used to establish the orientation of the triad voicings in the
-table below. String sets are rows (set 1 = strings 3-2-1, set 4 =
-strings 6-5-4); the voicings fall roughly into three vertical positions on
-the neck, labeled Left, Middle, and Right. The column names are arbitrary
-table labels, given the choice of key C.
+Command used to establish the orientation of the triad voicings in the table
+below. String sets are rows; the voicings fall roughly into three vertical
+positions on the neck, labeled Left, Middle, and Right. The column names are
+arbitrary table labels, given the choice of key C.
 
     $ fretwork sets 1 3 5 --key C
 
