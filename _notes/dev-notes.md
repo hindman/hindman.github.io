@@ -228,6 +228,7 @@ Request Google indexing for relevant posts/pages:
 
 Announce:
   - Fingerstyle Five.
+  - Socials.
   - Etc.
 
 ## Testing scenarios

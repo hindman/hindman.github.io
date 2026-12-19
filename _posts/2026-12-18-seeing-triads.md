@@ -49,6 +49,11 @@ full neck, and I can do the same for any major or minor chord. More important,
 those shapes have become a framework: the lens through which I see the
 fretboard.
 
+  > Knowledge of these triads is probably the most important group of musical
+  > facts you'll ever learn.
+  >
+  > <cite>Howard Morgen, Fingerboard Breakthrough</cite>
+
 The internet has no shortage of triad lessons, some quite good. This essay
 gathers the essentials in one place: the shapes and how they fit together; the
 ways triads lead to other chords; how to practice triads; several links to
