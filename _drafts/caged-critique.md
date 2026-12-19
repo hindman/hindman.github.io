@@ -37,6 +37,8 @@ excerpt: >
       ### Triads connect outward
       ### Triads extend to other chord qualities
       ### Bottom line
+      ### Familiar framework vs. familiar connections
+      ### Inversion vs. the CAGED sequence
     ## The major-only problem
     ## Is CAGED systematic?
       ### Candidate criteria
@@ -358,6 +360,40 @@ The answer depends on how broadly CAGED is defined. There is no canonical
 definition (critique 11 below), and defenders and critics often argue about
 different versions.
 
+### The common version
+
+From a pro-CAGED perspective:
+
+  - "CAGED takes the five open chords you already know, C, A, G, E, and D, and
+    shows you how to move them up the neck. Replace the nut with your index
+    finger and each shape becomes a barre chord you can play anywhere. The
+    shapes link up in the order C-A-G-E-D and repeat, so for any chord you get
+    five places to play it, covering the whole fretboard. Once you see the
+    shapes, you can hang scales, arpeggios, and licks on them. It unlocks the
+    fretboard."
+
+The usual features:
+
+  - It starts with barre chords (framing 1). That's the origin story and the
+    opening move in most YouTube lessons, and Wikipedia and D'Addario define
+    it that way.
+  - It drifts to a visual map (framing 2) as soon as the hard shapes come up:
+    "you don't have to play the whole shape, just see it." That's the most
+    common framing among proponents (Stringjoy, Premier Guitar, Pickup Music).
+  - It's major-centric. Minor is sometimes added; diminished and augmented
+    almost never.
+  - It's built around the root. You find the root, then the shape around it.
+    Chord tones beyond the root get mentioned unevenly.
+  - It treats the scale patterns as part of CAGED ("the five CAGED scale
+    shapes"), not as a separate system hung on the regions.
+  - It's sold on benefits: a short learning curve, unlocking the fretboard,
+    and building on what you already know. That's Hackett's list.
+
+So the common definition is framing 1 with an easy fallback to framing 2, plus
+borrowed scale content. It's never stated as a rule tight enough to test.
+That's why the essay has to build the steelman itself before it can compare
+the two.
+
 ### The narrow version
 
 The contents:
@@ -556,8 +592,8 @@ alternative, stated with equal strictness and no extensions.
 
   - Those are your triad inversions.
 
-- Learn that small library of movable shapes for each chord quality: major,
-  minor, etc.
+  - Learn that small library of movable shapes for each chord quality: major,
+    minor, etc.
 
 Anyone fluent in it would know a lot of useful, playable material. Not
 everything about music (no system offers that), but a massive advantage
@@ -617,19 +653,21 @@ the more robust. Framing 2 stated narrowly:
 
 ### Two systems compared
 
-    Feature         | Triad System                | CAGED System
+    Feature            | Triad System                | CAGED System
     ---------------------------------------------------------------------------------
-    Definition      | Exact and easily stated     | Rarely defined with precision
-    Ambition        | Movable chord voicings, all | Same
-                    | qualities, whole neck       |
-    Generation rule | Chord tones + string sets   | Maj open chords + alteration
-    Chord qualities | All: maj, min, dim, aug     | All
-    Voicings        | 12 per quality              | 5 per quality
-    Playability     | All playable; most are easy | Varies by shape: some extremely poor
-    String coverage | Exhaustive                  | maj/min: all. dim/aug: some exclusions
-    Chord tones     | All: 1, 3, 5                | All
-    Chord tone role | Bedrock: generation rule    | Supporting facts; roots are the focus
-    Organized by    | String set and triad stack  | Position: organized around root shapes
+    Definition         | Exact and easily stated     | Rarely defined with precision
+    Ambition           | Movable voicings, full neck | Same
+    Generation rule    | Chord tones + string sets   | Maj open chords + alteration
+    Chord qualities    | All: maj, min, dim, aug     | All
+    Voicings           | 12 per quality              | 5 per quality
+    Playability        | All playable; most are easy | Varies by shape: some extremely poor
+    String coverage    | Exhaustive                  | maj/min: all. dim/aug: some exclusions
+    Chord tones        | All: 1, 3, 5                | All
+    Chord tone role    | Bedrock: generation rule    | Supporting facts; roots are the focus
+    Organized by       | String set and triad stack  | Position (based on root shapes)
+    Regions            | 3 (one per stack)           | 5 (based on root shapes)
+    Region orientation | diagonal                    | vertical (a plus factor)
+    Inversions         | Core content                | Out of scope
 
 ### Neck regions: not distinct either
 
@@ -726,33 +764,74 @@ across the whole neck, with a visual map. Both start from major and
 derive the other qualities by altering chord tones. CAGED's goal is not
 the problem.
 
-Failure in implementation. CAGED's core units are large five- and
-six-note voicings, and several are poorly playable, some barely at all
-when barred (G and D shapes), with derived qualities worse still. Triads
-use small three-note units, all playable, most easy.
+Failure in implementation. CAGED's core units are large six-note voicings, and
+several are poorly playable, some barely at all, with derived qualities worse
+still. Triads use small three-note units, all playable, most easy -- small,
+flexible, modular.
 
 The rescue turns CAGED into a triad scheme. The usual fix is to break the
 big shapes into smaller parts, which is framing 4 (triad containers) and
 what Davids and Trapp do in practice (see their case studies). The result
 is a triad scheme with oddities:
 
-- Mixed building blocks: the parts include power-chord fragments and
-  doubled tones, not just triads (see "Building blocks: triads and power
-  chords").
+  - Mixed building blocks: the parts include power-chord fragments and doubled
+    tones, not just triads (see "Building blocks: triads and power chords").
 
-- Organized by region rather than string set, so one triad belongs to
-  different shapes depending on context.
+  - Organized by region rather than by string set and inversion: the triads
+    are grouped by which shape they happen to sit in, a grouping that says
+    nothing about each voicing's structure. Octave regions are a *worse* way
+    to organize triads, because there is nothing systematic about the regions
+    within a triad context -- which is what we are assessing at the moment (ie
+    what kind of triad system does a disaggregated CAGED produce?).
 
-- Uneven units: which strings belong to the A, C, and D shapes is left to
-  the teacher (see "Coverage gaps").
+  - Uneven units: which strings belong to the A, C, and D shapes is left to
+    the teacher (see "Coverage gaps").
 
-- Chord tones present but secondary: roles can be labeled, but the
-  teaching centers on roots, where in triads the roles generate the
-  shapes.
+  - Chord tones present but secondary: roles can be labeled, but the teaching
+    centers on roots, where in triads the roles generate the shapes.
 
-Verdict: CAGED at its best is a confusing, imperfect triad scheme. Its
-neck regions have a triad counterpart (stacks), leaving only the vertical
-orientation, which triads can also produce.
+Verdict: CAGED at its best is a confusing, imperfect triad scheme. Its neck
+regions have a triad counterpart (stacks), leaving only the vertical
+orientation, which triads can also produce [not sure about that: within the
+triad system, vertical grips are add-on knowledge -- not core content]
+
+### Familiar framework vs. familiar connections
+
+The two systems use the familiar differently. CAGED makes the familiar
+(open major chords) the framework, then bolts new knowledge onto it:
+chord tones, other qualities, note roles. Triad teaching presents new
+knowledge directly (3rds, stacking, qualities, inversion) and connects it
+to the familiar, e.g., by showing the triads embedded in the open chords
+(as the triads essay does). So building from the familiar, CAGED's real
+pedagogical selling point, isn't exclusive to it. Triads can use the
+familiar as an on-ramp without being bound to it.
+
+Related: the steelmanned CAGED here is unusual. Typical CAGED material
+focuses on roots and major chords, sometimes minor, rarely diminished or
+augmented, sometimes chord tones. The triad system as stated is routine
+in triad material online: tight agreement on the core definition.
+
+### Inversion vs. the CAGED sequence
+
+Inversion is a method that applies to any voicing; CAGED has nothing
+analogous. The closest candidate is the sequence (the next shape up the
+neck for the same chord), but it is narrower:
+
+  - CAGED sequence cycle is fixed at five, set by root locations in standard
+    tuning, not by the chord. Inversion's cycle follows the chord: three
+    inversions for a three-note voicing, four for a four-note voicing. Four
+    inversions of a drop-2 7th chord can't map one-to-one onto five root
+    regions, and triad inversions on a string set cut across the regions too.
+
+  - CAGED sequence works only on the five shapes. Inversion works on any chord
+    and any string set.
+
+  - CAGED is guitar-specific. Inversion is general music theory and leads
+    directly to voice leading.
+
+Saying a voicing "lives in the A region" is a location label, not an
+operation. Inversion grows with the chord; the sequence stays fixed at
+the five shapes.
 
 ## The major-only problem
 
@@ -769,12 +848,13 @@ derivation gives uneven results.
   rarely seen, though not impossible or unheard of. C diminished in cowboy
   form doesn't work.
 
-- G: the most problematic. An open Gm voicing exists, 310033 (G Bb D G D
-  G), and it's playable, but not easily, and it isn't a standard cowboy
-  chord. Barred up the neck it's a no-go: an index bar on strings 4-3, a
-  note one fret up on string 5, and three notes three frets up on
-  non-adjacent strings 6, 2, and 1. In practice, a movable Gm means
-  converting to the E shape. The G Shape has no usable movable minor form.
+- G: the most problematic [not sure about that: full Cm voicing in CAGED
+  thinking is very tough too]. An open Gm voicing exists, 310033 (G Bb D G D
+  G), and it's playable, but not easily, and it isn't a standard cowboy chord.
+  Barred up the neck it's a no-go: an index bar on strings 4-3, a note one
+  fret up on string 5, and three notes three frets up on non-adjacent strings
+  6, 2, and 1. In practice, a movable Gm means converting to the E shape. The
+  G Shape has no usable movable minor form.
 
 Contrast with the triad system: the same operation, uniform results.
 Lowering the 3rd gives minor, and lowering the 5th as well gives
@@ -947,13 +1027,6 @@ the CAGED frame.
 Precise conclusion: CAGED's own contribution is a five-part grouping of
 triads and power chords that are better taught directly, and even the
 grouping offers nothing triads lack. A label, not a system.
-
-### On calling it bogus
-
-Redundancy alone shows CAGED is dispensable, not bogus. "Bogus" needs it to
-mislead, and the case for that is the transfer premise itself: the promise
-that open chords carry over up the neck breaks down as soon as you leave
-first position.
 
 ## CAGED at advanced levels
 
@@ -1262,7 +1335,8 @@ CAGED contributes little to them.
   start a box on each scale note on string 6, adjust at the B string. The
   result is five boxes covering the neck without reference to any chord
   shape. Their alignment with CAGED shapes is a consequence of the tuning,
-  not of CAGED.
+  not of CAGED. [This bullet is confused and confusing: the 5 shapes derive
+  from the 5 octave patterns -- octaves explain n=5.]
 
 - Diatonic: the five classic patterns also follow from a rule: take the
   five pentatonic boxes and fill in the two missing scale degrees (4 and 7)
