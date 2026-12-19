@@ -479,14 +479,15 @@ Assessment of each framing:
 
 - 1, bar chords: the truest kernel. It's the source of the name, and in
   YouTube teaching it dominates the initial definitions (user observation).
-  The capo doesn't rescue it. A real capo makes one shape fully playable
-  at one location, which is transposition, not neck mapping; it also
-  blocks everything behind it, so you can't traverse C-A-G-E-D for a chord
-  in real time. In CAGED teaching the capo is usually imaginary ("imagine
-  a capo here," then "visualize the chord shapes without the capo"). It is
-  demonstrated and then removed, leaving a visual pattern. So a proponent
-  who invokes the capo has already retreated to framing 2. It also
-  sharpens the critique: the bar was supposed to be a movable nut, and
+  [NOTE: not certain the capo-rescue line of argument is common]. The capo
+  doesn't rescue CAGED from the unplayability critique. A real capo makes one
+  shape fully playable at one location, which is transposition, not neck
+  mapping; it also blocks everything behind it, so you can't traverse
+  C-A-G-E-D for a chord in real time. In CAGED teaching the capo is usually
+  imaginary ("imagine a capo here," then "visualize the chord shapes without
+  the capo"). It is demonstrated and then removed, leaving a visual pattern.
+  So a proponent who invokes the capo has already retreated to framing 2. It
+  also sharpens the critique: the bar was supposed to be a movable nut, and
   for most shapes a finger can't do a capo's job.
 
 - 2, visual map (movable patterns shaped like cowboy chords): a less
@@ -538,6 +539,8 @@ modest footprint there likely reflects sourcing, not importance.
 
 ## CAGED vs. a triad system
 
+__HERE__
+
 Taking the "system" claim seriously means comparing CAGED against an
 alternative, stated with equal strictness and no extensions.
 
@@ -566,10 +569,13 @@ Framings 5 (unclear), 4 (not true: the Shapes aren't fully triadic), and 3
 (not CAGED-specific) are set aside. Framing 1 is the truest kernel; 2 is
 the more robust. Framing 2 stated narrowly:
 
-- Pick a root (e.g., C).
+- Pick a root (e.g., C) and a chord quality.
 
-- Take five fixed inputs: the open C, A, G, E, and D major chords, each
-  with its known root locations.
+- Take five inputs: the open C, A, G, E, and D shapes, each with its known
+  root locations. Major is the base case: all five are playable in open
+  position on six strings (032010, 002220, 200232, 022100, 320003). Other
+  qualities are derived by altering the major shapes (lower the 3rd, and
+  so on), as with triads.
 
 - Slide each shape until its root sits on the chosen root, treating the
   nut as an imagined capo at that fret.
@@ -581,20 +587,30 @@ the more robust. Framing 2 stated narrowly:
 
 ### Where the strict statement goes soft
 
-- Inputs are a list, not a rule. The triad system takes chord quality as a
-  parameter. CAGED's inputs are five specific open chords that exist as
-  easy open chords only for major (Cm and Gm aren't open chords; Am, Em,
-  and Dm are). The triad system's "etc." line can't be written for CAGED.
-  This isn't an extension; it's the same parameter the triad statement
-  includes.
+- Chord quality: same structure, uneven results. Concession first: both
+  systems learn major and derive the other qualities from it, so CAGED
+  has a rule here too, not just a list. (An earlier draft said CAGED's
+  inputs were a list that ran out for minor; that stacked the deck.) The
+  differences are of degree:
+
+  - Derivation behaves differently. A triad derivation moves one note and
+    always yields a playable three-note grip. A CAGED derivation must move
+    every doubled tone in a five- or six-note shape, so results range from
+    easy to awkward, and some lose strings (see "The major-only problem").
+
+  - The familiarity advantage is major-only. For other qualities the CAGED
+    student learns new grips, just as with triads, though possibly fewer
+    of them (five per quality vs. nine to twelve).
 
 - Shapes aren't fully defined: which strings belong to A, C, and D is left
   to the teacher (see "Coverage gaps").
 
-- No note roles. The triad rule labels every note 1, 3, or 5 as part of how
-  it works. A CAGED shape learned as a picture carries only its root;
-  knowing which dot is the 3rd requires added interval teaching, an
-  extension.
+- Note roles are optional, not constitutive. Every note in a CAGED shape
+  is a chord tone, and deriving other qualities requires knowing where the
+  3rd and 5th are, so the roles are within CAGED's reach. But the shapes
+  come from copying open chords, not from the roles, so labeling them is
+  optional, and the teaching centers on roots. In the triad system the
+  roles generate the shapes: you can't learn the shapes without them.
 
 - "Seen, not played" is written into the definition. The triad system's
   output is playable by construction.
@@ -604,13 +620,16 @@ the more robust. Framing 2 stated narrowly:
     Feature         | Triad System                | CAGED System
     ---------------------------------------------------------------------------------
     Definition      | Exact and easily stated     | Rarely defined with precision
-    Generation rule | Chord tones + string sets   | Octave shapes + open-chord lookup
-    Chord qualities | All: maj, min, dim, aug     | Major; others vary by shape
-    Shapes          | 12                          | 5
-    Playability     | All playable; most are easy | Varies by shape
-    Chord tones     | All: 1, 3, 5                | Focus is on roots
-    String coverage | Exhaustive                  | Varies by shape
-    Organized by    | String set and triad stack  | Position (neck region)
+    Ambition        | Movable chord voicings, all | Same
+                    | qualities, whole neck       |
+    Generation rule | Chord tones + string sets   | Maj open chords + alteration
+    Chord qualities | All: maj, min, dim, aug     | All
+    Voicings        | 12 per quality              | 5 per quality
+    Playability     | All playable; most are easy | Varies by shape: some extremely poor
+    String coverage | Exhaustive                  | maj/min: all. dim/aug: some exclusions
+    Chord tones     | All: 1, 3, 5                | All
+    Chord tone role | Bedrock: generation rule    | Supporting facts; roots are the focus
+    Organized by    | String set and triad stack  | Position: organized around root shapes
 
 ### Neck regions: not distinct either
 
@@ -699,25 +718,49 @@ just triads.
 
 ### Bottom line
 
-Method: restrict each system to its own content (no extensions) and ask
-what it delivers. Triads: a lot. CAGED: a little, with lingering questions.
+Method: compare each system at its best, restricted to its own content
+(no extensions), and ask what it delivers.
 
-The key difference: CAGED's own content teaches you only roots. The triad
-system teaches the locations of 1, 3, and 5; learning the inversions bakes
-those facts into the method. Any note roles beyond the root in CAGED come
-from added interval teaching, an extension.
+Same ambition. Both aim at movable chord voicings for all four qualities
+across the whole neck, with a visual map. Both start from major and
+derive the other qualities by altering chord tones. CAGED's goal is not
+the problem.
 
-Stated strictly, CAGED framing 2 is a five-item lookup table with a
-placement rule. For major chords it has roughly the same note content as
-triads, but with less defined units, no note roles, and no way to vary
-chord quality. Even its neck regions have a triad counterpart (stacks),
-leaving only the vertical orientation, which triads can also produce.
+Failure in implementation. CAGED's core units are large five- and
+six-note voicings, and several are poorly playable, some barely at all
+when barred (G and D shapes), with derived qualities worse still. Triads
+use small three-note units, all playable, most easy.
+
+The rescue turns CAGED into a triad scheme. The usual fix is to break the
+big shapes into smaller parts, which is framing 4 (triad containers) and
+what Davids and Trapp do in practice (see their case studies). The result
+is a triad scheme with oddities:
+
+- Mixed building blocks: the parts include power-chord fragments and
+  doubled tones, not just triads (see "Building blocks: triads and power
+  chords").
+
+- Organized by region rather than string set, so one triad belongs to
+  different shapes depending on context.
+
+- Uneven units: which strings belong to the A, C, and D shapes is left to
+  the teacher (see "Coverage gaps").
+
+- Chord tones present but secondary: roles can be labeled, but the
+  teaching centers on roots, where in triads the roles generate the
+  shapes.
+
+Verdict: CAGED at its best is a confusing, imperfect triad scheme. Its
+neck regions have a triad counterpart (stacks), leaving only the vertical
+orientation, which triads can also produce.
 
 ## The major-only problem
 
-CAGED is major chords only. That's fine as a starting point, analogous to
-starting the triad system with majors. The problem is what happens when
-you try to extend the five Shapes to other chord qualities.
+CAGED starts with major chords, just as the triad system does. The base
+case is clean: all five open major shapes are playable on six strings
+(032010, 002220, 200232, 022100, 320003). Other qualities are derived by
+altering those shapes, also as with triads. The problem is that the
+derivation gives uneven results.
 
 - A, E, D: convert to minor easily. Am, Em, and Dm are standard cowboy
   chords.
@@ -733,11 +776,12 @@ you try to extend the five Shapes to other chord qualities.
   non-adjacent strings 6, 2, and 1. In practice, a movable Gm means
   converting to the E shape. The G Shape has no usable movable minor form.
 
-Contrast with the triad system: chord quality is a parameter. Lowering the
-3rd gives minor, and lowering the 5th as well gives diminished, uniformly
-on every string set and inversion. CAGED's inputs are five specific open
-chords, so for minor its procedure partly runs out of inputs (see "CAGED
-vs. a triad system").
+Contrast with the triad system: the same operation, uniform results.
+Lowering the 3rd gives minor, and lowering the 5th as well gives
+diminished, on every string set and inversion, and each result is a
+playable three-note grip. In CAGED the same operation must move every
+doubled tone in a larger shape, so playability varies shape by shape
+(see "CAGED vs. a triad system").
 
 ## Is CAGED systematic?
 
