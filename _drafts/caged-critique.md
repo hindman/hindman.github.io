@@ -32,8 +32,10 @@ excerpt: >
       ### Triad system (user's statement)
       ### CAGED, framing 2 (visual map), stated as strictly
       ### Where the strict statement goes soft
+      ### The steelman's departure: reassigning tones
       ### Two systems compared
       ### Neck regions: not distinct either
+      ### Triads and their homes within CAGED shapes
       ### Triads connect outward
       ### Triads extend to other chord qualities
       ### Bottom line
@@ -651,6 +653,58 @@ the more robust. Framing 2 stated narrowly:
 - "Seen, not played" is written into the definition. The triad system's
   output is playable by construction.
 
+### The steelman's departure: reassigning tones
+
+The steelmanned CAGED above rests on a noteworthy departure from both the
+triad system and typical CAGED teaching.
+
+The usual rule: alter in place. Both traditions derive other qualities by
+altering chord tones where they sit. Each string keeps its chord-tone
+assignment; only the fret changes. Triads: lower the 3rd of a major
+triad and the 3rd stays on the same string. Typical CAGED teaching: "take
+the A shape and lower the 3rd."
+
+Under that rule, two minor shapes lose a string:
+
+- C shape: 032010 has the 3rd (E) on string 6. Lowering it to Eb puts it
+  behind the nut (behind the bar, once moved). Result: x31013.
+
+- G shape: 320003 has the 3rd (B) on open string 2. Same problem.
+  Result: 31000x.
+
+- A, E, and D alter in place cleanly: 002210, 022000, 100231.
+
+The steelman's move: reassign. To keep all six strings, the steelman lets
+a string switch to a different chord tone during alteration:
+
+- Cm: 331013 (string 6 switches from the 3rd to the 5th).
+
+- Gm: 310033 (string 2 switches from the 3rd to the 5th).
+
+The motive is plausible: full coverage, a fuller sound, and both voicings
+are playable. But neither tradition makes this move, and CAGED adherents
+wouldn't recognize it as part of their system.
+
+Diminished and augmented: the user worked these through under the
+steelman's reassignment rule. Even then, a small number of voicings lose a
+string. Under alter-in-place the losses would probably be greater.
+
+Consequences:
+
+- Two versions of CAGED coverage. Alter in place: major covers all six
+  strings; minor loses a string in the C and G shapes; dim/aug likely
+  lose more. Reassignment allowed: major and minor cover all six strings,
+  by a rule neither tradition uses; a few dim/aug voicings still lose a
+  string.
+
+- Fragility. CAGED's coverage depends on choices it never states:
+  six-string voicings (e.g., 200232 for D), quality as a parameter, and
+  now tone reassignment. Different but equally reasonable choices give
+  different answers (see "Triads and their homes within CAGED shapes":
+  whether CAGED contains every triad depends on the D shape's strings).
+  The triad system makes no such choices; its statement settles these
+  questions.
+
 ### Two systems compared
 
     Feature            | Triad System                | CAGED System
@@ -661,13 +715,17 @@ the more robust. Framing 2 stated narrowly:
     Chord qualities    | All: maj, min, dim, aug     | All
     Voicings           | 12 per quality              | 5 per quality
     Playability        | All playable; most are easy | Varies by shape: some extremely poor
-    String coverage    | Exhaustive                  | maj/min: all. dim/aug: some exclusions
+    String coverage    | Exhaustive                  | maj/min: all*. dim/aug: some exclusions*
     Chord tones        | All: 1, 3, 5                | All
     Chord tone role    | Bedrock: generation rule    | Supporting facts; roots are the focus
     Organized by       | String set and triad stack  | Position (based on root shapes)
     Regions            | 3 (one per stack)           | 5 (based on root shapes)
     Region orientation | diagonal                    | vertical (a plus factor)
     Inversions         | Core content                | Out of scope
+
+* Under the steelman's tone reassignment (see "The steelman's departure:
+reassigning tones"). Under the usual alter-in-place rule, the C and G
+minor shapes each lose a string, and dim/aug likely lose more.
 
 ### Neck regions: not distinct either
 
@@ -692,6 +750,50 @@ Concession: vertical regions are genuinely useful, since the guitar itself
 is vertically defined at the nut. The triad system doesn't do everything.
 The fair claim is that triads connect to vertical regions, not that they
 make them unnecessary.
+
+### Triads and their homes within CAGED shapes
+
+Command used to establish the orientation of the triad voicings in the
+table below. String sets are rows (set 1 = strings 3-2-1, set 4 =
+strings 6-5-4); the voicings fall roughly into three vertical positions on
+the neck, labeled Left, Middle, and Right. The column names are arbitrary
+table labels, given the choice of key C.
+
+    $ fretwork sets 1 3 5 --key C
+
+Each cell holds the triad inversion (R, 1, or 2) and the CAGED shape(s)
+containing that voicing.
+
+    Set | Left | Middle | Right
+    -----------------------------
+    1   | 2 CD | R A    | 1 E
+    2   | 1 C  | 2 AG   | R E
+    3   | R C  | 1 G    | 2 E
+    4   | 2 C  | R G    | 1 D
+
+Findings:
+
+- The columns are meaningful for CAGED precisely because CAGED is
+  oriented around vertical (positional) regions. The shapes cluster by
+  column: C and D in Left, A and G in Middle, E and D in Right.
+
+- D appears in two columns. That's forced: five shapes over three triad
+  columns means some shape must straddle. The triads repeat in threes,
+  the regions in fives (see "Inversion vs. the CAGED sequence").
+
+- Set 4, Right (1st inversion, E G C) lives in the D shape only under the
+  six-string D voicing (200232; for C, 12 10 10 12 13 12). Under the
+  common four-string D (xx0232) no shape contains it.
+
+  - The user's initial reading was that this voicing proves CAGED doesn't
+    "include the triads." Corrected: the steelmanned CAGED (six-string
+    shapes) contains every close triad. A common CAGED does not. So
+    whether CAGED includes the triads depends on which strings each shape
+    is taken to cover (see "Coverage gaps").
+
+- Spread triads: unverified. Many are subsets of the full five- and
+  six-string shapes, which have notes on non-adjacent strings; whether
+  any are missing would need checking (possibly with fretwork).
 
 ### Triads connect outward
 
