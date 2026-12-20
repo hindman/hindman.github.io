@@ -1236,8 +1236,24 @@ the roots must be somewhere, and every system must place them.
 
 ## Case study: Paul Davids
 
-Source: [Paul Davids on CAGED][pd] (YouTube). Notes are the user's, from
-rewatching the video; not independently checked.
+Source:
+  - The Truth About the CAGED System
+  - Paul Davids
+  - https://www.youtube.com/watch?v=L-0c5QTQ8Q0
+
+Mocks those who critique the system for "the wrong reasons" (@0:50).
+
+The CAGED system is not new:
+  - It is "just a way to label things that already exist."
+  - It helps you visualize how chords and scales present themselves on the
+    guitar (intro).
+  - It "unlocks the fretboard and makes the guitar a more transparent
+    instrument" (@1:40).
+
+"The most important thing you should understand is that you can move open chord shapes
+all the way up the neck" (@2:00).
+
+----
 
 Davids is one of the more influential guitar teachers on the internet, and
 a reasonable, sensible one, judging from a lot of his material. That makes
