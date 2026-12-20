@@ -14,6 +14,8 @@ excerpt: >
 
   # Essay material
     ## TODO
+    ## Research
+      ### Case study: Paul Davids
   # RAW MATERIAL: OLD STUFF
     ## Post form
     ## Post outline
@@ -56,7 +58,6 @@ excerpt: >
       ### What survives: almost nothing
     ## CAGED at advanced levels
       ### Jens Larsen: CAGED-labeled scale diagrams
-    ## Case study: Paul Davids
     ## Case study: Guthrie Trapp
       ### Part 1
       ### Part 2
@@ -87,6 +88,12 @@ excerpt: >
 
 ## TODO
 
+Research.
+  - DONE: Davids.
+  - Farran: https://www.youtube.com/watch?v=v8bNsQhYYP0
+  - Trapp
+  - other...
+
 Create a workable outline.
 
 fretwork script:
@@ -99,6 +106,87 @@ fretwork script:
     - Spread triads: eg `sets 1 x x 3 5 x` revealed a bug recently.
     - Other keys.
     - Other command-line options.
+
+## Research
+
+### Case study: Paul Davids
+
+Source:
+  - The Truth About the CAGED System
+  - Paul Davids
+  - https://www.youtube.com/watch?v=L-0c5QTQ8Q0
+
+Summary findings:
+  - Davids is one of the more influential guitar teachers on the internet, and
+    a reasonable, sensible one, judging from a lot of his material. That makes
+    him a strong test case: a fair-minded proponent, not a salesman.
+  - His lesson is effective -- much clearer than Trapp, for example.
+  - It admits the bar shapes are not all playable and emphasizes
+    modifications/subsets.
+  - It also implicitly gestures toward the terminology awkwardness and
+    indirectly suggests that his mind mostly views these shapes more like
+    triads and CAGED material (this interpretation is more speculative).
+
+Davids mocks critiques of CAGED:
+  - [00:42] And I often hear people bashing the CAGED system for absolutely
+    the wrong reasons. It's something like saying: "Gravity is such a
+    bullshit!"
+  - He provides no specificity.
+
+CAGED is not new: it's descriptive/organizational:
+  - [00:10] The CAGED system is not a new concept or a mysteriously new
+    vision of the guitar. It's just a way to describe how the guitar works.
+    It's just a way to label things that already exist.
+
+Opens up the fretboard:
+  - [01:08] It really unlocks the fretboard, as they say, and makes the guitar
+    a more transparent instrument.
+
+Davids starts with E-shape bar chord and moves it up the neck, and he does a
+good job explaining the shape vs chord distinction, as well as keeping the
+lesson well oriented on focusing on the roots of the bar chords he
+demonstrates:
+  - [01:45] The most important thing you should understand is that you can
+    move open chord shapes all the way up the neck.
+  - [02:26] So this is an E shape and an E chord. We're gonna use the shape to
+    play different chords. So we're gonna move this shape up the neck.
+
+Davids then moves to the C shape:
+  - He admits it is not an easy bar chord.
+  - And says he usually plays it only on middle 4 strings -- no bar needed.
+  - [06:54] So you should always have the freedom to change these shapes up a
+    little bit. They aren't fixed shapes. You can always alter them to your
+    liking. So if the shape you moved up is a little bit too difficult to
+    play, just omit a few strings.
+
+Davids' third shapes is the A shape:
+  - Straightforward.
+
+Davids' fourth shape is G:
+  - He says the full bar is almost never played.
+  - [09:13] And this is a very uncomfortable shape. It's not really undoable,
+    but I never saw someone play this chord like this. Myself, I never played
+    it before in a song.
+  - He offers a few simplifications -- all sensible.
+
+Davids ends with the D shape:
+  - He admits that the bar version is impractical.
+  - [11:21] So this is a real useless shape. It's really uncomfortable. So,
+    but you can just use the top three strings, for example.
+
+The shapes, when ordered on the neck in ascending fashion, spell CAGED.
+  - This gives the student 5 positions on the neck to play any chord.
+
+Late in the lesson there is a video cutaway to a different scene where Davids
+clarifies the terminology awkwardness a bit:
+  - It seems that he understands these shapes much more in the vein of
+    triad-thinking (as major shapes) not CAGED-thinking (as letter-named
+    shapes). He does not invoke triads as a concept, but his commentary on the
+    naming illustrates how his mind has organized the material
+  - [14:34] So when I'm playing these chords, I'm definitely not thinking E
+    shape, C shape, A shape, but I just know it's a major shape of the chord
+    I'm looking for. The names are just for those who want to learn the shapes
+    as a reminder.
 
 # RAW MATERIAL: OLD STUFF
 
@@ -1233,60 +1321,6 @@ Several pages on Larsen's site are framed as CAGED material, but they're
 the usual scale diagrams with root notes colored red. That's not a use or
 demonstration of CAGED in particular. The connection is the same empty one:
 the roots must be somewhere, and every system must place them.
-
-## Case study: Paul Davids
-
-Source:
-  - The Truth About the CAGED System
-  - Paul Davids
-  - https://www.youtube.com/watch?v=L-0c5QTQ8Q0
-
-Mocks those who critique the system for "the wrong reasons" (@0:50).
-
-The CAGED system is not new:
-  - It is "just a way to label things that already exist."
-  - It helps you visualize how chords and scales present themselves on the
-    guitar (intro).
-  - It "unlocks the fretboard and makes the guitar a more transparent
-    instrument" (@1:40).
-
-"The most important thing you should understand is that you can move open chord shapes
-all the way up the neck" (@2:00).
-
-----
-
-Davids is one of the more influential guitar teachers on the internet, and
-a reasonable, sensible one, judging from a lot of his material. That makes
-him a strong test case: a fair-minded proponent, not a salesman.
-
-- Definition: the usual one, shifting familiar open chords up the neck via
-  a bar (framing 1).
-
-- He admits people tend to change fingerings when doing this. The result
-  looks more like partial triad stacks than true shifts of the CAGED
-  chords.
-
-- G shape: he admits people rarely play it as-is. His workaround is a
-  partial triad stack. In effect he says: granted, you aren't playing the
-  full G shape, but the shape helps you visualize nearby notes that belong
-  to the chord. True, but it undermines the system's contribution: the
-  utility comes from playable triad structures, not from a proper G shape.
-
-- D shape: "This is a ... useless shape -- it's really uncomfortable"
-  [11:23]. His decision: just use the closed triad.
-
-Significance:
-
-- The lesson enacts the motte-and-bailey in real time: it opens with
-  framing 1, retreats to framing 2 (visualization) for the G shape, and
-  lands on triads for the actual playing.
-
-- It's first-hand support for the transfer-premise critique (G and D
-  shapes don't move) from a proponent, not a critic.
-
-- It partly answers the to-do under "CAGED at advanced levels": a
-  concrete, examinable lesson where the claimed CAGED connection does
-  little work and the triads do the rest.
 
 ## Case study: Guthrie Trapp
 
