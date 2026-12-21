@@ -15,17 +15,20 @@ excerpt: >
   # Essay material
     ## TODO
     ## Research
+      ### Guitar Player Magazine 1975: Blue Bear School
       ### Case study: Paul Davids
+      ### Case study: Eddie Lang
+      ### Case study: Hackett: history of CAGED
+      ### Case study: Hackett: Why Is the CAGED System So Important?
+      ### Case study: Keith Wyatt:
+      ### Case study: Justin Sandercoe: CAGED Shape Logic
+      ### Case study: Dustin Hofsess
+      ### Case study: Guthrie Trapp: CAGED in crisis
+        #### Video 1
+        #### Video 2
   # RAW MATERIAL: OLD STUFF
     ## Post form
     ## Post outline
-    ## History
-      ### The underlying idea
-      ### Candidates for naming it (mid-1970s to early 1980s)
-      ### Names before "CAGED"
-      ### Popularizers
-      ### Relevance to the essay
-      ### History sources
     ## What CAGED is trying to do
       ### The common version
       ### The narrow version
@@ -56,16 +59,7 @@ excerpt: >
       ### Visual vs. motor transfer
       ### Building blocks: triads and power chords
       ### What survives: almost nothing
-    ## CAGED at advanced levels
-      ### Jens Larsen: CAGED-labeled scale diagrams
-    ## Case study: Guthrie Trapp
-      ### Part 1
-      ### Part 2
-    ## Case study: Molly Miller
-    ## Case study: Jofsess
-    ## Case study: Guitar Noise (Hackett)
-      ### The history article
-      ### The importance article
+    ## Unreliable narrators
     ## Generative systems vs. CAGED labels
     ## The octave-shape defense
       ### Seven octave shapes
@@ -78,7 +72,6 @@ excerpt: >
     ## Corrections to initial assumptions
     ## The critiques
     ## How the field divides
-    ## Gaps
     ## Overall verdict
     ## Sources
 
@@ -89,10 +82,10 @@ excerpt: >
 ## TODO
 
 Research.
-  - DONE: Davids.
-  - Farran: https://www.youtube.com/watch?v=v8bNsQhYYP0
   - Trapp
-  - other...
+  - Farran: https://www.youtube.com/watch?v=v8bNsQhYYP0
+  - Find the main critics and review
+    ...
 
 Create a workable outline.
 
@@ -108,6 +101,24 @@ fretwork script:
     - Other command-line options.
 
 ## Research
+
+### Guitar Player Magazine 1975: Blue Bear School
+
+Source:
+  - https://www.castaliapub.com/origins-of-the-c-a-g-e-d-system/
+
+Summary:
+  - A tiny web article hosting 4 image files of a 1975 magazine article.
+  - The bulk of the overview article is this quote:
+    - In an article in the May, 1975, issue of Guitar Player Magazine called
+      “Blue Bear Waltzes” about San Francisco’s famous Blue Bear School
+      of Music, the school’s 20 year old head of guitar instruction, Keith
+      Allen, lays out the logic of the five interlocking major scales,
+      E-D-C-A-G. Five years later, in 1980, Keith’s method would become the
+      centerpiece of The Guitar Poster.
+  - The rest of the page is the 1975 article -- images of it.
+  - The program is indeed CAGED, with scales wrapped around the 5 shapes.
+  - The system was not called CAGED, but was displayed in this order: EDCAG.
 
 ### Case study: Paul Davids
 
@@ -187,6 +198,253 @@ clarifies the terminology awkwardness a bit:
     shape, C shape, A shape, but I just know it's a major shape of the chord
     I'm looking for. The names are just for those who want to learn the shapes
     as a reminder.
+
+### Case study: Eddie Lang
+
+Source:
+  - Eddie Lang Guitar Method
+  - 1935
+  - Downloaded pdf
+
+Hackett claims that Lang provided CAGED-like material.
+  - My verdict: Lang has nothing to do with CAGED.
+
+Lang presents material with a solid music theory grounding:
+  - The first several pages go like this:
+    - Fretboard mapped to the equivalent music notation.
+    - Major scale notes for each key.
+    - Circle of 5ths.
+    - Chords of each quality and key, showing their chord tones:
+      - Much closer to triads than CAGED.
+    - Later, he presents many chord diagrams:
+      - Yes, some of the grips are like CAGED shapes.
+      - But the overall presentation is nothing like CAGED.
+      - It's much more like a classic chord book.
+
+Lang says the book is indended for advanced players:
+  - Know all chords and inversions. In all keys. Plus scales, etc.
+  - His easier book, Fingerboard Harmony, is similar in spirit: it has a
+    strong orientation toward teaching a complete music theory grounding.
+
+### Case study: Hackett: history of CAGED
+
+Source:
+  - The History of the CAGED system
+  - Paul Hackett
+  - 2026-07-31
+  - https://guitarnoise.substack.com/p/the-history-of-the-caged-system
+
+Summary findings:
+  - Most of the essay uses bad history and bad logic.
+  - But it correctly identifies the true CAGED origins:
+    - Keith Allen: EDCAG.
+    - Bill Edwards: CAGED.
+
+Step 1: it't the tuning:
+  - Hackett implies that CAGED is a product of standard tuning.
+  - But that's a silly argument.
+  - Every system for organizing the guitar neck is downstream of music theory
+    and instrument tuning.
+  - Appealing tuning as a way to explain the system's history or loic serves
+    no purpose.
+
+Step 2: early historical precedents:
+  - Eddie Lang:
+    - No: see my notes in a separate section.
+  - George Barnes Guitar Method:
+    - No.
+    - I paged through some of the Barnes pdf online.
+    - It has no guitar-style chord diagrams at all. He works in standard
+      notation, frames guitar chording as a different problem from piano
+      chording, and assumes a student with a proper musical education.
+  - Hendrix:
+    - Hackett admits Hendrix did not know anything about CAGED.
+    - But claims that JH's use of triad shapes somehow qualifies his as a
+      CAGED predecessor.
+    - That's a bad historical argument.
+
+Step 3: the 1970s: Keith Allen:
+
+  - 1975 Guitar Player Magazine: Blue Bear School article.
+    - See my notes in another section.
+    - Yes, Keith Allen was teaching CAGED-like material.
+    - But he ordered the shapes EDCAG.
+
+  - 1981 Guitar Poster.
+    - Allen's system was expressed on the posted.
+    - It include lots of music theory and chord diagrams.
+    - They are arranged in 5 columns: EGCAG.
+
+Step 4: 1983: Fretboard Logic: Bill Edwards:
+  - Online reference: https://www.yumpu.com/en/document/read/55351302/fretboard-logic-volumes-i-ii-iii
+  - This is the first full-blown CAGED presentation I found.
+  - It begins with the 5 open chord forms.
+  - Then describes barring the chords to make other chords.
+
+### Case study: Hackett: Why Is the CAGED System So Important?
+
+Source:
+  - Why is the CAGED System so important?
+  - Paul Hackett
+  - 2021
+  - https://guitarnoise.substack.com/p/why-is-the-caged-system-so-important
+
+Hackett claims three benefits.
+
+  - CAGED shortens the learning curve.
+
+    - The system takes a beginner, stuck in open position, to an intermediate
+      player who can find chords, and thus scales, across the whole neck.
+    - Hackett never goes beyond the assertion.
+    - Nor does he assess CAGED against other systems for achieving full-neck
+      fluency.
+
+  - CAGED is a way to apply music theory to guitar.
+    - True enough.
+    - But same problem as above: assertion only; no comparative analysis.
+
+  - CAGED is a guitar-centric view of music theory.
+    - "Knowing it unlocks some of the guitar’s mystery."
+
+### Case study: Keith Wyatt:
+
+Source:
+  - Blues licks and the CAGED system. Keith Wyatt: What I learned at GIT
+  - Keith Wyatt
+  - https://www.youtube.com/watch?v=zF4Bp8SWOqU
+
+Summary:
+  - Briefly describes what he learned at GIT in 1977.
+  - He had no organized view of the guitar.
+  - GIT provided a method/system.
+  - Howard Roberts was the guiding teacher.
+    - He organized the neck into 5 regions.
+    - Built around octave shapes.
+      - This is a correct reading by Wyatt: yes, it's an octave system.
+      - Everything else (chords, scales, arpeggios) can be attached to those
+        octave-based regions of the neck.
+      - These regions give the musician an orientation -- reference points
+        against which all of the other melodic and harmonic stuff can be
+        found.
+
+### Case study: Justin Sandercoe: CAGED Shape Logic
+
+Source:
+  - Justin Sandercoe
+  - CAGED Shape Logic: https://www.youtube.com/watch?v=HcvirpUyRWw
+  - The CAGED System: https://www.youtube.com/watch?v=7MbwbWSeZjc
+
+CAGED Shape Logic:
+  - Focuses on shifting shapes across string sets.
+
+The CAGED System:
+  - Good lesson:
+    - It helps the student discover/derive CAGED themselves.
+
+  - Step 1:
+    - Write F major chord tones across a full guitar neck.
+
+  - Step 2:
+    - Capo fret 1.
+    - Notice: F chord tones have the same shape as an open-position E chord.
+    - This is the E-shape.
+
+  - He proceeds through the other shapes:
+    - He notes that same barred shapes are awkward.
+    - And he emphasizes that you can modify in the usual ways.
+
+### Case study: Dustin Hofsess
+
+Source:
+  - CAGED Made Easy: The 3 Shapes Pros Actually Use
+  - Dustin Hofsess
+  - https://www.youtube.com/watch?v=3NINqKWr_NE
+
+Most players are taught the 5 CAGED shapes:
+  - But Hofsess points out that some of the shapes are impractical to play.
+  - Promise to show the "practical CAGED shapes".
+  - But the shapes are just triads or 4-string triad stacks.
+
+I did not review the full video in depth:
+  - The gist is obvious enough.
+  - The advice is sensible too.
+  - But calling this advice "CAGED" is incoherent, in my view.
+
+### Case study: Guthrie Trapp: CAGED in crisis
+
+Sources: [The CAGED System explained for guitar][gt1] and [part 2][gt2]
+(YouTube). Notes are the user's, from watching the videos.
+
+[gt1]: https://www.youtube.com/watch?v=gaTvJNa_IUc
+[gt2]: https://www.youtube.com/watch?v=0m092CAYQLs
+
+
+Trapp is a great player but a somewhat chaotic teacher: the videos are
+casual and conversational rather than tight presentations.
+
+#### Video 1
+
+- The sequence point. In the key of E you know the open E chord; the next
+  letter in C-A-G-E-D is D, so the D shape is the next E up the neck. The
+  order itself is just the order of the octave regions along the neck,
+  which comes from the tuning (see "The octave-shape defense").
+
+- He says knowing how the shapes connect along the neck gives freedom for
+  chord and melody ideas. But he plays some nifty examples and immediately
+  follows with "that's just triads." It is.
+
+- He demonstrates playing a chord progression in a compact position on the
+  neck. The answer is triads.
+
+Verdict: the classic unreliable narrator. The rhetorical framing is CAGED;
+the execution is triads. The user's guess is that, if pressed, Trapp would
+say "triads are CAGED," which is framing 4, the substitution that leaves
+only the name (see "How proponents define the kernel"). He doesn't think
+rigorously about the boundary between CAGED and not-CAGED. An honest
+narrator, but an unreliable one.
+
+#### Video 2
+
+- Trapp opens by saying he wants to clarify things because "this is getting
+  waaaaay too out of control," presumably in response to confused comments
+  or debates. The clarifications aren't very on-topic.
+
+- Several revolve around the naming ("an E-shaped A chord"). After playing
+  the five shapes for a C chord: "Yes, that spells out CAGED, which is a
+  clever little name that somebody came up with. Little did they know that
+  they were going to confuse the living shit out of the entire guitar
+  community for years and years to come."
+
+- The user's reading of the confusion (an inference): commenters weren't
+  sure how to apply the sequence outside the key of C, perhaps assuming
+  the "first" chord must be the C shape. In E, the first chord is the
+  E-shaped E. The likely source is the naming overload: there are E chords
+  and there are E shapes. Trapp's fix is to write the sequence twice
+  (CAGEDCAGED), so you can start at any letter and read off the order up
+  the neck. Surprising, since CAGED is usually taken to be simple; it
+  apparently throws some people for a loop.
+
+- He then trips over the naming himself: "... an A-shaped G ... sorry,
+  D ... I hate this fucking thing. It's confusing because it's a
+  letter-shape but you're in another chord." His way out is to refer to
+  the chords as I, IV, and V: a good idea, and not CAGED.
+
+- He then jams for a few minutes ([at 14:39]): superb Nashville
+  soloing, with no visible CAGED grips; intervals and triads throughout.
+  Caveat: this can't rule out CAGED as a mental map (framing 2), since
+  visualization isn't visible on video. That makes the visual-map defense
+  untestable this way, which is a weakness of the defense, not of the
+  observation.
+
+Significance:
+
+- A prominent proponent finds the vocabulary confusing, for himself and
+  for his audience, and abandons it mid-lesson for scale-degree names.
+  This qualifies the claim in "Talking vs. thinking" that CAGED names work
+  in conversation.
+
+- Like Davids, the lesson ends with triads doing the work under a CAGED
+  banner.
 
 # RAW MATERIAL: OLD STUFF
 
@@ -333,142 +591,6 @@ Cut or spin off:
 
 - Seven octave shapes and triad extensions: strong enough for their own
   posts; here only as brief asides.
-
-## History
-
-Short version: the shapes are old, the name dates from the mid-1970s, and
-no single inventor is established. Several sources are blogs or sellers
-with a stake; confidence is noted per item.
-
-### The underlying idea
-
-The five movable shapes predate the name. Secondary sources (Guitar Noise,
-among others) say the Eddie Lang Guitar Method (1935) and George Barnes
-Guitar Method (1943) build solos from the same five shapes. Checked by the
-user (PDFs of both): neither has anything CAGED-like.
-
-- Lang: ordinary chord diagrams of all kinds, much like the chord books of
-  the 1970s-80s, with no CAGED framing.
-
-- Barnes: no guitar-style chord diagrams at all. He works in standard
-  notation, frames guitar chording as a different problem from piano
-  chording, and assumes a student with a proper musical education.
-
-Bill Edwards said the real originators are the "unsung heroes" who settled
-on standard tuning (Fretboard Logic Vol. 1, p. 5). True of every pedagogy;
-see "The octave-shape defense."
-
-### Candidates for naming it (mid-1970s to early 1980s)
-
-- Keith Allen, Blue Bear School of Music, San Francisco. A May 1975 Guitar
-  Player feature ("Blue Bear Waltzes," by Jon Sievert) reportedly lays out
-  five interlocking scales labeled E-D-C-A-G. Caveats: the claim comes from
-  Castalia, publisher of Allen's The Guitar Poster (1980), which has a
-  commercial stake; and even their account says only that the system is
-  "now called" CAGED, not that the article used the name.
-
-    - The article actually supplies 7 scale diagrams.
-    - It does frame them around bar chord versions of E-D-C-A-G.
-    - But it supplies two different scale patterns for the A and G diagrams.
-
-  Verdict (user, from the article): a real precedent, but a muddled one.
-  Seven patterns, not five, because the generating rule wasn't pinned down
-  (see "Position patterns"). And the motive isn't barring the open chords:
-  the goal is practical scale patterns, with CAGED-like labels overlaid
-  for readers who know some chords. So a precedent mainly for the
-  narrowest form of CAGED, a framing organized around the five positional
-  octave shapes.
-
-- The Guitar Poster (Keith Allen, 1980). From an image (text not legible):
-  a full-neck diagram of the major scale (yellow dots) with every other
-  note labeled (blue dots), plus chord diagrams. Its "Basic Chords" grid is
-  CAGED-like: 15 chords in rows for major, minor, and dom7, and columns for
-  the five shapes ordered E D C A G. Verdict: a CAGED precedent, surrounded
-  by general facts about notes, scales, and theory.
-
-- Howard Roberts and GIT (Guitar Institute of Technology), late 1970s.
-  Keith Wyatt says he first met CAGED as a late-'70s GIT student, through
-  course material Roberts wrote. Medium confidence: secondhand report; the
-  article itself couldn't be read.
-
-- Bill Edwards, Fretboard Logic (volumes copyrighted 1983 and 1987;
-  combined SE edition 1997). Reportedly first titled "The CAGED System."
-  The earliest known source packaging CAGED as a complete system covering
-  chords, scales, and lead patterns. Edwards reportedly said he didn't
-  invent it.
-
-  Vol. 1, checked by the user ([full text, all three volumes][h-fl-all]):
-  full-blown CAGED. Page 1 is "The Five Basic Chord Forms"; page 2 moves
-  them up the neck; page 5 introduces the "CAGED sequence" and credits the
-  tuning's "unsung heroes"; page 14 presents the five position patterns as
-  "C Scale Form," "A Scale Form," and so on. Edwards calls it a sequence,
-  not a system. The volume is short, efficient, and well presented.
-
-  The tuning appeal connects a real fact (standard tuning was probably
-  settled to make as many in-demand chords playable as possible) to a
-  rhetorical framing (CAGED talk). Every pedagogy starts from standard
-  tuning, so the tuning can't be used to sell one framework over another.
-
-- Joe Pass. Often linked to CAGED, but disputed: the claim is that he used
-  the five shapes to picture chords, not as a scale system. Joe Pass Guitar
-  Style (Mel Bay) was reportedly co-written with Bill Thrasher; date not
-  confirmed.
-
-### Names before "CAGED"
-
-No single earlier name found. Teachers mostly spoke of "chord forms" and
-"positions"; Berklee's Leavitt method used numbered positions. Gypsy-jazz
-players reportedly use a three-shape variant called "ACE."
-
-### Popularizers
-
-- 1980s-90s: The Guitar Poster, GIT/Musicians Institute, Fretboard Logic.
-
-- Internet era: Justin Sandercoe (JustinGuitar) as a major entry point,
-  then the YouTube teachers (Paul Davids and others).
-
-User's experience fits: exposure through the 1980s-2000s came from chord
-books, song books, and scale-pattern books, with little CAGED talk. On this
-evidence CAGED was a niche framework through the 1980s and 90s (GIT,
-Fretboard Logic, a wall poster) and became ubiquitous with web and YouTube
-teaching. That last step is inference, but consistent with the evidence.
-
-### Relevance to the essay
-
-The "system" claim appears to come from a later packaging, mainly
-Fretboard Logic, layered on long-standing shapes. That fits the thesis:
-the shapes are old and generic; the systemhood is the newer addition.
-
-### History sources
-
-- [Castalia, Origin of the C-A-G-E-D System][h-cast]
-- [Guitar Noises, The History of the CAGED System][h-gn]
-- [Guitar Noises, Why Is the CAGED System So Important?][h-gn2]
-- [Guitar Player, Keith Wyatt: What I learned at GIT][h-kw]
-- [Yamaha Hub, Using the CAGED System][h-yam]
-- [Bill Edwards interview, Guitar Noise][h-be] (couldn't read, 403)
-- [Fretboard Logic contents listing][h-fl]
-- [Fretboard Logic, Volumes I-III (Yumpu)][h-fl-all]
-- [Klaus Crow, What Is the CAGED System][h-kc1]
-- [Klaus Crow, The 5 Major Scale CAGED Shapes][h-kc2]
-- [Applied Guitar Theory, CAGED Guitar Theory System][h-agt]
-- [JustinGuitar, CAGED System module][h-jg]
-- [jazzguitar.be, ChatGPT and the origin of CAGED][h-jgb] (couldn't read,
-  403)
-
-[h-cast]: https://www.castaliapub.com/origins-of-the-c-a-g-e-d-system/
-[h-gn]: https://guitarnoise.substack.com/p/the-history-of-the-caged-system
-[h-gn2]: https://guitarnoise.substack.com/p/why-is-the-caged-system-so-important
-[h-kw]: https://www.guitarplayer.com/lessons/you-want-to-play-blues-well-heres-a-better-way-to-do-it-keith-wyatt-what-i-learned-at-git
-[h-yam]: https://hub.yamaha.com/guitars/g-how-to/using-the-caged-system-to-expand-your-guitar-vocabulary/
-[h-be]: https://www.guitarnoise.com/blog/bill-edwards-interview/
-[h-fl]: https://www.kioessay.greeceathensaegeaninfo.com/guitar-method-fretboard-logic-edwards-p3.html
-[h-fl-all]: https://www.yumpu.com/en/document/read/55351302/fretboard-logic-volumes-i-ii-iii/61
-[h-kc1]: https://www.guitarhabits.com/what-is-the-caged-system-the-keys-to-the-fretboard/
-[h-kc2]: https://www.guitarhabits.com/the-5-major-scale-caged-shapes-positions/
-[h-agt]: https://appliedguitartheory.com/lessons/caged-guitar-theory-system/
-[h-jg]: https://justinguitar.com/modules/caged-system
-[h-jgb]: https://www.jazzguitar.be/forum/getting-started/102775-chatgpt-origin-caged-guitar-instruction.html
 
 ## What CAGED is trying to do
 
@@ -1275,263 +1397,23 @@ Precise conclusion: CAGED's own contribution is a five-part grouping of
 triads and power chords that are better taught directly, and even the
 grouping offers nothing triads lack. A label, not a system.
 
-## CAGED at advanced levels
+## Unreliable narrators
 
-Observation: excellent players (Guthrie Trapp and Molly Miller are the cases
-in mind) give lessons billed as CAGED-related, but the connection holds
-only in the sense that (a) they say it does, and (b) the notes on the neck
-dictate where any system must find its ingredients. The connections work
-only if you don't examine the logic carefully.
-
-Thesis: such players are unreliable narrators of their own method. This
-critiques the label, not the musicianship. One can admire the playing while
-discounting the account of it.
+Excellent guitar players can be unreliable narrators:
+  - Many examples, but Guthrie Trapp and Molly Miller come to mind.
+  - They claim their musical success derives from CAGED.
+  - But when you watch them play, triads seem more central than CAGED.
+    - Often the only "CAGED" component at work are the octave shapes.
+    - But they are universal: every visualization system must have them.
 
 Supporting points:
 
-- Research: people are poor at reporting the processes behind their own
-  skilled behavior. Classic source: Nisbett and Wilson, "Telling More Than
-  We Can Know" (1977). Expertise research finds similarly that experts'
-  explanations are often reconstructed after the fact. Unreliable narration
-  is the normal case for experts, not a slight.
-
-- Unfalsifiable coverage: the five regions cover the whole neck, so any
-  lesson on any notes lands inside some CAGED shape. A framework that can
-  claim every lesson is like a test no one can fail: the connection costs
-  nothing and proves nothing. This ties back to the "bounded" criterion and
-  doesn't depend on judging anyone's intentions.
-
-- Market incentives (speculative): "CAGED" is a heavily searched term, so
-  tagging a lesson with it brings in viewers whether or not the lesson uses
-  it. Present as speculation, or leave out.
-
-Pushback considered: players' own accounts that they visualize the neck in
-CAGED regions are evidence of something, namely CAGED as a personal frame
-of reference. The defensible claim is not that they don't use it, but that
-the frame does no work triads, intervals, and chord tones couldn't do. At
-advanced levels CAGED survives as a label and a visualization habit, while
-the musical work is done by other things.
-
-Concrete examples: see the case studies of Guthrie Trapp (the strongest
-example) and Molly Miller.
-
-### Jens Larsen: CAGED-labeled scale diagrams
-
-Several pages on Larsen's site are framed as CAGED material, but they're
-the usual scale diagrams with root notes colored red. That's not a use or
-demonstration of CAGED in particular. The connection is the same empty one:
-the roots must be somewhere, and every system must place them.
-
-## Case study: Guthrie Trapp
-
-Sources: [The CAGED System explained for guitar][gt1] and [part 2][gt2]
-(YouTube). Notes are the user's, from watching the videos.
-
-[gt1]: https://www.youtube.com/watch?v=gaTvJNa_IUc
-[gt2]: https://www.youtube.com/watch?v=0m092CAYQLs
-[gt2-jam]: https://youtu.be/0m092CAYQLs?t=879
-
-Trapp is a great player but a somewhat chaotic teacher: the videos are
-casual and conversational rather than tight presentations.
-
-### Part 1
-
-- The sequence point. In the key of E you know the open E chord; the next
-  letter in C-A-G-E-D is D, so the D shape is the next E up the neck. The
-  order itself is just the order of the octave regions along the neck,
-  which comes from the tuning (see "The octave-shape defense").
-
-- He says knowing how the shapes connect along the neck gives freedom for
-  chord and melody ideas. But he plays some nifty examples and immediately
-  follows with "that's just triads." It is.
-
-- He demonstrates playing a chord progression in a compact position on the
-  neck. The answer is triads.
-
-Verdict: the classic unreliable narrator. The rhetorical framing is CAGED;
-the execution is triads. The user's guess is that, if pressed, Trapp would
-say "triads are CAGED," which is framing 4, the substitution that leaves
-only the name (see "How proponents define the kernel"). He doesn't think
-rigorously about the boundary between CAGED and not-CAGED. An honest
-narrator, but an unreliable one.
-
-### Part 2
-
-- Trapp opens by saying he wants to clarify things because "this is getting
-  waaaaay too out of control," presumably in response to confused comments
-  or debates. The clarifications aren't very on-topic.
-
-- Several revolve around the naming ("an E-shaped A chord"). After playing
-  the five shapes for a C chord: "Yes, that spells out CAGED, which is a
-  clever little name that somebody came up with. Little did they know that
-  they were going to confuse the living shit out of the entire guitar
-  community for years and years to come."
-
-- The user's reading of the confusion (an inference): commenters weren't
-  sure how to apply the sequence outside the key of C, perhaps assuming
-  the "first" chord must be the C shape. In E, the first chord is the
-  E-shaped E. The likely source is the naming overload: there are E chords
-  and there are E shapes. Trapp's fix is to write the sequence twice
-  (CAGEDCAGED), so you can start at any letter and read off the order up
-  the neck. Surprising, since CAGED is usually taken to be simple; it
-  apparently throws some people for a loop.
-
-- He then trips over the naming himself: "... an A-shaped G ... sorry,
-  D ... I hate this fucking thing. It's confusing because it's a
-  letter-shape but you're in another chord." His way out is to refer to
-  the chords as I, IV, and V: a good idea, and not CAGED.
-
-- He then jams for a few minutes ([at 14:39][gt2-jam]): superb Nashville
-  soloing, with no visible CAGED grips; intervals and triads throughout.
-  Caveat: this can't rule out CAGED as a mental map (framing 2), since
-  visualization isn't visible on video. That makes the visual-map defense
-  untestable this way, which is a weakness of the defense, not of the
-  observation.
-
-Significance:
-
-- A prominent proponent finds the vocabulary confusing, for himself and
-  for his audience, and abandons it mid-lesson for scale-degree names.
-  This qualifies the claim in "Talking vs. thinking" that CAGED names work
-  in conversation.
-
-- Like Davids, the lesson ends with triads doing the work under a CAGED
-  banner.
-
-## Case study: Molly Miller
-
-Cursory review, and treated as done-enough at that level. The user skimmed
-parts of her 90-minute YouTube video explaining CAGED.
-
-- All happy path. Unlike some of Justin Sandercoe's early YouTube videos,
-  which freely admit that some barred cowboy chords aren't playable, Miller
-  glosses over the difficulties.
-
-- The material is pitched at beginners, but she plays voicings no beginner
-  could manage (e.g., a barred G shape). That is the transfer-premise
-  problem, hidden by a player for whom the hard shapes are easy.
-
-## Case study: Jofsess
-
-Dustin Jofsess
-    - https://www.youtube.com/watch?v=3NINqKWr_NE
-    - Points out the obvious: bar cowboy chords are mostly not playable.
-    - Promise to show the "practical CAGED shapes".
-    - But the shapes are just triads or 4-string triad stacks.
-
-## Case study: Guitar Noise (Hackett)
-
-Two Guitar Noise articles by Hackett, one on CAGED's history and one on
-its importance. Notes are the user's, from reading the articles and
-checking the cited primary sources. A good illustration of sloppy
-thinking on CAGED's behalf.
-
-### The history article
-
-Source: [The History of the CAGED System][h-gn].
-
-- Step 1, the tuning appeal. Hackett implies CAGED is a product of
-  standard tuning. Every guitar pedagogy is such a product, so this can't
-  distinguish CAGED from anything. The most charitable reading, that the
-  shapes are discovered rather than invented, is the octave-shape defense,
-  and it turns against him: whatever the tuning supplies belongs to every
-  method (see "The octave-shape defense").
-
-- Step 2, predecessors. Lang, Barnes, Django, and Hendrix.
-
-  - Lang and Barnes: the user checked both methods; neither has anything
-    CAGED-like (details under "History").
-
-  - Hendrix: "He never learned 'the CAGED system' since it hadn't really
-    been defined yet in his lifetime, but the triadic, shape-shifting logic
-    running through his rhythm playing is the same pattern." Triads don't
-    need CAGED, and neither did Hendrix. This is the same move seen in
-    "CAGED at advanced levels": triad playing gets claimed for CAGED.
-
-- Step 3, the 1975 Guitar Player piece on Keith Allen. A real precedent,
-  but a muddled one: seven scale patterns, labeled for readers who know
-  some chords, not driven by barring the open chords. It anticipates only
-  the narrowest form of CAGED (details under "History").
-
-- Steps 4-5, The Guitar Poster (1980) and Fretboard Logic (1983). The
-  poster is a CAGED precedent inside a general theory reference.
-  Fretboard Logic is full-blown CAGED, and makes the same tuning appeal
-  as Hackett (details under "History").
-
-Pattern: the article pads the lineage. The two oldest names don't hold
-up; Hendrix is triads; the first real precedent (1975) is partial. The
-history that survives starts in the mid-1970s, as the "History" section
-already concluded.
-
-### The importance article
-
-Source: [Why Is the CAGED System So Important?][h-gn2].
-
-Hackett concedes the definition problem: "One problem I've run into with
-CAGED, is that it's taught in so many different ways" (see critique 11).
-
-He offers three explainers as good examples. None adds anything beyond
-the standard presentation:
-
-- [Klaus Crow, What Is the CAGED System][h-kc1]: the typical framing.
-  Convert the five open chords to bar chords and use the shapes as a
-  visual map of the neck (framings 1 and 2).
-
-- [Klaus Crow, The 5 Major Scale CAGED Shapes][h-kc2]: the five position
-  patterns, well presented. They don't depend on CAGED (see "Position
-  patterns").
-
-- [Applied Guitar Theory, CAGED Guitar Theory System][h-agt]: another
-  typical presentation.
-
-He claims three benefits.
-
-1. CAGED shortens the learning curve.
-
-   The comparison that matters is CAGED's own-content against the
-   own-content of major triads, not a full triad course. (A full course,
-   with minor, diminished, and augmented triads, is more material.) On
-   that comparison it's not clear which is easier to learn; a tentative
-   lean toward triads:
-
-   - The shapes are tiny and modular.
-
-   - They are very playable, so the reward is immediate: any major chord,
-     up and down the neck. CAGED doesn't deliver that to a beginner (the
-     user's own experience).
-
-   - While teaching the 9 (or 12) major triad shapes, the material can
-     show that they're embedded in every open chord the student already
-     knows. So triads also build on prior knowledge, which is the on-ramp
-     CAGED claims as its own.
-
-   Tentative verdict: the two are about equally easy to teach and
-   memorize. But triads give far more immediate practical and theory
-   gains, while CAGED keeps the student in the open-chord mentality they
-   arrived with. Triads open up possibilities; CAGED keeps banging the
-   same drum. A short learning curve isn't unique to CAGED, and what's at
-   the end of the curve matters more.
-
-2-3. CAGED applies theory to the guitar from a guitar-thinking
-   perspective (two points combined). True enough, but the
-   guitar-centrism is the source of the trouble:
-
-   - It limits the own-content. CAGED offers few practical ways to play
-     many chords. A triad framework gives a great deal of neck-traversing
-     power with simple, closely related fingerings: learn the major
-     shapes, and the minor shapes follow easily; diminished and augmented
-     are small variations. CAGED also teaches little about chord tones.
-     Wrapping scale patterns around the octave shapes does supply chord and
-     scale tones, but those position patterns aren't CAGED; they exist and
-     can be taught without it. See "CAGED vs. a triad system."
-
-   - It limits extension. Intermediate and advanced theory never drops
-     triads as a building block and reference point, but has almost no
-     use for CAGED framing. See "CAGED at advanced levels."
-
-Pattern: the benefits are real but not distinctive. Triads share the
-short learning curve, and the guitar-centric framing is what keeps CAGED
-small.
+  - Research:
+    - Nisbett and Wilson, "Telling More Than We Can Know" (1977).
+    - Experts' explanations are often reconstructed after the fact.
+    - Unreliable narration is the normal case for experts, not a slight.
+    - People are poor at reporting the processes behind their own skilled
+      behavior.
 
 ## Generative systems vs. CAGED labels
 
@@ -1952,19 +1834,6 @@ and makes a historical argument (11) that nobody else makes. Hess's piece
 covers similar ground but is thinner and more of a sales pitch. The Gear
 Forum thread has the most nuanced back-and-forth, including defenders who
 count CAGED as one tool among several.
-
-## Gaps
-
-- Unreadable during research: the Guitar9 column series (404), the
-  jazzguitar.be and JustinGuitar forums (403), and Reddit (fragments via
-  mirror sites only). For the Guitar9 columns only titles and search
-  snippets were seen.
-
-- No videos watched. No Rick Beato statement on CAGED found.
-
-- No academic critique found. A 2023 University of Surrey PhD thesis on
-  fretboard navigation in jazz improvisation (James Dean) came up; its
-  conclusions are unknown.
 
 ## Overall verdict
 
