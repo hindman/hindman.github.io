@@ -14,6 +14,12 @@ excerpt: >
 
   # Essay material
     ## TODO
+    ## Relatively weak critiques of CAGED
+      ### CAGED is not well-specified
+      ### CAGED shapes are unplayable and does not cover all strings
+      ### CAGED covers only major chords and the major scale
+    ## Topics CAGED lessons tend not to emphasize
+      ### Chord construction and chord tones
   # Research
     ## Guitar Player Magazine 1975: Blue Bear School
     ## Case study: Paul Davids
@@ -25,8 +31,12 @@ excerpt: >
     ## Case study: Dustin Hofsess
     ## Case study: Guthrie Trapp
     ## Case study: Chris Sherland: CAGED system pros and cons
+    ## Case study: Molly Miller: CAGED system explained
+    ## Case study: Pickup Music: Triads and CAGED
     ## Case study: Alex Farran: CAGED System Survival Guide
-    ## Case study: __
+    ## Case study: Tommaso Zillio: CAGED scale system bad
+    ## Case study: Tom Hess: CAGED hurts guitar playing
+    ## Case study: Lindy Day: Why I Don't Teach the CAGED System
   # RAW MATERIAL: OLD STUFF
     ## Post form
     ## Post outline
@@ -39,7 +49,6 @@ excerpt: >
     ## How proponents define the kernel
     ## CAGED vs. a triad system
       ### Both systems to use chord voicings to visualize the neck
-      ### Triad system (user's statement)
       ### CAGED, framing 2 (visual map), stated as strictly
       ### Where the strict statement goes soft
       ### The steelman's departure: reassigning tones
@@ -51,9 +60,6 @@ excerpt: >
       ### Bottom line
       ### Familiar framework vs. familiar connections
       ### Inversion vs. the CAGED sequence
-    ## The major-only problem
-    ## Is CAGED systematic?
-      ### Candidate criteria
       ### Coverage gaps
     ## The transfer premise
       ### The defense, and what it gives up
@@ -70,12 +76,6 @@ excerpt: >
       ### Terminology
       ### Why they align with the octave shapes
       ### Why this suits CAGED
-    ## The critiques
-      ### Sources
-      ### Problems with CAGED
-      ### How the field divides
-    ## Overall verdict
-    ## Kernel-definition sources
 
 -->
 
@@ -101,41 +101,87 @@ fretwork script:
 
 ## Relatively weak critiques of CAGED
 
-CAGED is not clearly specified:
-  - After my research I would describe this as true and not-true.
+### CAGED is not well-specified
 
-  - Not true: core content:
-    - Among good YouTube educators, the main CAGED material is consistent and
-      well defined.
-    - The system provides a visual map for the fretboard:
-      - It defines 5 regions.
-      - Named by the major chord shapes in that region.
-      - Organized around octave shapes.
+Main conclusion:
+  - This critique is common:
+    - My early planning for the essay emphasized it.
+  - After my research I would describe this as only partly true.
 
-  - True: boundaries:
-    - The boundary between what is and is-not CAGED is overly expansive.
-    - Some claims:
-      - Octave shapes are CAGED.
-      - Triads are CAGED.
-      - 3NPS are CAGED.
+Core CAGED content is clearly specified:
+  - Among good YouTube educators, core content is consistent and well defined.
+  - The system provides a visual map for the fretboard:
+    - It defines 5 regions.
+    - Named by the major chord shapes in that region.
+    - Organized around octave shapes.
 
-The shapes are unplayable:
-  - The good CAGED lessons communicate this explicitly.
-  - Barred cowboy chords is not how anyone defines CAGED: it is merely the
-    explanatory narrative.
-  - Good lessons treat it as a visual map of the neck.
-  - CAGED is an organizational/visualization system.
-  - The unplayability of some shapes is a consideration:
-    - If an alternative system could deliver what CAGED delivers via playable
-      shapes, that would be a plus factor.
-    - But unplayability of the major shapes in each CAGED region is not a
-      decisive problem.
+But CAGED is not well bounded:
+  - Here advocates vary in their claims.
+  - The errors are mainly ones of expansiveness:
+    - Often in response to critiques of CAGED, people will claim that the
+      system includes (or even is) other music theory.
 
-CAGED covers only major chords:
-  - Not true under the visual map interpretation.
+  - Examples of things claimed to be CAGED:
+    - Octave shapes.
+    - Triads.
+    - 3NPS.
 
-CAGED does not cover all strings for all chords:
-  - Not true under the visual map interpretation.
+### CAGED shapes are unplayable and does not cover all strings
+
+Unplayability of the shapes is perhaps the most common critique:
+  - My early thinking and analysis for this piece.
+  - I spent a lot of time thinking about playability and string coverage for
+    major chord and the other qualities.
+  - One can bolster CAGED by using all 6 strings for the major shapes:
+    - This works.
+    - And the shapes are playable by intermediate guitarists.
+  - With other qualities, playability and string-coverage worsen.
+
+But the critiques are over-emphasized:
+  - Among good CAGED educators:
+    - The bar chord framing is merely an explanatory narrative.
+    - The shapes are clearly meant as a visual map:
+      - A way to organize the fretboard.
+    - Playability issues are emphasized.
+    - Teachers suggest several practical subsets.
+  - Once one admits that the shapes are visualization aids, full string
+    coverage is achieved (see the Pickup Music CAGED diagram, for example).
+
+So unplayability is not fatal for CAGED:
+  - But playability of a system's shapes is still a valid criterion for
+    comparing two neck-visualization systems.
+  - If an alternative system could help students visualize/organize the neck
+    via highly playable shapes, that would be a plus factor.
+
+### CAGED covers only major chords and the major scale
+
+The logic here is similar to the unplayability issue:
+  - If CAGED is a visualization system, it can include all chords.
+  - And it can be a visual reference for all kinds of other music theory:
+    - Chords of any kinds.
+    - Scales of any kind.
+  - So the major-only issue is not true in any strict sense.
+
+That said, CAGED visualization is root-centric:
+  - That means there are 5 vertically-oriented neck regions.
+  - Some music theory components fit that really well: pentatonics.
+  - But others fit much less well: see Zillio and Hess critiques of the CAGED
+    scale system.
+
+So the major-centric aspec of CAGED is not fatal, but it could be a factor
+when comparing it to an alternative sytem for neck visualization.
+
+## Topics CAGED lessons tend not to emphasize
+
+### Chord construction and chord tones
+
+This makes sense:
+  - The CAGED pedagogy starts with the familiar:
+    - Known open-chord shapes.
+  - So chord construction and tones are not needed at first.
+  - It some lessons those topics never appear.
+  - But in the better lessons, they do eventually crop up:
+    - Expecially when the shapes are broken down into smaller subsets.
 
 # Research
 
@@ -513,6 +559,86 @@ YouTube comments:
   - But it cannot be true: a system cannot claim all of music theory as its
     own property.
 
+## Case study: Molly Miller: CAGED system explained
+
+Source:
+  - The CAGED system for guitar explained
+  - Molly Miller
+  - https://www.youtube.com/watch?v=-nphFK6HFjY
+
+Summary:
+  - The video is long and aimed a beginners needing a lot of hand holding.
+  - I did not watch it all, but sampled some topics to get the gist.
+  - Miller's presentation is well organized and reasonable -- but bloated.
+  - She admits when some bar shapes are impractical and suggests subsets.
+    - In shorter videos, her presentation of CAGED glosses over that.
+    - But I cannot say that her handling of the topic is unreasonable here.
+  - Each major section of the video focuses painstakingly on one shape.
+  - The last section connects the shapes across the neck:
+    - It does this by focusing on roots.
+
+## Case study: Pickup Music: Triads and CAGED
+
+Source:
+  - Mastering triad shapes on the guitar: Applying the CAGED system
+  - Julia Mahncke
+  - https://www.pickupmusic.com/blog/mastering-triad-shapes-on-the-guitar-applying-the-caged-system
+  - Mahncke is a journalistic and musician.
+    - The article seems to be a promo product.
+    - The featured lesson package is from Molly Miller, an instructor
+      affiliated with Pickup Music -- at least that's my assumption.
+
+Article opens by noting common guitar learning mistakes:
+  - Learning scales without knowing how they are related.
+  - Building up a random collection of chord shapes.
+  - Learning new skills in bits and pieces without having a big picture.
+
+The promise:
+  - "Learning the CAGED system means you'll understand how chords are
+    constructed and how chord and scale shapes are related to one another."
+
+Step 1: diagram of the CAGED system:
+  - Shows chord shapes and neck diagrams in key of C.
+  - Very effective presentation of a lot of information.
+
+  - Rows:
+    - One row per letter in CAGED.
+    - Each row gets its own color.
+
+  - First batch of 3 columns:
+    - Shape:
+      - The CAGED shape.
+      - With colored line connecting the chord tones (R, 3, 5).
+    - Major pentatonic scale:
+      - Scale tones.
+      - With the chord line/coloring still visible.
+    - Major scale:
+      - Same idea, but with the full major scale.
+
+  - Second batch of 3 columns:
+    - Repeats the first 3 columns.
+    - But displays the info on full guitar necks.
+
+Step 2: triads:
+  - The change in focus is abrupt.
+  - We went from the nice CAGED diagram -- where some of its elements (eg
+    chord/scale tones) might not be fully understood yet by a beginner reading
+    the article -- to a different topic: triads.
+  - The section explains how triads are constructed, the four qualities, etc.
+  - A routine explanation, neither terrible nor great.
+  - Then it explains inversions.
+
+Step 3: connecting CAGED to triads:
+  - Article explains that the C-shape is a connected set of triads.
+  - Then switches to discussing how to learn triads on string sets.
+  - Then it says that CAGED can help with learning those triads by providing
+    visual references via the octave shapes of the roots.
+  - What CAGED is adding to the triad learning program is never explained.
+  - Ends with assertions that CAGED helps you:
+    - Visualize triad shapes and memorize them quicker.
+    - Understand music theory.
+    - Understand how triads are connected to chords and scales.
+
 ## Case study: Alex Farran: CAGED System Survival Guide
 
 Source:
@@ -521,7 +647,7 @@ Source:
   - https://www.youtube.com/watch?v=v8bNsQhYYP0
 
 Summary:
-  - Excellent lesson: explains CAGED very clearly.
+  - Excellent lesson (best I found): explains CAGED very clearly.
   - Focuses on which subsets of the shapes are the most practical.
   - Incorporates the capo as a teaching device.
   - Good musical exercise: "Hey Joe" in each position (has all needed chords).
@@ -580,7 +706,7 @@ Problems with CAGED scales:
     - Might be true?
 
 CAGED system useful as a bridge;
-  
+
   - Between pentatonic scales -- themselves aligned with the 5 octave regions
     -- and the diatonic/modal scales.
 
@@ -650,7 +776,7 @@ Source:
   - Why I Don't Teach the CAGED System
   - Premier Guitar, 2023
   - https://www.premierguitar.com/lessons/caged/why-i-don-t-teach-the-caged-system
-  
+
 Summary:
   - Strange essay.
   - Does not answer the title question.
@@ -670,14 +796,6 @@ Summary:
   - But then he suggests chord inversions as another scaffolding:
     - But isn't this different: it's teaching a new thing.
     - Rest of essay rambles about a musical example.
-
-## Summary observations
-
-CAGED lessons tend not to discuss chord tones:
-  - Until they start breaking the shapes down into triads.
-
-CAGED lessons tend not to discuss how chords are constructed:
-  - The shapes chords are a given.
 
 # RAW MATERIAL: OLD STUFF
 
@@ -1418,73 +1536,6 @@ Saying a voicing "lives in the A region" is a location label, not an
 operation. Inversion grows with the chord; the sequence stays fixed at
 the five shapes.
 
-## The major-only problem
-
-CAGED starts with major chords, just as the triad system does. The base
-case is clean: all five open major shapes are playable on six strings
-(032010, 002220, 200232, 022100, 320003). Other qualities are derived by
-altering those shapes, also as with triads. The problem is that the
-derivation gives uneven results.
-
-- A, E, D: convert to minor easily. Am, Em, and Dm are standard cowboy
-  chords.
-
-- C: Cm in cowboy form (e.g., x31013) is playable but not easy. It's
-  rarely seen, though not impossible or unheard of. C diminished in cowboy
-  form doesn't work.
-
-- G: the most problematic [not sure about that: full Cm voicing in CAGED
-  thinking is very tough too]. An open Gm voicing exists, 310033 (G Bb D G D
-  G), and it's playable, but not easily, and it isn't a standard cowboy chord.
-  Barred up the neck it's a no-go: an index bar on strings 4-3, a note one
-  fret up on string 5, and three notes three frets up on non-adjacent strings
-  6, 2, and 1. In practice, a movable Gm means converting to the E shape. The
-  G Shape has no usable movable minor form.
-
-Contrast with the triad system: the same operation, uniform results.
-Lowering the 3rd gives minor, and lowering the 5th as well gives
-diminished, on every string set and inversion, and each result is a
-playable three-note grip. In CAGED the same operation must move every
-doubled tone in a larger shape, so playability varies shape by shape
-(see "CAGED vs. a triad system").
-
-## Is CAGED systematic?
-
-Working thesis: CAGED is not very systematic. It lacks coherence, resists
-precise specification, and has no clear boundaries.
-
-Scoping the claim: the narrow version is quite systematic. Five shapes, a
-fixed order, and placement set by the root: two teachers working from that
-will produce the same result. The charge holds against the broad version.
-The sharper claim is that CAGED is either precise or substantial, never
-both. Scoping it this way also blocks the defense that CAGED is just five
-shapes.
-
-### Candidate criteria
-
-- Specifiable: could it be written down so two teachers produce the same
-  thing? The narrow version passes. The broad one fails: authors disagree on
-  where each shape's scale pattern begins and ends (critique 11).
-
-- Generative: is the content produced by a rule, or just listed? The shapes
-  are listed. They're a historical accident of which open chords happen to
-  be easy, not derived from a principle. 3NPS fingerings and the interval
-  approach both come from a single rule. This criterion goes to whether
-  CAGED is a system at all or just a collection of shapes.
-
-- Uniform: does it treat all cases alike? No. It covers major chords only,
-  the minor versions of the shapes vary in how playable they are, and the
-  scale patterns mix two and three notes per string.
-
-- Bounded: is it clear what's inside and outside? Not for the broad version,
-  as in MacLennan's "not even 1 percent of what it actually is."
-
-- Consistent mapping: do the five regions hold up across different
-  material? Pentatonic boxes map onto the shapes cleanly, major-scale
-  patterns less so, and the regions overlap anyway.
-
-- Exhaustive: does it cover the neck? Not as chord shapes. See below.
-
 ### Coverage gaps
 
 Three of the five shapes leave out strings in their usual forms:
@@ -1971,51 +2022,4 @@ pattern the lowest fret holds the 7th, below the root). What organizes
 each pattern is its root and octave layout, which is the positional
 principle again. This supports the earlier conclusion that the CAGED label
 on the scale patterns is borrowed credit.
-
-## Overall verdict
-
-Even at its most minimal, defensible framing (a vocabulary for talking
-about octave shapes and the voicings that fit them), CAGED is weak tea.
-Simple phrasing like "an E in position 7" does the same work without
-claiming a "system."
-
-Is there a modest beginner value to concede? On scrutiny, no. Candidates:
-
-- The "aha" that shapes repeat up the neck: real, but triads tied to
-  cowboy chords deliver the same one (move the top three strings of an
-  open D).
-
-- E- and A-shape bar chords: every method teaches them.
-
-- A learning sequence: triads have one too; the chunking advantage already
-  collapsed.
-
-- Popularity (abundant free material, shared jargon): a social fact about
-  CAGED, not value in the method.
-
-A better concession: grant the need, dispute the solution. CAGED's
-popularity reveals a real beginner need, a map of the neck that grows out
-of what students already know. The need is genuine and CAGED addresses it;
-the argument is that triads meet it better. That keeps the post fair
-without crediting CAGED with value the analysis can't find.
-
-## Kernel-definition sources
-
-- [Wikipedia, Bar chord: CAGED System][wp]
-- [D'Addario, What is the CAGED System?][dad]
-- [Stringjoy, Using the CAGED System][sj]
-- [Premier Guitar, The Guitarist's Guide to the CAGED System][pgg]
-- [Pickup Music, What is the CAGED system][pum]
-- [Guitar Chalk, What is the CAGED system][gc]
-- [Pickup Music, triads and CAGED][put]
-- [TrueFire, Chord Navigator: CAGED Triads][tf]
-
-[wp]: https://en.wikipedia.org/wiki/Bar_chord#CAGED_System
-[dad]: https://www.daddario.com/the-lesson-room/guitar/guitarists-guide-to-the-caged-system/
-[sj]: https://stringjoy.com/caged-system
-[pgg]: https://www.premierguitar.com/the-guitarists-guide-to-the-caged-system
-[pum]: https://www.pickupmusic.com/blog/what-is-the-caged-system
-[gc]: https://www.guitarchalk.com/what-is-the-caged-system/
-[put]: https://www.pickupmusic.com/blog/mastering-triad-shapes-on-the-guitar-applying-the-caged-system
-[tf]: https://truefire.com/c1011
 
