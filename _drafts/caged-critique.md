@@ -99,6 +99,44 @@ fretwork script:
     - Other keys.
     - Other command-line options.
 
+## Relatively weak critiques of CAGED
+
+CAGED is not clearly specified:
+  - After my research I would describe this as true and not-true.
+
+  - Not true: core content:
+    - Among good YouTube educators, the main CAGED material is consistent and
+      well defined.
+    - The system provides a visual map for the fretboard:
+      - It defines 5 regions.
+      - Named by the major chord shapes in that region.
+      - Organized around octave shapes.
+
+  - True: boundaries:
+    - The boundary between what is and is-not CAGED is overly expansive.
+    - Some claims:
+      - Octave shapes are CAGED.
+      - Triads are CAGED.
+      - 3NPS are CAGED.
+
+The shapes are unplayable:
+  - The good CAGED lessons communicate this explicitly.
+  - Barred cowboy chords is not how anyone defines CAGED: it is merely the
+    explanatory narrative.
+  - Good lessons treat it as a visual map of the neck.
+  - CAGED is an organizational/visualization system.
+  - The unplayability of some shapes is a consideration:
+    - If an alternative system could deliver what CAGED delivers via playable
+      shapes, that would be a plus factor.
+    - But unplayability of the major shapes in each CAGED region is not a
+      decisive problem.
+
+CAGED covers only major chords:
+  - Not true under the visual map interpretation.
+
+CAGED does not cover all strings for all chords:
+  - Not true under the visual map interpretation.
+
 # Research
 
 ## Guitar Player Magazine 1975: Blue Bear School
@@ -1045,30 +1083,9 @@ So both systems are like this schematic:
   - many voicing alternatives =>
   - visual reference map for the full neck
 
-### Triad system (user's statement)
-
-- Define it precisely and compactly.
-
-- Rule:
-
-  - Pick a key/root (e.g., C).
-
-  - On each set of three contiguous strings, find the 1-3-5 chord tones.
-
-  - Those are your triad inversions.
-
-  - Learn that small library of movable shapes for each chord quality: major,
-    minor, etc.
-
-Anyone fluent in it would know a lot of useful, playable material. Not
-everything about music (no system offers that), but a massive advantage
-over their prior self.
-
 ### CAGED, framing 2 (visual map), stated as strictly
 
-Framings 5 (unclear), 4 (not true: the Shapes aren't fully triadic), and 3
-(not CAGED-specific) are set aside. Framing 1 is the truest kernel; 2 is
-the more robust. Framing 2 stated narrowly:
+Framing 2 stated narrowly:
 
 - Pick a root (e.g., C) and a chord quality.
 
@@ -1117,6 +1134,10 @@ the more robust. Framing 2 stated narrowly:
   output is playable by construction.
 
 ### The steelman's departure: reassigning tones
+
+[This line of argument isn't very strong. CAGED is teaching moveable shapes,
+so focusing on voicing trouble in open position is missing the point. Every
+system faces this kind of problem near the nut.]
 
 The steelmanned CAGED above rests on a noteworthy departure from both the
 triad system and typical CAGED teaching.
