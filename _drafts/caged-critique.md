@@ -14,18 +14,19 @@ excerpt: >
 
   # Essay material
     ## TODO
-    ## Research
-      ### Guitar Player Magazine 1975: Blue Bear School
-      ### Case study: Paul Davids
-      ### Case study: Eddie Lang
-      ### Case study: Hackett: history of CAGED
-      ### Case study: Hackett: Why Is the CAGED System So Important?
-      ### Case study: Keith Wyatt:
-      ### Case study: Justin Sandercoe: CAGED Shape Logic
-      ### Case study: Dustin Hofsess
-      ### Case study: Guthrie Trapp: CAGED in crisis
-      ### Case study: Chris Sherland: CAGED system pros and cons
-      ### Case study: Alex Farran: CAGED System Survival Guide
+  # Research
+    ## Guitar Player Magazine 1975: Blue Bear School
+    ## Case study: Paul Davids
+    ## Case study: Eddie Lang
+    ## Case study: Hackett: history of CAGED
+    ## Case study: Hackett: Why Is the CAGED System So Important?
+    ## Case study: Keith Wyatt
+    ## Case study: Justin Sandercoe: CAGED Shape Logic
+    ## Case study: Dustin Hofsess
+    ## Case study: Guthrie Trapp
+    ## Case study: Chris Sherland: CAGED system pros and cons
+    ## Case study: Alex Farran: CAGED System Survival Guide
+    ## Case study: __
   # RAW MATERIAL: OLD STUFF
     ## Post form
     ## Post outline
@@ -69,21 +70,18 @@ excerpt: >
       ### Terminology
       ### Why they align with the octave shapes
       ### Why this suits CAGED
-    ## Corrections to initial assumptions
     ## The critiques
-    ## How the field divides
+      ### Sources
+      ### Problems with CAGED
+      ### How the field divides
     ## Overall verdict
-    ## Sources
+    ## Kernel-definition sources
 
 -->
 
 # Essay material
 
 ## TODO
-
-Research.
-  - Find the main critics and review
-    ...
 
 Create a workable outline.
 
@@ -101,9 +99,9 @@ fretwork script:
     - Other keys.
     - Other command-line options.
 
-## Research
+# Research
 
-### Guitar Player Magazine 1975: Blue Bear School
+## Guitar Player Magazine 1975: Blue Bear School
 
 Source:
   - https://www.castaliapub.com/origins-of-the-c-a-g-e-d-system/
@@ -121,7 +119,7 @@ Summary:
   - The program is indeed CAGED, with scales wrapped around the 5 shapes.
   - The system was not called CAGED, but was displayed in this order: EDCAG.
 
-### Case study: Paul Davids
+## Case study: Paul Davids
 
 Source:
   - The Truth About the CAGED System
@@ -200,7 +198,7 @@ clarifies the terminology awkwardness a bit:
     I'm looking for. The names are just for those who want to learn the shapes
     as a reminder.
 
-### Case study: Eddie Lang
+## Case study: Eddie Lang
 
 Source:
   - Eddie Lang Guitar Method
@@ -227,7 +225,7 @@ Lang says the book is indended for advanced players:
   - His easier book, Fingerboard Harmony, is similar in spirit: it has a
     strong orientation toward teaching a complete music theory grounding.
 
-### Case study: Hackett: history of CAGED
+## Case study: Hackett: history of CAGED
 
 Source:
   - The History of the CAGED system
@@ -282,7 +280,7 @@ Step 4: 1983: Fretboard Logic: Bill Edwards:
   - It begins with the 5 open chord forms.
   - Then describes barring the chords to make other chords.
 
-### Case study: Hackett: Why Is the CAGED System So Important?
+## Case study: Hackett: Why Is the CAGED System So Important?
 
 Source:
   - Why is the CAGED System so important?
@@ -307,7 +305,7 @@ Hackett claims three benefits.
   - CAGED is a guitar-centric view of music theory.
     - "Knowing it unlocks some of the guitar’s mystery."
 
-### Case study: Keith Wyatt:
+## Case study: Keith Wyatt
 
 Source:
   - Blues licks and the CAGED system. Keith Wyatt: What I learned at GIT
@@ -328,7 +326,7 @@ Summary:
         against which all of the other melodic and harmonic stuff can be
         found.
 
-### Case study: Justin Sandercoe: CAGED Shape Logic
+## Case study: Justin Sandercoe: CAGED Shape Logic
 
 Source:
   - Justin Sandercoe
@@ -354,7 +352,7 @@ The CAGED System:
     - He notes that same barred shapes are awkward.
     - And he emphasizes that you can modify in the usual ways.
 
-### Case study: Dustin Hofsess
+## Case study: Dustin Hofsess
 
 Source:
   - CAGED Made Easy: The 3 Shapes Pros Actually Use
@@ -371,7 +369,7 @@ I did not review the full video in depth:
   - The advice is sensible too.
   - But calling this advice "CAGED" is incoherent, in my view.
 
-### Case study: Guthrie Trapp: CAGED in crisis
+## Case study: Guthrie Trapp
 
 Sources:
   - Guthrie Trapp
@@ -448,7 +446,7 @@ Part 2 is where things become a bit absurd:
           travsersing a web of mastered triad shapes than working with the
           large shapes/positions that are the focus of CAGED.
 
-### Case study: Chris Sherland: CAGED system pros and cons
+## Case study: Chris Sherland: CAGED system pros and cons
 
 Source:
   - Chris Sherland
@@ -477,7 +475,7 @@ YouTube comments:
   - But it cannot be true: a system cannot claim all of music theory as its
     own property.
 
-### Case study: Alex Farran: CAGED System Survival Guide
+## Case study: Alex Farran: CAGED System Survival Guide
 
 Source:
   - CAGED System Survival Guide! Everything you need to know + Musical examples! Chords, Triads & Scales
@@ -499,6 +497,149 @@ Summary:
     - Thus breaking fretboard down into usable chunks.
     - Within each region, a large major voicing sits.
     - Other musical knowledge can be related to those regions.
+
+## Case study: Tommaso Zillio: CAGED scale system bad
+
+Source:
+  - Tommaso Zillio (was a student of Tom Hess).
+  - Why the CAGED scale system is bad for you][z]
+  - https://www.musictheoryforguitar.com/whythecagedscalesystemsucks.html
+
+Focused narrowly on the scale system.
+
+"There are other methods to visualize the fretboard that allow you more
+freedom of expression and at the same time are easier to learn."
+
+Problems with CAGED scales:
+
+  - Do not integrate well with arpeggios:
+    - I believe him, but he doesn't explain specific problems/solutions.
+    - This weakness leads toward CAGED-oriented players to use more scalar
+      playing -- and fewer arpeggios.
+
+  - Works only with major:
+    - Not convincing.
+
+  - Inferior to 3NPS:
+    - More regularized system.
+    - Less position bound:
+      - This is valid.
+      - The 3NPS system has 7 scales shapes.
+      - They slice diagonally [but only a little].
+      - The guitar itself (frets and the mechanics of bar chords) has some
+        design bias favoring vertical regions.
+        - CAGED reinforces that bias.
+        - 3NPS, having more shapes, with diagonal orientation, thus with
+          multiple crossing each vertical psotion, seems more condusive to
+          horizontal dynamic movement.
+
+  - The patterns are more difficult to memorize:
+    - Must remember 2 vs 3 notes.
+    - 3NPS is fully regular.
+
+  - Cannot be easily extended to other scales:
+    - Not explained well.
+    - Might be true?
+
+CAGED system useful as a bridge;
+  
+  - Between pentatonic scales -- themselves aligned with the 5 octave regions
+    -- and the diatonic/modal scales.
+
+  - This is a sharp point:
+    - Tracks my experience.
+    - Focuses on the core idea of CAGED: the octave regions.
+
+CAGED is not consistently defined:
+
+  - Zillio calls it inconsistency, but I would describe it as overly
+    expansionist.
+
+  - "I have seen teaching the octaves on the fretboard and calling it 'the
+    CAGED system'. It is not"
+
+  - "In a book whose author will remain anonymous I have seen the
+    3-notes-per-string patterns as 'a variation of the CAGED system'."
+
+  - "Lots or people like 'the CAGED system', but each of them is rooting for
+    something different."
+
+## Case study: Tom Hess: CAGED hurts guitar playing
+
+Source:
+  - 7 Ways The CAGED System Hurts Your Guitar Playing
+  - Tom Hess
+  - https://tomhess.net/WhyTheCAGEDSystemHurtsYourGuitarPlaying.aspx
+
+Problem #1: The CAGED system makes it harder to develop your guitar speed
+  - Hess is convincing: explains the alt picking issues well.
+
+Problem #2: You Will Have A Harder Time FLUENTLY Improvising Guitar Solos
+Using The Entire Fretboard
+  - Explanation is not convincing.
+  - It dwells on 5 vs 7 scale patterns.
+
+Problem #3: Your Guitar Solos Will All Tend To Sound The Same
+  - Confined to vertical regions.
+  - Not explained too well, but the gist seems right:
+    - Guitar encourages vertical thinking.
+    - CAGED reinforces that.
+    - Diagonal patterns encourages variations from that mindset.
+
+Problem #4: It Will Be Harder For You To Creatively Use Arpeggios In Your Guitar Solos
+  - Similar to Zillio.
+  - Valid argument.
+
+Additional problem: not as easy to teach:
+  - Five patterns for 7-note scales.
+  - Teaching 7 patterns offers students a clearer visualization for each mode.
+
+Problem #5: Using CAGED Makes Playing Guitar With Emotion Much Harder
+  - Not convincing: argument that CAGED is major-only (not valid).
+
+Problem #6: CAGED Is Not Compatible With Most Other Scales Or Modes
+  - Not convincing: 7 vs 5 and major-only again.
+
+Problem #7: You Will Have A Hard Time Communicating With Other Musicians
+  - Valid.
+  - Certainly true for non-guitarists.
+  - Even true among guitarists: "E-shaped G chord" and similar awkwardness.
+
+## Case study: Lindy Day: Why I Don't Teach the CAGED System
+
+Source:
+  - Lindy Day
+  - Why I Don't Teach the CAGED System
+  - Premier Guitar, 2023
+  - https://www.premierguitar.com/lessons/caged/why-i-don-t-teach-the-caged-system
+  
+Summary:
+  - Strange essay.
+  - Does not answer the title question.
+  - Does not critique CAGED.
+
+  - Explains that CAGED is a scaffolding teaching strategy.
+    - "Instead of directly learning how chords are constructed, students learn
+      chord shapes they’re already familiar with, but move the chord shapes to
+      new locations on the neck."
+
+    - Advantages of the strategy:
+      - Building connections based on known concepts (chord shapes) speeds up
+        learning.
+      - Scaffolding minimizes frustration.
+      - Scaffolding is catered to students who are quick to give up.
+
+  - But then he suggests chord inversions as another scaffolding:
+    - But isn't this different: it's teaching a new thing.
+    - Rest of essay rambles about a musical example.
+
+## Summary observations
+
+CAGED lessons tend not to discuss chord tones:
+  - Until they start breaking the shapes down into triads.
+
+CAGED lessons tend not to discuss how chords are constructed:
+  - The shapes chords are a given.
 
 # RAW MATERIAL: OLD STUFF
 
@@ -1810,85 +1951,6 @@ each pattern is its root and octave layout, which is the positional
 principle again. This supports the earlier conclusion that the CAGED label
 on the scale patterns is borrowed credit.
 
-## Corrections to initial assumptions
-
-- Jens Larsen: no critique of CAGED found. Forum posts say he teaches CAGED
-  shapes alongside the Berklee (Leavitt) and 3NPS fingerings. But his
-  "CAGED" pages are scale diagrams with red roots (see "CAGED at advanced
-  levels").
-
-- Tom Quayle: teaches an interval-based approach, but no explicit rejection
-  of CAGED was found.
-
-- The jazz voice-leading critique (CAGED anchors on roots, not guide tones)
-  did not turn up in writing. It may exist in videos or unreadable forums.
-
-## The critiques
-
-Bracketed tags refer to the sources below.
-
-1. Mixed 2- and 3-notes-per-string fingerings make picking inconsistent and
-   speed harder to build. [Z] [H]
-
-2. Picking is inefficient: the picking hand travels more than needed. [H]
-
-3. Major-chord bias: minor, diminished, augmented, and altered chords are
-   awkward. [Z] [H]
-
-4. Poor fit with arpeggios: the shapes are hard to play cleanly as
-   arpeggios, and the method pushes scale-based playing. [Z] [H] [G9]
-
-5. Doesn't extend to harmonic minor, melodic minor, or exotic scales; each
-   needs a new set of patterns. [Z] [H]
-
-6. Players get stuck in vertical boxes, and solos sound boxed-in.
-   [Z] [H] [G9]
-
-7. Splitting the neck into five regions is arbitrary and doesn't divide it
-   logically. [G9]
-
-8. "Only five patterns" is misleading: you still have to learn where each
-   scale degree sits. [Z]
-
-9. Guitar-only vocabulary. "C shape at the 7th fret" means nothing to other
-   musicians, while terms like triads and drop-2 chords carry over.
-   [H] [PG] [GF]
-
-10. Redundant and commercial: it repackages what the tuning already gives
-    you, and it's marketed as a system to sell books and courses. [GF] [Z]
-
-11. Defined inconsistently, and the claims about famous players are myths:
-    Hendrix predates it, Joe Pass used six patterns, Petrucci plays 3NPS.
-    [Z]
-
-12. As a teaching method it builds dependence on familiar shapes and doesn't
-    by itself produce creativity. [PG]
-
-13. It teaches the neck piecemeal rather than as one unified picture, and the
-    barred G and C shapes are painful and rarely needed by hobby players.
-    [PL]
-
-14. For scale work, thinking in notes is more useful than thinking in
-    shapes. [GF]
-
-## How the field divides
-
-- Technique (1, 2, 5): the most-cited cluster, mainly from sellers of 3NPS
-  methods.
-
-- Musical representation (3, 4, 6, 7, 14): what CAGED can't model well. The
-  strongest arguments.
-
-- Teaching and terminology (8, 9, 12, 13): how it's taught and named.
-
-- Its reputation (10, 11): marketing and myths.
-
-Zillio's is the most complete single critique. He concedes some strengths
-and makes a historical argument (11) that nobody else makes. Hess's piece
-covers similar ground but is thinner and more of a sales pitch. The Gear
-Forum thread has the most nuanced back-and-forth, including defenders who
-count CAGED as one tool among several.
-
 ## Overall verdict
 
 Even at its most minimal, defensible framing (a vocabulary for talking
@@ -1916,23 +1978,7 @@ of what students already know. The need is genuine and CAGED addresses it;
 the argument is that triads meet it better. That keeps the post fair
 without crediting CAGED with value the analysis can't find.
 
-## Sources
-
-- [Z] Tommaso Zillio, [Why the CAGED scale system is bad for you][z]
-- [H] Tom Hess, [7 Ways The CAGED System Hurts Your Guitar Playing][h]
-- [PG] Lindy Day, [Why I Don't Teach the CAGED System][pg], Premier Guitar,
-  2023
-- [PL] Play Guitar! (no author named), [Why Using CAGED Can Get Your Guitar
-  Locked Up][pl]
-- [GF] The Gear Forum, [So let's have this CAGED conversation][gf]
-- [G9] Guitar9 columns, seen as search snippets only: [9 Ways The CAGED
-  System Is Making Things More Confusing For You][g9a], [The CAGED System
-  Literally Cages Your Guitar Playing][g9b], [Guitarists, Don't Get
-  CAGED][g9c] series
-- A defense, for contrast: Jon MacLennan, [What's So BAD About The CAGED
-  System][mm]
-
-Kernel-definition sources:
+## Kernel-definition sources
 
 - [Wikipedia, Bar chord: CAGED System][wp]
 - [D'Addario, What is the CAGED System?][dad]
@@ -1943,7 +1989,6 @@ Kernel-definition sources:
 - [Pickup Music, triads and CAGED][put]
 - [TrueFire, Chord Navigator: CAGED Triads][tf]
 
-[pd]: https://www.youtube.com/watch?v=L-0c5QTQ8Q0
 [wp]: https://en.wikipedia.org/wiki/Bar_chord#CAGED_System
 [dad]: https://www.daddario.com/the-lesson-room/guitar/guitarists-guide-to-the-caged-system/
 [sj]: https://stringjoy.com/caged-system
@@ -1952,13 +1997,4 @@ Kernel-definition sources:
 [gc]: https://www.guitarchalk.com/what-is-the-caged-system/
 [put]: https://www.pickupmusic.com/blog/mastering-triad-shapes-on-the-guitar-applying-the-caged-system
 [tf]: https://truefire.com/c1011
-[z]: https://www.musictheoryforguitar.com/whythecagedscalesystemsucks.html
-[h]: https://tomhess.net/WhyTheCAGEDSystemHurtsYourGuitarPlaying.aspx
-[pg]: https://www.premierguitar.com/lessons/caged/why-i-don-t-teach-the-caged-system
-[pl]: https://playguitar.com/using-caged-can-get-your-guitar-locked-up/
-[gf]: https://thegearforum.com/threads/so-lets-have-this-caged-conversation.8995/page-3
-[g9a]: https://www.guitar9.com/node/5891
-[g9b]: https://www.guitar9.com/node/6848
-[g9c]: https://www.guitar9.com/columnist1046.html
-[mm]: https://www.jonmaclennan.com/blog/what-s-so-bad-about-the-caged-system-for-guitar
 
