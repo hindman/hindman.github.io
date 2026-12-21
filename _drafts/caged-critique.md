@@ -24,8 +24,8 @@ excerpt: >
       ### Case study: Justin Sandercoe: CAGED Shape Logic
       ### Case study: Dustin Hofsess
       ### Case study: Guthrie Trapp: CAGED in crisis
-        #### Video 1
-        #### Video 2
+      ### Case study: Chris Sherland: CAGED system pros and cons
+      ### Case study: Alex Farran: CAGED System Survival Guide
   # RAW MATERIAL: OLD STUFF
     ## Post form
     ## Post outline
@@ -82,12 +82,13 @@ excerpt: >
 ## TODO
 
 Research.
-  - Trapp
-  - Farran: https://www.youtube.com/watch?v=v8bNsQhYYP0
   - Find the main critics and review
     ...
 
 Create a workable outline.
+
+  - CAGED: the most confused system
+    - Neither defenders nor critics make much sense.
 
 fretwork script:
   - Create a proper test suite.
@@ -372,79 +373,132 @@ I did not review the full video in depth:
 
 ### Case study: Guthrie Trapp: CAGED in crisis
 
-Sources: [The CAGED System explained for guitar][gt1] and [part 2][gt2]
-(YouTube). Notes are the user's, from watching the videos.
+Sources:
+  - Guthrie Trapp
+  - The CAGED System Explained For Guitar, parts 1 and 2
+  - https://www.youtube.com/watch?v=gaTvJNa_IUc
+  - https://www.youtube.com/watch?v=0m092CAYQLs
 
-[gt1]: https://www.youtube.com/watch?v=gaTvJNa_IUc
-[gt2]: https://www.youtube.com/watch?v=0m092CAYQLs
+Summary findings:
 
+  - Trapp is a great player.
+  - But a chaotic teacher: the videos are casual and conversational rather
+    than tight presentations.
 
-Trapp is a great player but a somewhat chaotic teacher: the videos are
-casual and conversational rather than tight presentations.
+  - Part 1 is fairly typical discussion of CAGED by Trapp:
+    - Not a formal lesson.
+    - But he conveys the gist.
+  - Part 2 appears to a be a response to at least some view confusion:
+    - He doesn't clarify the trouble.
+    - It appears to relate to the confusing terminology of CAGED.
 
-#### Video 1
+  - Trapp epitomizes the tendency to blur CAGED and triads:
+    - For him, triads are inherent in the system.
+    - He often frames his discussion as advocacy for CAGED, but both his
+      explanations and his musical illustrations boil down to playing triads.
+    - One also much triad usage in his improv during these videos.
 
-- The sequence point. In the key of E you know the open E chord; the next
-  letter in C-A-G-E-D is D, so the D shape is the next E up the neck. The
-  order itself is just the order of the octave regions along the neck,
-  which comes from the tuning (see "The octave-shape defense").
+    - The rhetorical framing is CAGED; the execution is triads.
 
-- He says knowing how the shapes connect along the neck gives freedom for
-  chord and melody ideas. But he plays some nifty examples and immediately
-  follows with "that's just triads." It is.
+  - Overview:
+    - A prominent proponent finds the vocabulary confusing, for himself and
+      for his audience, and abandons it mid-lesson for scale-degree names.
+    - Like Davids, the lesson ends with triads doing the work under a CAGED
+      banner.
 
-- He demonstrates playing a chord progression in a compact position on the
-  neck. The answer is triads.
+Part 2 is where things become a bit absurd:
 
-Verdict: the classic unreliable narrator. The rhetorical framing is CAGED;
-the execution is triads. The user's guess is that, if pressed, Trapp would
-say "triads are CAGED," which is framing 4, the substitution that leaves
-only the name (see "How proponents define the kernel"). He doesn't think
-rigorously about the boundary between CAGED and not-CAGED. An honest
-narrator, but an unreliable one.
+  - As noted, he is responding to user confusion over part 1.
 
-#### Video 2
+  - [07:52] That's an E chord C shape. But I hate the way that it's the C
+    shape and you're talking about the E chord. That's confusing the shit out
+    of people.
 
-- Trapp opens by saying he wants to clarify things because "this is getting
-  waaaaay too out of control," presumably in response to confused comments
-  or debates. The clarifications aren't very on-topic.
+  - After playing a C chord using the shapes, in CAGED order:
+    - [10:44] Yes, that spells out CAGED, which is a very clever little name
+      that somebody came up with. Little did they know that they were going to
+      confuse the living shit out of the entire guitar community for years and
+      years and years and years to come and make a lot more work for somebody
+      like me that's trying to simplify everything. Okay, so bear with me,
+      friends.
 
-- Several revolve around the naming ("an E-shaped A chord"). After playing
-  the five shapes for a C chord: "Yes, that spells out CAGED, which is a
-  clever little name that somebody came up with. Little did they know that
-  they were going to confuse the living shit out of the entire guitar
-  community for years and years to come."
+  - While trying to demonstrate playing a chord progression, naming chords and
+    shapes as he goes, Trapp's frustration with CAGED terminology becomes
+    stark:
 
-- The user's reading of the confusion (an inference): commenters weren't
-  sure how to apply the sequence outside the key of C, perhaps assuming
-  the "first" chord must be the C shape. In E, the first chord is the
-  E-shaped E. The likely source is the naming overload: there are E chords
-  and there are E shapes. Trapp's fix is to write the sequence twice
-  (CAGEDCAGED), so you can start at any letter and read off the order up
-  the neck. Surprising, since CAGED is usually taken to be simple; it
-  apparently throws some people for a loop.
+    - [14:21] So now I'm in G, but I'm in the D-shape. So now here's my
+      D-shape. The 4-chord C is the C-shape. [Correcting himself.] I'm sorry,
+      the G-shape. A-shape, G. [Again correcting.] Sorry, D. See, I hate this
+      fucking thing. The way it's confusing because it's a letter shape, but
+      you're in another key. You're in another chord. So it's really stupid.
 
-- He then trips over the naming himself: "... an A-shaped G ... sorry,
-  D ... I hate this fucking thing. It's confusing because it's a
-  letter-shape but you're in another chord." His way out is to refer to
-  the chords as I, IV, and V: a good idea, and not CAGED.
+    - Trapp resolves the problem by referring to the chords in the progression
+      via I, IV, and V.
+      - Great idea!
+      - But it's not CAGED -- it's core music theory.
 
-- He then jams for a few minutes ([at 14:39]): superb Nashville
-  soloing, with no visible CAGED grips; intervals and triads throughout.
-  Caveat: this can't rule out CAGED as a mental map (framing 2), since
-  visualization isn't visible on video. That makes the visual-map defense
-  untestable this way, which is a weakness of the defense, not of the
-  observation.
+  - He then plays for a few minutes
+    - Initially playing the chord progression at every neck position, and in
+      different keys.
+    - Later he transitions to arpeggios and then soloing ideas:
+      - He attributes it to CAGED.
+      - But:
+        - The triads jump through the video screen.
+        - Also, the movement across the next is super fluid -- much more like
+          travsersing a web of mastered triad shapes than working with the
+          large shapes/positions that are the focus of CAGED.
 
-Significance:
+### Case study: Chris Sherland: CAGED system pros and cons
 
-- A prominent proponent finds the vocabulary confusing, for himself and
-  for his audience, and abandons it mid-lesson for scale-degree names.
-  This qualifies the claim in "Talking vs. thinking" that CAGED names work
-  in conversation.
+Source:
+  - Chris Sherland
+  - https://www.youtube.com/watch?v=rgSdciFNmGs
 
-- Like Davids, the lesson ends with triads doing the work under a CAGED
-  banner.
+A logical description and critique:
+  - Some CAGED shapes are tough to bar fully.
+  - Buried inside (or nearly inside) every CAGED shapes are several small, but
+    complete major chords -- the triads.
+  - Not only is that more chord voicing options.
+  - But those triad shapes are easily transormed into minor chords.
+  - By contrast, the actual CAGED shapes fail such transformations and/or
+    become even more impractical to play than their major siblings.
+  - Sherland says he is not a CAGED hater:
+    - Good system to get guitar players "on the bus."
+    - "But it is not a holistic system."
+
+Sherland's critique does not land well because he is too timid:
+  - When commenters defend CAGED against the problems he raises, his reply is
+    to agree that the system is good-but-limited.
+  - That gives away too much.
+
+YouTube comments:
+  - Frequent reply: "But CAGED *is* triads".
+  - That's the escape hatch.
+  - But it cannot be true: a system cannot claim all of music theory as its
+    own property.
+
+### Case study: Alex Farran: CAGED System Survival Guide
+
+Source:
+  - CAGED System Survival Guide! Everything you need to know + Musical examples! Chords, Triads & Scales
+  - Alex Farran
+  - https://www.youtube.com/watch?v=v8bNsQhYYP0
+
+Summary:
+  - Excellent lesson: explains CAGED very clearly.
+  - Focuses on which subsets of the shapes are the most practical.
+  - Incorporates the capo as a teaching device.
+  - Good musical exercise: "Hey Joe" in each position (has all needed chords).
+
+  - Spends time explaining extensions of the topic:
+    - Creating other chords relative to the major shapes.
+    - Discusses how triads sit within the CAGED regional map.
+
+  - Farran summarizes CAGED as a useful organizational tool:
+    - Provides octave-based regions, and their ordering.
+    - Thus breaking fretboard down into usable chunks.
+    - Within each region, a large major voicing sits.
+    - Other musical knowledge can be related to those regions.
 
 # RAW MATERIAL: OLD STUFF
 
