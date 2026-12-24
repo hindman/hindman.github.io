@@ -9,12 +9,14 @@ excerpt: >
 
 <!-- TOC
 
+  # TODO
+  # Outline
+    ## Opening
   # Essay material
-    ## TODO
-    ## Opening: outline
     ## CAGED defined
       ### Typical framing
       ### Octaves are the driver of CAGED
+    ## Critiques: listed
     ## Relatively weak critiques of CAGED
       ### CAGED is not well-specified
       ### CAGED shapes are unplayable and does not cover all strings
@@ -55,9 +57,7 @@ excerpt: >
 
 -->
 
-# Essay material
-
-## TODO
+# TODO
 
 Create a workable outline.
 
@@ -72,7 +72,9 @@ fretwork script:
     - Other keys.
     - Other command-line options.
 
-## Opening: outline
+# Outline
+
+## Opening
 
 CAGED is ubiquitous, the default next step after open chords.
 
@@ -81,8 +83,8 @@ A quick sketch of the usual framing.
 Critiques exist online, but are very much in the minority:
   - CAGED shapes are unplayable.
   - CAGED covers only major chords or only the major scale.
-  - Hinders clear communication: guitar centric and awkward naming.
   - Shredders complaint: CAGED is worse for speed, scales, arpeggios.
+  - Hinders clear communication: guitar centric and awkward naming.
 
 Defenders are quick to reply and make various moves:
   - Dismissal: some defenders dismiss rather than engage, either as
@@ -99,40 +101,13 @@ The debate that does happen is mostly confused on both sides:
 Both sides would do better to start from what the best teachers already say:
 CAGED is a visual map, not a set of chords to play. That reading takes the
 sting out of the most common critiques. It also sets a limit the defenders
-often miss: a map organizes musical knowledge, but it doesn't own it.
+often miss: a map organizes musical knowledge, but does not own it.
 
 This post will assess the effectiveness of that map compared to an an obvious
 alterantive: one that knits together a grid of simple chords shapes across the
 fretboard -- triads.
 
-## Critiques: listed
-
-Full list:
-
-  - Poorly defined or loosely bounded
-  - Rarely compared with alternative systems
-  - Full barre shapes are unplayable
-  - Doesn't cover all strings
-  - Major chords and major scale only
-  - Shapes get worse for other chord qualities
-  - Scale patterns are harder to memorize than 3NPS
-  - Worse for speed and picking mechanics
-  - Five patterns for seven-note scales, so modes are harder to see
-  - Doesn't extend to other scales
-  - Weak for arpeggios, which pushes players toward scalar playing
-  - Ties playing to vertical positions, so solos sound the same
-  - Harder to improvise across the whole neck
-  - Harder to play with emotion
-  - Awkward naming
-  - Gets in the way of talking with other musicians
-  - Guitar-specific rather than general theory
-  - A less effective way to teach triads
-  - Teaches big shapes first and modular pieces second
-  - Focuses on roots and neglects chord construction and chord tones
-  - No inversion skill
-  - Makes the familiar the framework rather than a stepping stone
-  - CAGED regions are an unprincipled frame for triads.
-  - No focus on voice movement.
+# Essay material
 
 ## CAGED defined
 
@@ -173,6 +148,35 @@ core consists of the octave shapes.
     - The 5 open-chords are simply the ones that align with those octaves.
     - The 5 chords are one of many types of musical knowledge that can be
       attached to an octave-based system.
+
+## Critiques: listed
+
+Full list:
+
+  - Poorly defined or loosely bounded
+  - Rarely compared with alternative systems
+  - Full barre shapes are unplayable
+  - Doesn't cover all strings
+  - Major chords and major scale only
+  - Shapes get worse for other chord qualities
+  - Scale patterns are harder to memorize than 3NPS
+  - Worse for speed and picking mechanics
+  - Five patterns for seven-note scales, so modes are harder to see
+  - Doesn't extend to other scales
+  - Weak for arpeggios, which pushes players toward scalar playing
+  - Ties playing to vertical positions, so solos sound the same
+  - Harder to improvise across the whole neck
+  - Harder to play with emotion
+  - Awkward naming
+  - Gets in the way of talking with other musicians
+  - Guitar-specific rather than general theory
+  - A less effective way to teach triads
+  - Teaches big shapes first and modular pieces second
+  - Focuses on roots and neglects chord construction and chord tones
+  - No inversion skill
+  - Makes the familiar the framework rather than a stepping stone
+  - CAGED regions are an unprincipled frame for triads.
+  - No focus on voice movement.
 
 ## Relatively weak critiques of CAGED
 
