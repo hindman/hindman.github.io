@@ -12,6 +12,13 @@ excerpt: >
   # TODO
   # Outline
     ## Opening
+    ## CAGED defined
+    ## CAGED assessed: triads as a valid comparison
+    ## CAGED assessed: the argument
+    ## CAGED assessed: remaining stuff
+    ## CAGED assessed: raw material (ordering the logic)
+    ## Personal experience
+    ## Conclusion
   # Essay material
     ## CAGED defined
       ### Typical framing
@@ -138,58 +145,274 @@ What CAGED is not:
   - But it cannot claim ownership.
   - This reading of CAGED keeps the system well defined and bounded.
 
-## The remaining sections
+## CAGED assessed: triads as a valid comparison
 
 If CAGED is a visual map, is it a good one?
-  - The question is implicitly comparative -- good compared to what?
+  - The question makes sense only in comparative tersm.
+  - Good compared to what?
 
-  - Triads are a suitable alternative -- call it the Triad System:
-    - Like CAGED we begin with some major chord shapes.
-    - Note: focus is on close triads.
-    - Our shapes are not organized by octaves.
+Triads are suitable alternative:
+  - Call it the Triad System.
+  - Like CAGED we begin with some major chord shapes.
+    - Specifically, the close major triads.
+  - And those shapes have organization:
+    - Not organized by octaves like CAGED shapes.
     - Rather they are organized in two ways:
       - Horizontally: 3 inversion on each string set.
       - Vertically: in stacks:
         - Overlapping close triads covering all 6 strings.
         - These stacks organize the neck into 3 diagonal neck regions.
 
-  - The full network of close triads created a neck-spanning grid to organize
-    the neck. As with CAGED, this full network of chord shapes provides a map.
-  - And the map serves as a reference points to what the other parts of music
+Collectively, the chord shapes create visual map:
+  - The full network of close triads spans the full neck.
+  - This network can be viewed as a map.
+  - The map provides reference points, reliative to which other parts of music
     theory can be expressed.
-  - And the goal of all of that -- as with CAGED -- is to teach students that
-    visual map so that they can play chords in many ways up and down the neck,
-    and do the same for arpeggios, solos, and so forth.
+    - Octaves.
+    - Arpeggios.
+    - Scales.
+    - Etc.
 
-  - So the CAGED system and the Triad System are structurally similar:
-    - Similar goals.
-    - Similar tactics to get there.
+So the CAGED system and the Triad System are structurally similar:
+  - Similar goals for students:
+    - Get them unstuck from open position.
+    - Teach multiple ways to voice chords across the entire neck.
+    - By extension, do the same for arpeggios, solos, etc.
+  - Similar strategy to get there.
+    - From chord shapes to a visual map of the neck.
+
+## CAGED assessed: the argument
+
+Modular versus monolithic.
+  - Both systems start with major chords.
+  - Triads are minimalistic: 3 note chords.
+  - CAGED shapes and their octave-based regions are large 6-string structures.
+
+A dozen playable voicings:
+  - The core units of the Triad System are a practical, playable chord voicings.
+  - Teaching those shapes is foundational to the system -- practically step 1.
+
+A handful of containers:
+  - CAGED structures vary in their practicality: some playable, some barely.
+  - If CAGED is mainly intended as a visual/organizational system,
+    non-playability of its core entities is not fatal.
+  - But the difference is nonethless relevant in an assessment:
+    - A CAGED education can eventually arrive at the highly practialy triad
+      voicings:
+      - This is done by decomposing the containers into triads or small triad
+        stacks (eg, the C-form played on the inner 4 strings).
+    - But the information necessarily comes later, and with less pedagogical
+      prioritization.
+      - The good CAGED lessons always reach triads in some fashion.
+      - But most CAGED material (the medium and low quality stuff) never gets
+        there.
+      - Even a poor triad lesson lacks that problem.
+
+Chord construction as a skill:
+  - A triad lesson teaches chord construction and chord tones directly:
+    - The triad is defined as 1 + 3 + 5.
+    - It's tough to imagine even a bad triad lesson omitting that.
+  - Of course, good CAGED lesson should do the same:
+    - Namely, point out that all of the fretted notes in a CAGED shape are the
+      same three notes or chord tones.
+  - Again, the distinction is relevant for assessment:
+    - It's the difference between teaching a core piece of knowledge upfront
+      and with emphasis (how to build a major chord).
+    - Verses teaching the fact that you can, convert know open chords into
+      moveable voicings that can be played across the neck.
+      - Under the CAGED teaching strategy, chord tones and chord construction
+        can be, and frequently are, deferred and/or de-emphasized.
+
+Inversion as a skill:
+  - A triad lesson teaches chord inversion as as skill.
+    - Typical lesson starts with a root position major triad: `1 3 5`.
+    - And the second step is usually to find the other two inversions on the
+      same string set.
+  - A CAGED education simply omits inversion as a concept:
+    - The shapes themselves are not inversions of each other.
+    - Inversion is not required to teach CAGED and the subject is rarely
+      mentioned in CAGED lessons, even good ones that I focused my research
+      on.
+  - That difference is a real point of contrast between the two systems:
+    - In a triads system inversion is a general tool in the student's kit.
+      - Any chord can be inverted, not just triads.
+      - Triad lessons vary in how strongly they emphasize that point.
+      - But inversion as a method is ubiquitous in triad teaching.
+    - And no nobody disputes the value of understanding and using inversion in
+      an ongoing musical education.
+
+Chord alteration as a skill.
+  - A triad lesson moves to the other qualities by moving one chord tone:
+    - Minor: lower the 3rd.
+    - Diminished: lower the 3rd and 5th.
+    - Augmented: raise the 5th.
+    - The teaching emphasizes a chord's voices and the ability to move them.
+
+  - The technique works across the board in a consistent manner:
+    - Every major triad can be modified simply to create the other 3 qualities.
+      - Every major has a min, dim and aug counterpart nearby.
+    - And the resulting voicings are all playable.
+
+  - CAGED can do the same:
+    - Good lessons alter the shapes (Sandercoe: "modify in the usual ways").
+    - But the big shapes take alteration poorly:
+      - Some become harder to play, or fall apart.
+      - The workable versions tend to be the small pieces inside the shapes.
+
+Same notes, different maps.
+  - The comparison so far has focused on each system's shapes and skills taught.
+  - Now we turn to how the system's organize the shapes into a neck-spanning map.
+
+  - First note that both system are necessarily built from the same atoms:
+    - Triads and CAGED all rely on the same `1 3 5` covering the fretboard.
+    - Inside a diagram of triad stacks, for example, one can also see every
+      CAGED form.
+      - `fretwork sets 1 3 5 1 3 5`.
+      - Indeed, some CAGED teachers (Sandercoe) introduce the CAGED method
+        (barring open chords) by first having the student find and write all
+        of the notes in an F chord across the neck.
+  
+  - So neither system covers anything the other lacks.
+    - Coverage cannot settle the comparison.
+    - Nor can claims that one system contains the other.
+
+  - The difference lies in how each organizeds those notes into units:
+    - That is, the organizing concepts laid on top of the same facts.
+    - The question becomes: which cut makes the better map?
+
+## CAGED assessed: remaining stuff
+
+How each system cuts the neck: CAGED's five vertical regions vs. string sets plus
+diagonal stacks. CAGED regions are an arbitrary frame for triads, so this is where
+"poorly suited to triads" lands.
+
+  - Yes, a good CAGED lesson can teach the student all 12 major triad
+    voicings.
+    - This fact leads some CAGED defenders to claim that CAGED *is* triads.
+    - But as we've noted, that's too expansive.
+    - CAGED can organize music theory; it cannot own it.
+
+  - But the triad procedure in CAGED is indirect:
+    - The student is shown or finds the triads inside the larger structures.
+
+  - And the CAGED organizational scheme is poorly suited to triads:
+    - The most coherent/consistent triad scheme organizes them by string set
+      (horizontally) and by stacks (diagonally).
+    - The triads within the CAGED forms have no strong rhyme or reason.
+      - They are found, not derived in a principled way that aligns well with
+        triads.
+
+  - The CAGED forms are less well suited for triads because the forms
+    themselves are not fully triadic:
+    - The structures consist of a mix of triads and 3-string power chords.
+
+Concession: vertical, octave-based organization is built into the guitar, and
+CAGED fits positional scales better. A triad map takes in the root octaves as
+attached facts.
+  - I'm not certain CAGED "fits positional scales better" is very true or
+    strong.
+  - Again, CAGED forms and triads consist of the same atoms.
+  - Adding a positional scale to either system is the same procedure:
+    - Find a position of interest.
+    - Then add the missing scale tones to the nearby `1 3 5` that either
+      system provides.
+    - It's the same step of adding music theory knowledge to the system's
+      reference points.
+
+What each map holds well: arpeggios as adjustments to triads, then scales, then
+position-boundness.
+
+## CAGED assessed: raw material (ordering the logic)
+
+The comparison, in sequential order:
+
+  - How the shapes join into a map: string sets + diagonal stacks vs vertical
+    octave regions. CAGED regions are an arbitrary frame for triads.
+    Concession: octave/vertical organization is real, and a triad map takes it
+    in as an attached fact.
+
+  - What the map holds well: scales, arpeggios, position-boundness. Use the
+    framing "how well it holds attached knowledge", not "what CAGED lacks".
+
+  - Names: triad vocabulary comes from theory, CAGED names come from familiar
+    open chords. This ties back to 2. It's where "the familiar as framework"
+    and portability both land.
+
+  - Payoff: CAGED is a less effective way to teach triads (maybe save it for
+    the conclusion).
+
+The comparison points, grouped by axis:
+
+  - Building blocks
+    - Small and modular vs big and broken down (big shapes first)
+    - Playability: all triads playable vs CAGED shapes uneven
+    - Voicings per quality: 12 vs 5
+    - Other qualities (min, dim, aug): triads stay clean; CAGED shapes get worse
+    - String coverage: both cover all strings (concede)
+    - The familiar as the framework vs as a stepping stone
+
+  - What the system teaches
+    - Generating rule: chord tones + string sets vs open forms + alteration
+    - Role of chord tones: the foundation vs supporting facts (focus on roots)
+    - Inversion: a core, reusable skill vs out of scope
+    - Voice movement as the route to other qualities
+    - Summary contrast: methods vs facts
+    - Payoff: CAGED is a less effective way to teach triads
+
+  - Map orientation
+    - 5 vertical regions vs 3 horizontal string sets + 3 diagonal stacks
+      - Both systems consist of the same raw facts: 1 3 5 everwhere.
+      - See `fretwork sets 1 3 5 1 3 5`: it contains the CAGED shapes.
+      - The difference lies in the pedagogy: the organizational concepts laid
+        on top of those raw facts.
+
+    - Tied to positions: solos sound alike; harder to use the whole neck
+    - CAGED regions are an arbitrary frame for triads
+    - Root-centric fit with 7-note scales: 5 patterns, so modes are harder to
+      see
+    - Arpeggios: weak, which pushes players toward scalar playing
+    - Concession: vertical octave organization is built into the guitar; a triad
+      map includes root octaves; positional scales fit fine
+
+  - Portability
+    - Awkward naming
+    - Gets in the way of talking with other musicians
+    - Guitar-specific vs general theory vocabulary
 
 Compare the two systems on four axes:
 
-  1. Building blocks: small and modular versus big and decomposed. Triads
-     start with playable 3-note shapes and build up, while CAGED starts with
-     big shapes and breaks them into pieces. Playability comes back here. Lead
-     with this axis, because it's the central contrast and the others follow
-     from it.
+  - Building blocks: small and modular versus big and decomposed. Triads start
+    with playable 3-note shapes and build up, while CAGED starts with big
+    shapes and breaks them into pieces. Playability comes back here. Lead with
+    this axis, because it's the central contrast and the others follow from
+    it.
 
-  2. What the system teaches: chord tones and construction as the generating
-     rule, inversion as a skill you can reuse, and voice movement for getting
-     to other chord qualities. CAGED teaches its shapes as facts; triads teach
-     methods.
+  - What the system teaches: chord tones and construction as the generating
+    rule, inversion as a skill you can reuse, and voice movement for getting
+    to other chord qualities. CAGED teaches its shapes as facts; triads teach
+    methods.
 
-  3. Map orientation: five vertical regions versus three horizontal string
-     sets plus diagonal stacks. This covers being bound to positions, the
-     guitar's built-in vertical bias, and why CAGED regions are an arbitrary
-     frame for triads. The root-centric fit with 7-note scales belongs here
-     too.
+  - Map orientation: five vertical regions versus three horizontal string sets
+    plus diagonal stacks. This covers being bound to positions, the guitar's
+    built-in vertical bias, and why CAGED regions are an arbitrary frame for
+    triads. The root-centric fit with 7-note scales belongs here too.
 
-  4. Portability: awkward guitar-specific names versus universal theory
-     vocabulary. Naming and communication finally land here.
+    - Concede that vertical, root-centric, octave-based organization is a
+      useful one. It is inherent to the physical structure of guitar. So a
+      triad program would necessarily include the root octaves -- as attached
+      facts to the map. And positional scale patterns have no inherent
+      conflict with a triad-centrered visual map.
 
-Personal experience.
+  - Portability: awkward guitar-specific names versus universal theory
+    vocabulary. Naming and communication finally land here.
 
-Conclusion.
+## Personal experience
+
+...
+
+## Conclusion
+
+...
 
 # Essay material
 
@@ -769,6 +992,16 @@ Since becoming fluent in triads:
     even more because:
     - Inversion, string sets, and stack are not position-bound.
     - You begin to move around the fretboard more fluidly.
+
+  - Seeing modular triads everywhere on the neck was freeing:
+    - Rather than switching among positions in a root-centric way.
+    - I started seeing many small options nearby.
+    - The voice-movement that triads emphasizes also makes you see that the
+      next chord in a progression often requires little more than adjusting
+      one or two strings. eg, an Am chord can switch to an F chord by moving E
+      to E -- and leaving the other two voices as-is. A full chord progression
+      can be played with tiny voice movements. And those same voicing
+      maneuvers work across the fretboard. 
 
 # Research
 
