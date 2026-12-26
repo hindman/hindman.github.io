@@ -1,0 +1,348 @@
+#! /usr/bin/env python
+
+'''
+Generates two SVG diagrams of the CAGED system in C.
+
+Both diagrams have three columns -- roots, chord shape, major scale -- and
+color-code the five CAGED shapes (C, A, G, E, D).
+
+  - caged-regions-c.svg: one row per shape, each in its own fretboard box.
+  - caged-necks-c.svg: all five shapes on one unified neck per column.
+
+Strings are vertical (low E on the left); frets run downward from the nut.
+Both diagrams use the same string spacing. The necks get taller frets: with
+equal frets, the necks looked squashed next to the regions diagram.
+'''
+
+import argparse
+import sys
+from pathlib import Path
+
+# ---------------------------------------------------------------------------
+# Music data.
+# ---------------------------------------------------------------------------
+
+# Open-string pitch classes, low E to high E.
+TUNING = [4, 9, 2, 7, 11, 4]
+
+# Degree labels for C major, keyed by pitch class.
+DEGREES = {0: 'R', 2: '2', 4: '3', 5: '4', 7: '5', 9: '6', 11: '7'}
+
+# Palette: a subset of Okabe-Ito (colorblind-friendly), assigned so that
+# adjacent shapes (which meet on the neck) stay distinct under simulated
+# protanopia, deuteranopia, and tritanopia.
+SHAPES = [
+    # name, color, chord frets (low E to high E; None = not played),
+    # scale window (lowest fret, highest fret)
+    dict(name='C', color='#009E73', chord=[None, 3, 2, 0, 1, 0], window=(0, 3)),
+    dict(name='A', color='#E69F00', chord=[None, 3, 5, 5, 5, 3], window=(2, 6)),
+    dict(name='G', color='#0072B2', chord=[8, 7, 5, 5, 5, 8], window=(4, 8)),
+    dict(name='E', color='#D55E00', chord=[8, 10, 10, 9, 8, 8], window=(7, 10)),
+    dict(name='D', color='#56B4E9', chord=[None, None, 10, 12, 13, 12], window=(9, 13)),
+]
+
+
+def degree(string, fret):
+    return DEGREES.get((TUNING[string] + fret) % 12)
+
+
+def chord_notes(shape):
+    # List of (string, fret) for the chord shape, low E to high E.
+    return [(s, f) for s, f in enumerate(shape['chord']) if f is not None]
+
+
+def root_notes(shape):
+    return [(s, f) for s, f in chord_notes(shape) if degree(s, f) == 'R']
+
+
+def scale_notes(shape):
+    lo, hi = shape['window']
+    return [
+        (s, f)
+        for s in range(6)
+        for f in range(lo, hi + 1)
+        if degree(s, f) is not None
+    ]
+
+
+# ---------------------------------------------------------------------------
+# Drawing primitives.
+# ---------------------------------------------------------------------------
+
+FONT = "font-family='Helvetica Neue, Helvetica, Arial, sans-serif'"
+INK = '#222222'
+GRID = '#9a9a9a'
+SCALE_FILL = '#333333'
+DOT_R = 10
+
+# Geometry. Fret spacing differs by diagram (see module docstring).
+STRING_SP = 26
+FRET_SP = 40
+NECK_FRET_SP = 50
+
+
+def text_color(hex_color):
+    # Black or white label, whichever reads better on the fill.
+    r, g, b = (int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    lum = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    return '#000' if lum > 0.45 else '#fff'
+
+
+def dot(out, x, y, colors, label):
+    # A note dot. Several colors means the note is shared by adjacent
+    # shapes: draw it split horizontally, with the lower-fret shape's color
+    # on top (colors arrive in SHAPES order, which runs up the neck).
+    if len(colors) == 1:
+        out.append(f"<circle cx='{x}' cy='{y}' r='{DOT_R}' fill='{colors[0]}'/>")
+    else:
+        c1, c2 = colors[:2]
+        out.append(
+            f"<path d='M{x - DOT_R},{y} A{DOT_R},{DOT_R} 0 0 1 {x + DOT_R},{y} Z' "
+            f"fill='{c1}'/>"
+        )
+        out.append(
+            f"<path d='M{x - DOT_R},{y} A{DOT_R},{DOT_R} 0 0 0 {x + DOT_R},{y} Z' "
+            f"fill='{c2}'/>"
+        )
+    out.append(
+        f"<circle cx='{x}' cy='{y}' r='{DOT_R}' fill='none' stroke='#fff' "
+        f"stroke-width='1.2'/>"
+    )
+    # For split dots, use the darker half to pick the label color.
+    tc = '#fff' if any(text_color(c) == '#fff' for c in colors) else '#000'
+    out.append(
+        f"<text x='{x}' y='{y + 4}' text-anchor='middle' font-size='11.5' "
+        f"font-weight='700' fill='{tc}' {FONT}>{label}</text>"
+    )
+
+
+def polyline(out, points, color, width=2.8):
+    pts = ' '.join(f'{x},{y}' for x, y in points)
+    out.append(
+        f"<polyline points='{pts}' fill='none' stroke='{color}' "
+        f"stroke-width='{width}' stroke-linejoin='round' stroke-linecap='round'/>"
+    )
+
+
+def text(out, x, y, s, size, weight=400, fill=INK, anchor='middle', extra=''):
+    out.append(
+        f"<text x='{x}' y='{y}' text-anchor='{anchor}' font-size='{size}' "
+        f"font-weight='{weight}' fill='{fill}' {extra} {FONT}>{s}</text>"
+    )
+
+
+class Fretboard:
+    """
+    Geometry for a vertical fretboard: top-left corner at (x, y), showing
+    `rows` fret spaces starting at fret `first` (first=1 means the nut is
+    drawn and open strings sit above it). Each fret space is `fs` tall.
+    """
+
+    def __init__(self, x, y, first, rows, fs=FRET_SP):
+        self.x, self.y = x, y
+        self.first, self.rows = first, rows
+        self.fs = fs
+
+    @property
+    def width(self):
+        return 5 * STRING_SP
+
+    @property
+    def height(self):
+        return self.rows * self.fs
+
+    def sx(self, string):
+        return self.x + string * STRING_SP
+
+    def fy(self, fret):
+        # Center of the fret space; open strings sit just above the nut.
+        if fret == 0:
+            return self.y - DOT_R - 4
+        return self.y + (fret - self.first + 0.5) * self.fs
+
+    def pos(self, note):
+        s, f = note
+        return self.sx(s), self.fy(f)
+
+    def draw_grid(self, out):
+        x0, y0, w, h = self.x, self.y, self.width, self.height
+        for i in range(self.rows + 1):
+            y = y0 + i * self.fs
+            out.append(
+                f"<line x1='{x0}' y1='{y}' x2='{x0 + w}' y2='{y}' "
+                f"stroke='{GRID}' stroke-width='1'/>"
+            )
+        for s in range(6):
+            x = self.sx(s)
+            out.append(
+                f"<line x1='{x}' y1='{y0}' x2='{x}' y2='{y0 + h}' "
+                f"stroke='{GRID}' stroke-width='1'/>"
+            )
+        if self.first == 1:
+            out.append(
+                f"<rect x='{x0 - 0.5}' y='{y0 - 3.5}' width='{w + 1}' height='4' "
+                f"fill='{INK}'/>"
+            )
+
+    def draw_muted(self, out, shape):
+        for s, f in enumerate(shape['chord']):
+            if f is None:
+                text(out, self.sx(s), self.y - 9, '×', 12, fill='#555')
+
+
+# ---------------------------------------------------------------------------
+# Layers. Each takes a list of shapes and a fretboard and draws onto it.
+# Notes shared by more than one shape get split-color dots.
+# ---------------------------------------------------------------------------
+
+def owners(shapes, notes_fn):
+    # Map (string, fret) -> list of shape colors that include that note.
+    result = {}
+    for shape in shapes:
+        for note in notes_fn(shape):
+            result.setdefault(note, []).append(shape['color'])
+    return result
+
+
+def draw_layer(out, board, shapes, kind):
+    line_fn = root_notes if kind == 'roots' else chord_notes
+    for shape in shapes:
+        polyline(out, [board.pos(n) for n in line_fn(shape)], shape['color'])
+
+    colored = owners(shapes, line_fn)
+    if kind == 'scale':
+        scale = set()
+        for shape in shapes:
+            scale.update(scale_notes(shape))
+        for note in sorted(scale - set(colored)):
+            dot(out, *board.pos(note), [SCALE_FILL], degree(*note))
+
+    for note, colors in colored.items():
+        dot(out, *board.pos(note), colors, degree(*note))
+
+
+# ---------------------------------------------------------------------------
+# Page layout.
+# ---------------------------------------------------------------------------
+
+COLUMNS = [('roots', 'Roots'), ('chord', 'Chord shape'), ('scale', 'Major scale')]
+
+LETTERS_X = 50       # center of the big CAGED letters
+COL_X0 = 130         # left edge of the first fretboard column
+COL_DX = 195         # distance between fretboard columns
+TITLE_Y = 34         # diagram title
+HEAD_Y = 74          # column headings
+TOP = 102            # top of the first fretboard area
+BOX_PAD = 28         # room above a fretboard for open-string dots and x marks
+BOX_GAP = 14         # space below a box
+CAP_HEIGHT = 0.72    # cap height of the letter font, as a fraction of its size
+
+
+def big_letter(out, shape, board, size):
+    # Center the letter vertically on the midpoint of the shape's roots.
+    ys = [board.fy(f) for _, f in root_notes(shape)]
+    baseline = (min(ys) + max(ys)) / 2 + CAP_HEIGHT * size / 2
+    text(out, LETTERS_X, baseline, shape['name'], size, weight=800,
+         fill=shape['color'])
+
+
+def root_fret(shape):
+    # Fret of the shape's lowest-fret (highest on the page) root.
+    return min(f for _, f in root_notes(shape))
+
+
+def fret_label(out, shape, board):
+    # Label the fret of the shape's lowest-fret root, beside its row.
+    # Fret labels are root-centric, like CAGED itself, and appear once
+    # per shape: left of the Roots fretboard, in both diagrams.
+    fret = root_fret(shape)
+    text(out, board.x - 16, board.fy(fret) + 4, f'{fret}fr', 12, fill='#555',
+         anchor='end')
+
+
+def headings(out, title):
+    text(out, page_width() / 2, TITLE_Y, title, 24, weight=700)
+    for i, (_, label) in enumerate(COLUMNS):
+        text(out, COL_X0 + i * COL_DX + 2.5 * STRING_SP, HEAD_Y, label, 16,
+             weight=600)
+
+
+def svg_doc(out, width, height):
+    return '\n'.join([
+        f"<svg xmlns='http://www.w3.org/2000/svg' width='{width}' "
+        f"height='{height}' viewBox='0 0 {width} {height}'>",
+        "<rect width='100%' height='100%' fill='#fff'/>",
+        *out,
+        '</svg>',
+    ]) + '\n'
+
+
+def page_width():
+    return COL_X0 + 2 * COL_DX + 5 * STRING_SP + 50
+
+
+def build_regions():
+    # One row per shape; each box shows exactly its shape's fret window.
+    out = []
+    headings(out, 'CAGED system in C: regions')
+    y = TOP
+    for shape in SHAPES:
+        lo, hi = shape['window']
+        first = 1 if lo == 0 else lo
+        rows = hi - first + 1
+        top = y + BOX_PAD
+        for i, (kind, _) in enumerate(COLUMNS):
+            board = Fretboard(COL_X0 + i * COL_DX, top, first, rows)
+            board.draw_grid(out)
+            if kind == 'roots':
+                fret_label(out, shape, board)
+            if kind == 'chord':
+                board.draw_muted(out, shape)
+            draw_layer(out, board, [shape], kind)
+        big_letter(out, shape, board, 72)
+        y = top + rows * FRET_SP + BOX_GAP
+    return svg_doc(out, page_width(), y + 10)
+
+
+def build_necks():
+    # All shapes on one neck per column.
+    out = []
+    headings(out, 'CAGED system in C: necks')
+    rows = max(s['window'][1] for s in SHAPES)
+    top = TOP + BOX_PAD
+    for i, (kind, _) in enumerate(COLUMNS):
+        board = Fretboard(COL_X0 + i * COL_DX, top, 1, rows, NECK_FRET_SP)
+        board.draw_grid(out)
+        if kind == 'roots':
+            for shape in SHAPES:
+                fret_label(out, shape, board)
+        draw_layer(out, board, SHAPES, kind)
+    for shape in SHAPES:
+        big_letter(out, shape, board, 56)
+    return svg_doc(out, page_width(), top + rows * NECK_FRET_SP + 20)
+
+
+def main(args):
+    # Parse command line arguments.
+    desc = 'Generates two SVG diagrams of the CAGED system in C: regions and necks.'
+    parser = argparse.ArgumentParser(description = desc)
+    parser.add_argument(
+        'dir',
+        type = Path,
+        default = Path.cwd(),
+        nargs = '?',
+        help = 'Directory for output files [default: cwd]',
+    )
+    opts = parser.parse_args(args)
+    if not opts.dir.is_dir():
+        sys.exit(f'caged-diagrams: error: output directory does not exist: {opts.dir}')
+
+    # Generate SVG files.
+    p1 = opts.dir / 'caged-regions-c.svg'
+    p2 = opts.dir / 'caged-necks-c.svg'
+    p1.write_text(build_regions())
+    p2.write_text(build_necks())
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
+

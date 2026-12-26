@@ -20,6 +20,7 @@
 #   inv test
 #   inv render PATH [--print]
 #   inv diagrams NAME
+#   inv caged
 #
 ####
 
@@ -472,6 +473,15 @@ def diagrams(c, name):
         title = shlex.quote(e['title'])
         out = f'{out_dir}/{e['file']}.svg'
         c.run(f'{cmd} --svg --title {title} --out {out}')
+
+@task
+def caged(c):
+    '''
+    Creates the CAGED SVG diagrams (regions and necks)
+    '''
+    out_dir = 'assets/images/caged'
+    c.run(f'mkdir -p {out_dir}')
+    c.run(f'python _tools/caged-diagrams {out_dir}')
 
 ####
 # Helpers.

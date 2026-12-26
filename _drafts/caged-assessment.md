@@ -92,6 +92,8 @@ Critiques exist online, but are very much in the minority:
   - CAGED covers only major chords or only the major scale.
   - Shredders complaint: CAGED is worse for speed, scales, arpeggios.
   - Hinders clear communication: guitar centric and awkward naming.
+    - Probably should drop this point. The goal in intro is to gesture at the
+      debates existence, not explore it.
 
 Defenders are quick to reply and make various moves:
   - Dismissal: some defenders dismiss rather than engage, either as
@@ -121,7 +123,11 @@ What CAGED is:
     the teaching strategy.
 
   - The core content of CAGED are its octave-based regions:
-    - 5 octave shapes translates to 5 regions.
+    - Step through this carefully:
+      - First prove to reader that there are 5 octave shapes (include diag).
+      - Remind that these musical facts (the octaves) exist indep of any
+        organizing scheme that one might apply.
+      - Then say that the CAGED maj shapes fit those octaves.
     - Each region is named based on the the major chord in open position that
       aligns with that region's octave shape (for the chord root).
 
@@ -131,6 +137,25 @@ What CAGED is:
       region's octave shape.
     - Triads can be found in the big CAGED chord shapes.
     - Ditto for arpreggios, other chord types, and so forth.
+    - Include the diagrams here.
+      - It expresses CAGED in its strongest form.
+      - As a visual map.
+      - And it illustrates how the system creates a map to which other music
+        facts can be attached.
+    - Footnote: credit Pickup Music, with link, for inspiring the design of
+      our diagram.
+
+{%
+    include figure
+    image_path="/assets/images/caged/caged-regions-c.svg"
+    alt="CAGED system in C: regions"
+%}
+
+{%
+    include figure
+    image_path="/assets/images/caged/caged-necks-c.svg"
+    alt="CAGED system in C: necks"
+%}
 
   - So CAGED is not limited to major chords or major shapes: other chords and
     scales can be organized around octave-based regions.
@@ -148,8 +173,14 @@ What CAGED is not:
 ## CAGED assessed: triads as a valid comparison
 
 If CAGED is a visual map, is it a good one?
-  - The question makes sense only in comparative tersm.
-  - Good compared to what?
+  - Compared to what?
+
+  - Compared to nothing -- so system for organizing the fretboard -- CAGED is
+    tremendous.
+    - Evidence: cite Wyatt and his experience at GIT.
+
+  - But CAGED is not the only option:
+    - There are other ways to organize the fretboard.
 
 Triads are suitable alternative:
   - Call it the Triad System.
