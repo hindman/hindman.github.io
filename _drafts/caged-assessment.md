@@ -528,6 +528,166 @@ Triads aim higher.
 
 __HERE__
 
+Proposed order:
+
+    1. My training was CAGED in substance, and it got me out of open position
+       - In the 1980s and 1990s I learned from Daniels, Latarski and a local teacher. All of
+         them taught five octave-based regions, and none used the CAGED name.
+       - Later I saw the same patterns on YouTube under the CAGED label (Sandercoe).
+       - This parallels Wyatt: I was stuck in open position, and the map got me out. Compared
+         to having no system, it was a big improvement.
+       - Point: I'm judging CAGED from inside it, not as an outsider.
+
+    2. But it left me positional
+       - I was comfortable in some regions (E-form) and weaker in others, and I had limited
+         fluency crossing between regions.
+       - My mental map of the neck was octave-based.
+       - Bridge: the problem had changed. Open position was no longer the trap. Position itself
+         was.
+
+    3. 3NPS didn't break the boxes
+       - After CAGED I learned the basic 3NPS patterns. They cross CAGED boundaries, but only
+         in specific spots, and they stay fairly positional.
+       - They added little to how I saw the neck or how fluidly I moved on it.
+       - This works as a rough control: another "anti-positional" system came after CAGED and
+         didn't produce the shift.
+
+    4. Triads did
+       - The change in perspective was palpable: I changed positions more often, more fluidly,
+         and with more ideas.
+       - Why:
+         - Stacks run more diagonally than 3NPS.
+         - String sets give horizontal movement.
+         - Inversion teaches you to look for other voicings.
+         - Voice movement shows small changes between nearby chords.
+       - Typo in the voice-movement example: Am to F means moving E to F, not "E to E".
+
+    5. How I see the neck now
+       - Primary: string set 2 triads, extended up to strings 1–4 and down to bass notes on
+         strings 5–6.
+       - Secondary: octave shapes. These predate CAGED for me, and CAGED can't claim them
+         anyway.
+       - I don't think in CAGED shapes in the moment (cite Davids).
+       - Caveat: this is impressionistic, since you can't see your own real-time processing
+         clearly.
+
+    6. What my experience does and doesn't show
+       - It's one person, self-reported. There's also an ordering confound: triads came after
+         years of playing.
+       - The 3NPS episode answers part of that confound, but not all of it.
+       - Return to Hess and Zillio here, which keeps the promise in the solo-quality phead. The
+         scale system probably isn't the critical factor. Getting free of position is, and the
+         triad skills are the ones not tied to position.
+
+    7. A good first map, a weak final one
+       - CAGED's real strengths: getting beginners out of open position, positional scales, and
+         pentatonics.
+       - The irony: it's named for chord shapes, yet its map is weakest for chord-type content.
+       - Triads aim higher: they teach new skills instead of more of the same.
+
+--------
+
+Reflection on that plan:
+
+    That's a good start to get me thinking. A few other thoughts regarding
+    personal experience and how to wrap up the piece.
+
+    I have the sense that some aspects of triads are useful/helpful and maybe
+    small advantage in a head-to-head comparison with CAGED. We could scrub
+    through the outline and try to find those discrete points and maybe list
+    some/all quickly in one part of the summation (TBD).
+
+    But other aspects of triads are the true superpowers -- the most important
+    characteristics, the things that do the most opening-up of the fretboard.
+    Ditto: maybe listing all of them is useful? A few candidates.
+
+      - Modularity: it's the smallness and practicality of the shapes -- so
+        easy they practically demand use.
+
+      - Ubiquity: if the shapes are small, one implication of that is that there
+        will be many. This is the 12 shapes vs 5 shapes matter. One one hand, how
+        much difference does the number make? OTOH, I think there is something
+        powerful in reaching that bigger number -- it means each chord is, to a
+        rough approximate, *everywhere*. The proximity/density of the shapes means
+        that same-chord voicings are fairly close to each other. Especially, on
+        string sets, that means one can muscially connect, say, two E major
+        voicings in some pretty obvious ways.
+
+      - Mutability. Downstream of that ubiquity/density, is the fact that the next
+        chord in a song is just a small move way (one or two strings but a single
+        fret, for example). This is musically powerful. Piano students, in my
+        rough understanding, are taught this early: the layout of the instrument
+        helps. But the big CAGED shapes don't do a lot to foster that kind of
+        thinking. Triads very much did for me.
+
+    Another possible point for summation/conclusion is my bottom line verdict.
+    One way to frame that is "In what order should I have learned everything I
+    know today?" All of this knowledge is useful, after all. Even Hess/Zillio
+    would agree, as do I, that knowing your octave regions is powerful. The
+    positional scale patterns have their uses and virtues. Everything in basic
+    music theory is worth knowing. Etc. The debate is mainly over orderings
+    and emphasis. Here's my sketch of an answer:
+
+      - Very early -- even before all of the difficult(!) full-grip open
+        chords we shove at beginners -- teach guitar students chord
+        construction and triads. This teaching necessarily involves a few
+        basic concepts like intervals (needed for chord tones and chord
+        construction).
+
+      - A natural supplement to such knowledge of intervals/triads will be two
+        things. (A) Octave and their shapes, since octaves are just intervals.
+        (B) The open-position chords, which consist of triads, some chord-tone
+        repeats, and some power-chord elements. Adding this knowledge on
+        the triad base is a small addition.
+
+      - Pentatonic scales, organized by octaves.
+
+      - Major scale: positional and 3NPS patterns -- up to a basic level. How
+        much to hone this topic and work on speed would vary by style,
+        ambition, etc. In any case, this is the point at which the "CAGED
+        regions" will become most evident to the student. But nobody would
+        call them CAGED or a "system" at this point. Their obviousness
+        (against the triad background and the preceding music theory) would
+        prevent such overinflating.
+
+    The key point in that sketch is that triads come first, not open chords
+    and not CAGED.
+
+--------
+
+Revised order:
+
+    1. My training was CAGED in substance, and it got me out of open position.
+       (Old 1.)
+
+    2. But it left me positional, and 3NPS didn't fix that. (Old 2 and 3
+       merged. 3NPS is the rough control.)
+
+    3. Triads did: modularity. The shapes are small and playable enough that
+       they practically demand use.
+
+    4. Triads did: ubiquity. 12 voicings vs 5 shapes means every chord is
+       nearby everywhere, and same-chord voicings on one string set connect
+       musically.
+
+    5. Triads did: mutability. The next chord is a one-string, one-fret move.
+       Piano pedagogy teaches this early, and the big CAGED shapes don't
+       encourage it. The Am→F example goes here.
+
+    6. How I see the neck now. String set 2 first, octave shapes second, CAGED
+       shapes in the moment never. Add the impressionistic caveat.
+
+    7. In what order should I have learned all this? Triads and intervals
+       first, then octaves and open chords as small additions, then
+       pentatonics, then major scale patterns. This is where the n=1 caveat,
+       the counterfactual framing, and the Hess/Zillio point belong.
+
+    8. CAGED as an emergent pattern. Under that order the regions emerge
+       without needing a name or a system. Fold the current Conclusion line in
+       here.
+
+--------
+
 I was trained on CAGED visualization:
 
   - My early exposures to the scales (1980s and 1990s):
