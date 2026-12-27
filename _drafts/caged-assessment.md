@@ -332,6 +332,8 @@ Same notes, different maps.
   - The difference lies in how each organizes those notes into units:
     - That is, the organizing concepts laid on top of the same facts.
     - The question becomes: which cut makes the better map?
+    - We can assess that across various type of musical knowledge: triads,
+      arpeggios, scales, and modes.
 
 CAGED is not a principled way to organzie triads:
 
@@ -431,6 +433,12 @@ Positional scales are not optimal for technical playing:
       - Ascend any 3NPS scale via DUD on each string.
       - Or descend via UDU.
 
+3NPS might have some advantages for learning modes:
+  - 3NPS has the virtue of having a scale pattern for each scale tone, and
+    thus for each mode of the scale.
+  - Pattern-per-mode arrangement means that the student gets a clear-cut
+    view of the overall structure of each mode.
+
 3NPS scales are probably not easier to memorize than CAGED scales:
   - 3NPS advocates often claim the scales are eaiser to memorize:
     - Granted the rule simplicity and the regularity has some
@@ -447,12 +455,6 @@ Positional scales are not optimal for technical playing:
           3NPS   | hW hW Wh Wh WW WW WW
 
   - Indeed, if you learn one system, adding the second is quite a small step.
-
-3NPS might have some advantages for learning modes:
-  - 3NPS has the virtue of having a scale pattern for each scale tone, and
-    thus for each mode of the scale.
-  - Pattern-per-mode arrangement means that the student gets a clear-cut
-    view of the overall structure of each mode.
 
 Claims about average solo quality under either system: not proved.
   - Hess and Zillio assert that CAGED scale patterns lead to similar solos
@@ -686,7 +688,8 @@ Getting out of a positional rut:
 
 ## Conclusion
 
-TBD
+CAGED is named for chord shapes, yet its map is weakest for chord-type content
+(triads, arpeggios) and strongest for positional and pentatonic scales.
 
 # Essay material
 
