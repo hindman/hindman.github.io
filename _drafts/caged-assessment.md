@@ -471,84 +471,62 @@ Claims about average solo quality under either system: not proved.
 
 ## CAGED assessed: teaching and talking
 
-__HERE__
+CAGED terminology is awkward, insular, and unnecessary.
 
-Misguided pedgogical strategy:
-  - This point is more general and harder to prove.
-  - CAGED strategy:
-    - Start with what the beginner knows:
-      - Open chord shapes and the root octaves inside them.
-      - Also, the guitar itself is positional: fret-bound.
-      - These are familiar things to beginners.
+  - Referring to chord voicings in CAGED is a mess:
+    - "A-shaped E chord".
+    - Dual chord-letters at every point, one for the shape and one for the
+      chord itself.
 
-    - Building on what a student knows already is not a bad idea in teaching.
-      - Scaffolding is a common technique.
+  - Both teachers and students trip over the terminology:
+    - And at least some students are confused by the two letters.
+    - Evidence: Trapp video.
+    - Evidence: Trapp as markdown quote.
 
-    - But CAGED elevates the scaffolding too much:
-      - It makes the familiar the framework.
-      - And the framework reinforces the instrument's inherent position bias.
+  - If CAGED terminology is awkward among guitarists, it is a non-starter with
+    other musicians.
+    - For example, Trapp resolves the naming awkwardness by escaping to I, IV
+      and V -- core music theory, not CAGED.
 
-    - One could say that CAGED allows the beginner to range across the neck
-      (more ways to play each chord), but it doesn't alter their core
-      conceptions very much.
+  - All of that awkwardness for names that are not badly needed:
+    - Referring to chord voicings via position/fret works reasonably well.
+    - And it avoids the two-letter mental and verbal juggling.
 
-  - The triad teaching strategy is notably different:
-    - It immediately embraces that it is teaching new material:
+The limited aspirations of CAGED.
+  - For a beginner who knows some chords in open position, CAGED delivers ways
+    to play the same chords in other positions.
+  - And those octave-based positions become the visual map to which other
+    music theory can be attched.
+  - The benefits are real, but the teaching does not alter the student's core
+    conceptions very much: the student has more of the same.
+
+Triads aim higher.
+  - If the CAGED strategy is to make the familiar the framework, the triads
+    strategy directly teaches the new.
+
+  - Like CAGED, the triad system creates a grid of `1 3 5` across the neck.
+  - And it can serve as a visual map for other knoweldge.
+
+  - But the triad system also directly teaches new concepts/skill:
       - Chord tones.
       - Chord construction.
       - Inversion.
       - Voice movement/alteration.
 
-    - And its organizational scheme is new:
-      - Horizontal along string sets.
-      - Diagonal along stacks.
-      - Each of them pushes against the guitar's bias toward positional thinking.
-
-Communication breakdown:
-  - Triad terminology comes directly from music theory.
-
-  - CAGED terms come from familiar open chords.
-    - E-form or E-shape.
-    - CAGED does at least provide names for the octave shapes.
-    - Maybe that's useful?
-
-  - That hinders communication with non-guitarist musicians:
-    - They know none of the forms/shapes.
-
-  - Even among guitarists, the CAGED lingo is awkward:
-    - "E-shaped B chord"
-    - Letters are being used twice for each chord voicing.
-    - Some beginners are confused:
-      - And even some fervent CAGED advocates find the lingo a hassle,
-        confusing, etc.
-      - See the Trapp case study.
-
-    - Also see Davids: "I'm definitely not thinking E shape, C shape...", just "a major
-      shape." The names aren't used in real time.
-
-  - CAGED naming as gotten worse over time:
-    - I think the naming by Bill Edwards (forms rather than shapes) is better.
-    - A voicing is way to play a chord on specific strings/frets.
-    - A "shape" kind of implies something similar, albeit a bit less strictly.
-    - A "form", by constrast, suggests something more accurate: a grid or
-      reference system. That is truer to the more robust framing of CAGED as a
-      visualization system rather than as concrete full-bar chords shapes one
-      might be expected to play frequently.
-    - So if Edwards is the original framer of CAGED, the terminology has
-      worsened as the system became ubiquitous.
-
-  - The CAGED letter-based names are not necessary:
-
-    - Naming chords by position works pretty well and requires nothing new or
-      awkard: "7th position E chord" or "E at the 7th fret".
-
-  - To summarize: CAGED terminology:
-    - Invents labels for names that we do not badly need.
-    - Is awkward to use among guitar players.
-    - Fails for other musicians who are not guitarists.
-    - Has become worse over time.
+  - In addition, if offer a new organizational orientation:
+    - The triads stacks remain positional -- albeit with a diagonal tilt.
+    - But the string sets offer a horizontal way to view the map.
+    - Yes, those same triads on string sets can be found in the CAGED map, but
+      the teaching does not highlight this new element right out of the gate
+      the way triads lessons do.
+    - This new orientation pushes against the familiar:
+      - Student still has positional thinking: the guitar has that bias.
+      - But the idea of moving along adjacent string groups becomes a new way
+        of thinking about the instrument.
 
 ## Personal experience
+
+__HERE__
 
 I was trained on CAGED visualization:
 
@@ -595,6 +573,7 @@ Having learned triads, I don't perceive myself relying on CAGED shapes:
   - Of course, I know the shapes on an intuitive level.
   - But my in-the-moment thinking/visualization while playing is not
     CAGED-centric.
+     - Also cite Davids, doesn't use CAGED names/labels while playing.
 
   - Instead, here are the main visualization components I observe in myself,
     approximately in priority order:
