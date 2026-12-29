@@ -103,12 +103,12 @@ What CAGED provides is a naming scheme — labelling the octave shapes based on
 the corresponding open chord names — and the mnemonic of the system's name
 itself, which teaches the ordering of those shapes along the guitar neck.
 
-CAGED also supplies an organizational idea: breaking the guitar into 5
+CAGED also supplies an organizational idea: breaking the fretboard into 5
 positional regions. Collectively, the regions form a map, to which various
 musical knowledge can be attached. The major scale, for example, can be
-organized into 5 patterns build around the octave-based regions. Similarly,
+organized into 5 patterns built around the octave-based regions. Similarly,
 the large CAGED chord shapes can be decomposed into smaller parts, such as
-arpeggios patterns, triads, and so forth.[^pickup]
+arpeggio patterns, triads, and so forth.[^pickup]
 
 {%
     include figure
@@ -130,11 +130,15 @@ emphasized strongly by some of the internet's best teachers of the system,
 such as [Justin Sandercoe][sandercoe_caged], [Paul Davids][davids_caged], and
 [Alex Farran][farran_caged] — claims that CAGED cannot include minor chords,
 other scale types, and so forth, lose most of their force. The CAGED map can
-incorporate all of that stuff. A related complaint — that the CAGED chord do
-not cover all six strings in every case — is also misconceived under the map
-reading of the system. The impracticality of barred open chords is true but
-misses the main point. From the outset, the good CAGED lessons teach students
-to find the useful subsets within the large CAGED chord voicings.
+incorporate all of that stuff. A related complaint — that the CAGED chords
+do not cover all six strings in every case — is also misconceived under the
+map reading of the system. The impracticality of barred open chords is true
+but misses the main point. From the outset, the good CAGED lessons teach
+students to find the useful subsets within the large CAGED chord voicings.
+
+The same reading also sets a limit for CAGED defenders. The scales, triads,
+and arpeggios attached to the CAGED map are no more a part of CAGED than the
+octaves are. CAGED can organize them, but it cannot claim to ownership.
 
 [wiki_octave]: https://en.wikipedia.org/wiki/Octave
 [physics_intervals]: https://hyperphysics.gsu.edu/hbase/Music/mussca.html
