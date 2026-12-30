@@ -108,7 +108,7 @@ positional regions. Collectively, the regions form a map, to which various
 musical knowledge can be attached. The major scale, for example, can be
 organized into 5 patterns built around the octave-based regions. Similarly,
 the large CAGED chord shapes can be decomposed into smaller parts, such as
-arpeggio patterns, triads, and so forth.[^pickup]
+arpeggio patterns, triads, and so forth.[^pickup-music]
 
 {%
     include figure
@@ -122,7 +122,7 @@ arpeggio patterns, triads, and so forth.[^pickup]
     alt="CAGED system in C: necks"
 %}
 
-[^pickup]: The design of these diagrams was inspired by a [Pickup Music
+[^pickup-music]: The design of these diagrams was inspired by a [Pickup Music
     lesson][pickup_music_triads] on CAGED and triads.
 
 Under this fretboard map interpretation of CAGED — the interpretation
@@ -149,51 +149,57 @@ octaves are. CAGED can organize them, but it cannot claim to ownership.
 
 ## The alternative
 
-__HERE__
+If CAGED is a map of the fretboard, is it a good one? That depends on what we
+compare it to.
 
-If CAGED is a visual map, is it a good one?
-  - Compared to what?
+Compared to nothing, CAGED is tremendous. Keith Wyatt, a longtime teacher at
+the Guitar Institute of Technology (GIT), has [described][wyatt_git] arriving
+there as a student in 1977 with no organized view of the neck. Howard Roberts
+gave him one: five regions built around octave shapes, with chords, scales,
+and arpeggios hung on them. Many guitarists, including me, have a similar
+story. [recheck video to verify and maybe find useful quotes/examples]
 
-  - Compared to nothing -- ie, no system for organizing the fretboard at all
-    - CAGED is tremendous.
-    - Evidence: cite Wyatt and his experience at GIT.
+But nothing is not the only alternative. The obvious rival for organizing the
+fretboard is triads. If I were in the content game, I would call it the Triad
+System™.
 
-  - But CAGED is not the only option:
-    - There are other ways to organize the fretboard.
+Like CAGED, this system starts with major chord shapes, in this case the close
+major triads: three-note chords on adjacent strings. Where CAGED organizes its
+shapes positionally based on root octave shapes, the Triad System emphasizes
+two other arrangements. Horizontally, each [string set][tri_ess_ss] holds
+three. Vertically, triads on overlapping string sets form [stacks][tri_ess_st]
+that span all six strings and divide the neck into three diagonal regions.
 
-Triads are suitable alternative:
-  - If we pretend to be in the content game, we can call it the Triad System™.
+[wyatt_git]: https://www.youtube.com/watch?v=zF4Bp8SWOqU
+[tri_ess_ss]: /seeing-triads/#triads-by-string-set
+[tri_ess_st]: /seeing-triads/#triads-by-stack
 
-  - Like CAGED we begin with some major chord shapes.
-    - Specifically, the close major triads.
+{%
+    include figure
+    image_path="/assets/images/triads/sets-maj.svg"
+    alt="Close major triads: inversions on each string set"
+%}
 
-  - And those shapes have two primary organizations:
-    - Not organized positionally by octaves like CAGED shapes.
-    - Rather they are organized:
-      - Horizontally: 3 inversion on each string set.
-      - Vertically: in stacks:
-        - Overlapping close triads covering all 6 strings.
-        - These stacks organize the neck into 3 diagonal neck regions.
+{%
+    include figure
+    image_path="/assets/images/triads/stacks-maj.svg"
+    alt="Close major triads: stacks"
+%}
 
-Collectively, the chord shapes create visual map:
-  - The full network of close triads spans the full neck.
-  - This network can be viewed as a map.
-  - The map provides reference points, reliative to which other parts of music
-    theory can be expressed.
-    - Octaves.
-    - Arpeggios.
-    - Scales.
-    - Etc.
+Taken together, those shapes form a network that spans the neck, and that
+network is a map in the same sense that CAGED is. It provides reference
+points, and other musical knowledge (octaves, arpeggios, scales) can be placed
+relative to them.
 
-So the CAGED system and the Triad System are structurally similar:
-  - Similar goals for students:
-    - Get them unstuck from open position.
-    - Teach multiple ways to voice chords across the entire neck.
-    - By extension, do the same for arpeggios, solos, etc.
-  - Similar strategy to get there.
-    - From chord shapes to a visual map of the neck.
+So the two systems are structurally similar. Both are built from the same
+material — the root, third, and fifth of a major chord — and both turn chord
+shapes into a map of the neck. Their goals match too: get students out of open
+position, give them several ways to play major chords across the neck, and
+then extend that coverage to scales, arpeggios, and other chord types.
 
 ## Shapes and skills
+
+__HERE__
 
 Modular versus monolithic.
   - Both systems start with major chords.
