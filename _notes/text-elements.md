@@ -17,6 +17,7 @@
         Load URL   | vl  y
         Open...    | vo  vv
         Edit       | ve
+        Edit names...  | vn
         Scratch    | vx
         Zoom       | vz
         Delete...  | vd
@@ -138,6 +139,7 @@
 
     video-load-url        | Load Video
     video-edit            | Edit Video
+    video-edit-names      | Edit video names
     video-info            | Video Info
     chapter-edit          | Edit Chapter
     section-edit          | Edit Section
@@ -274,10 +276,13 @@ BAD_TIME           | W    | Invalid time.
 vl                 | I    | Video: loaded.
 vl                 | W    | Invalid YouTube URL or ID.
 vl                 | E    | YouTube failed to load video.
+vl: new video      | E    | YouTube failed to load video; not added to library.
 vo                 | I    | Video: opened.
 vo: no videos      | W    | No videos.
 ve                 | I    | Video: edited.
 ve                 | W    | No current video.
+vn                 | I    | Video: {n} name(s) edited.
+vn: no videos      | W    | No videos.
 vx                 | I    | Video: scratched.
 vx: no duration    | E    | Cannot scratch video: video duration unknown.
 vz: was off        | I    | Video: zoomed.

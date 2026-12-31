@@ -14,7 +14,7 @@
 
 import { LitElement, html, css } from 'lit';
 import { parseTime as _parseTime } from '../parseTime.js';
-import { fmtTime } from '../format.js';
+import { fmtTime, normalizeSpace } from '../format.js';
 import { modalFieldStyles, renderField } from './modal-styles.js';
 import '@shoelace-style/shoelace/dist/components/button/button.js';
 import '@shoelace-style/shoelace/dist/components/input/input.js';
@@ -78,7 +78,8 @@ class LlamaEditVideoModal extends LitElement {
 
   _save() {
     if (!this.video) return;
-    if (!this._name.trim()) { this._error = 'Name is required.'; return; }
+    const name = normalizeSpace(this._name);
+    if (!name) { this._error = 'Name is required.'; return; }
     const start = this._startEdited ? (_parseTime(this._start) ?? 0) : this._originalStart;
     const end   = this._endEdited
       ? (this._end.trim() ? (_parseTime(this._end) ?? null) : null)
@@ -86,7 +87,7 @@ class LlamaEditVideoModal extends LitElement {
     this.dispatchEvent(new CustomEvent('ll-update-video', {
       detail: {
         id:    this.video.id,
-        name:  this._name.trim(),
+        name,
         start,
         end,
       },

@@ -16,6 +16,7 @@
 
 import { LitElement, html, css } from 'lit';
 import { FilterPickerMixin } from './filter-picker-mixin.js';
+import { matchesAllWords, normalizeSpace } from '../format.js';
 import '@shoelace-style/shoelace/dist/components/button/button.js';
 import '@shoelace-style/shoelace/dist/components/input/input.js';
 import '@shoelace-style/shoelace/dist/components/tooltip/tooltip.js';
@@ -28,6 +29,12 @@ class LlamaVideoPicker extends FilterPickerMixin(LitElement) {
     }
     .filter-wrap {
       margin-bottom: 0.75rem;
+    }
+    .count {
+      font-size: var(--ll-text-xs, 0.75rem);
+      color: var(--ll-text-dim, #aaa);
+      text-align: right;
+      margin: -0.5rem 0 0.4rem;
     }
     .video-list {
       max-height: 520px;
@@ -182,14 +189,25 @@ class LlamaVideoPicker extends FilterPickerMixin(LitElement) {
     });
   }
 
+  // Videos in the current mode's list, before filtering.
+  _base() {
+    return this.mode === 'restore' ? this._stashEntries() : this._sorted();
+  }
+
+  // A video matches if every word of the filter appears in its name (any
+  // order), or if the whole filter appears in its ID. Words are not matched
+  // against IDs individually: short words like "6" would hit random IDs.
   _filtered() {
-    const q = this._filter.trim().toLowerCase();
-    const base = this.mode === 'restore' ? this._stashEntries() : this._sorted();
-    if (!q) return base;
-    return base.filter(v =>
-      v.name.toLowerCase().includes(q) ||
-      v.id.toLowerCase().includes(q)
+    const q = normalizeSpace(this._filter).toLowerCase();
+    return this._base().filter(v =>
+      matchesAllWords(v.name, q) || v.id.toLowerCase().includes(q)
     );
+  }
+
+  // Count line: "108 videos", or "9 of 108" while filtering.
+  _countLabel(shown, total) {
+    if (!this._filter.trim()) return `${total} video${total === 1 ? '' : 's'}`;
+    return `${shown} of ${total}`;
   }
 
   // Preferred display label: name or em-dash if unnamed.
@@ -226,6 +244,7 @@ class LlamaVideoPicker extends FilterPickerMixin(LitElement) {
             clearable
           ></sl-input>
         </div>
+        <div class="count">${this._countLabel(filtered.length, this._base().length)}</div>
         <div class="video-list">
           ${filtered.length
             ? filtered.map((v, i) => {

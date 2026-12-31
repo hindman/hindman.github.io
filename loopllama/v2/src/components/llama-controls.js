@@ -81,6 +81,7 @@ const MENUS = [
       { label: 'Load URL',   action: 'videoUrl',          hint: hintFor('videoUrl')          },
       { label: 'Open...',    action: 'videoPickerRecent',  hint: hintFor('videoPickerRecent') },
       { label: 'Edit',       action: 'editVideo',          hint: hintFor('editVideo')         },
+      { label: 'Edit names...', action: 'editVideoNames',   hint: hintFor('editVideoNames')    },
       { label: 'Scratch',    action: 'scratchVideo',       hint: hintFor('scratchVideo')      },
       { label: 'Zoom',       action: 'zoomVideo',          hint: hintFor('zoomVideo')         },
       { label: 'Delete...',  action: 'deleteVideo',        hint: hintFor('deleteVideo')       },

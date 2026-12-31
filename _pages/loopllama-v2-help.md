@@ -163,6 +163,10 @@ the video name (by default, the title provided by the YouTube player) or to
 set custom start and end times for the video — for example, to exclude filler
 material that you rarely watch when looping or zooming a video.
 
+<span class="phead">Edit names.</span> Use `vn` for **Video › Edit names** to
+edit the names of multiple videos at once. Use the filter to narrow the list
+to the videos of interest.
+
 <span class="phead">Zoom.</span> Use `vz` for **Video › Zoom** to focus the
 timeline view to a video's custom start-end range, if you have set one.
 

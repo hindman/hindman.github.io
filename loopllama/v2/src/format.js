@@ -22,3 +22,18 @@ export function fmtTimePlain(secs) {
   const r = Math.round(secs);
   return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}`;
 }
+
+// Collapse every run of whitespace (including non-breaking spaces, common in
+// pasted YouTube titles) to a single normal space, and trim the ends.
+export function normalizeSpace(s) {
+  return (s ?? '').replace(/\s+/g, ' ').trim();
+}
+
+// Filter matching for pickers: true if every whitespace-separated word of
+// query appears somewhere in text, in any order, ignoring case.
+// An empty query matches everything.
+export function matchesAllWords(text, query) {
+  const hay   = normalizeSpace(text).toLowerCase();
+  const words = normalizeSpace(query).toLowerCase().split(' ').filter(Boolean);
+  return words.every(w => hay.includes(w));
+}

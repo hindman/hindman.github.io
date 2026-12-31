@@ -71,6 +71,7 @@ export const BINDINGS = {
     'o': { handler: 'videoPickerRecent', desc: 'Open' },
     'v': { handler: 'videoPickerRecent', desc: 'Open' },
     'e': { handler: 'editVideo',         desc: 'Edit' },
+    'n': { handler: 'editVideoNames',    desc: 'Edit names' },
     'x': { handler: 'scratchVideo',      desc: 'Scratch' },
     'z': { handler: 'zoomVideo',         desc: 'Zoom' },
     'd': { handler: 'deleteVideo',       desc: 'Delete' },

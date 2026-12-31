@@ -3,7 +3,7 @@
 import { LitElement, html, css } from 'lit';
 import { UndoManager } from '../undo-manager.js';
 import { DataOpsManager, parseVideoInput } from '../data-ops-manager.js';
-import { fmtTimePlain } from '../format.js';
+import { fmtTimePlain, normalizeSpace } from '../format.js';
 import { createVideoController }    from '../videoController.js';
 import { createKeyboardController } from '../keyboardController.js';
 import {
@@ -30,6 +30,7 @@ import './llama-timeline.js';
 import './llama-url-input-modal.js';
 import './llama-video-picker.js';
 import './llama-edit-video-modal.js';
+import './llama-edit-names-modal.js';
 import './llama-edit-loop-modal.js';
 import './llama-loop-picker.js';
 import './llama-marks-picker.js';
@@ -291,6 +292,7 @@ class LlamaApp extends LitElement {
     seekDelta:          { type: Number },
     zone2Mode:          { type: String },
     _loopCandidates:    { type: Array },
+    _showFailedPlayer:  { type: Boolean },
   };
 
   constructor() {
@@ -335,6 +337,7 @@ class LlamaApp extends LitElement {
     this._quipPos            = 0;
     this._quipInterval       = null;
     this._pendingNewVideoId  = null;
+    this._showFailedPlayer   = false;  // skip the no-video overlay so YT's error screen shows
     this._warnTimeout        = null;
     this._statusTimeout      = null;
     this._errorTimeout       = null;
@@ -347,6 +350,7 @@ class LlamaApp extends LitElement {
     this._urlInputModalEl    = null;
     this._videoPickerEl      = null;
     this._editVideoModalEl   = null;
+    this._editNamesModalEl  = null;
     this._editLoopModalEl    = null;
     this._loopPickerEl       = null;
     this._marksPickerEl      = null;
@@ -439,6 +443,7 @@ class LlamaApp extends LitElement {
   // Clear all reactive state tied to the current video and mark no video loaded.
   // Call when the current video is deleted or the user returns to a no-video state.
   _clearCurrentVideoState() {
+    this._showFailedPlayer = false;
     this._undoMgr.clear();
     this._vc?.pause();
     this._appState.currentVideoId = null;
@@ -530,6 +535,7 @@ class LlamaApp extends LitElement {
 
   // Load a Video object: save current state, switch to new video, restore state.
   _loadVideoObject(video, startTime = null, loadMsg = 'Video: loaded.') {
+    this._showFailedPlayer = false;
     this._undoMgr.clear();
     this._saveCurrentState();
     video.last_opened = Date.now();
@@ -714,6 +720,10 @@ class LlamaApp extends LitElement {
       editVideo: () => {
         if (!this.currentVideoId) { this._setWarning('No current video.'); return; }
         this._editVideoModalEl?.show(this.seekDelta < 1);
+      },
+      editVideoNames: () => {
+        if (!this._appState?.videos.length) { this._setWarning('No videos.'); return; }
+        this._editNamesModalEl?.show(this._appState.videos);
       },
       scratchVideo: () => {
         if (this.duration == null) {
@@ -1064,12 +1074,21 @@ class LlamaApp extends LitElement {
 
     this._vc = createVideoController({
       onError: () => {
-        this._setError('YouTube failed to load video.');
-        if (this._pendingNewVideoId) {
-          this._appState.videos = this._appState.videos.filter(
-            v => v.id !== this._pendingNewVideoId);
+        // A video just added via URL that YouTube won't load never becomes
+        // usable, so drop it from the library rather than leave an empty,
+        // untitled entry behind. Videos already in the library are left
+        // alone: they may hold user data, and the error may be transient.
+        const pendingId = this._pendingNewVideoId;
+        this._pendingNewVideoId = null;
+        if (pendingId && pendingId === this.currentVideoId) {
+          this._appState.videos = this._appState.videos.filter(v => v.id !== pendingId);
+          this._clearCurrentVideoState();
+          this._showFailedPlayer = true;  // leave YT's error screen visible
           this.videos = [...this._appState.videos];
-          this._pendingNewVideoId = null;
+          this._save();
+          this._setError('YouTube failed to load video; not added to library.');
+        } else {
+          this._setError('YouTube failed to load video.');
         }
       },
       onReady: () => {},
@@ -1079,9 +1098,11 @@ class LlamaApp extends LitElement {
         // Auto-name: on the first PLAYING or CUED event after a video loads,
         // grab the YT title and store it if the video has no name yet.
         if (state === 1 || state === 5) {
+          // The video loaded, so it is no longer at risk of removal by onError.
+          this._pendingNewVideoId = null;
           const video = this._appState.videos.find(v => v.id === this.currentVideoId);
           if (video && !video.name) {
-            video.name = this._vc.getVideoTitle() || UNTITLED;
+            video.name = normalizeSpace(this._vc.getVideoTitle()) || UNTITLED;
             this.videos = [...this._appState.videos];
             this._save();
           }
@@ -1107,6 +1128,7 @@ class LlamaApp extends LitElement {
     this._urlInputModalEl  = this.renderRoot.querySelector('llama-url-input-modal');
     this._videoPickerEl    = this.renderRoot.querySelector('llama-video-picker');
     this._editVideoModalEl = this.renderRoot.querySelector('llama-edit-video-modal');
+    this._editNamesModalEl = this.renderRoot.querySelector('llama-edit-names-modal');
     this._editLoopModalEl  = this.renderRoot.querySelector('llama-edit-loop-modal');
     this._loopPickerEl     = this.renderRoot.querySelector('llama-loop-picker');
     this._marksPickerEl      = this.renderRoot.querySelector('llama-marks-picker');
@@ -1379,6 +1401,25 @@ class LlamaApp extends LitElement {
     video.name  = name;
     video.start = start;
     video.end   = end;
+    this.videos = [...this._appState.videos];
+    this._save();
+  }
+
+  // Handle ll-update-video-names from the edit-names modal: apply a batch of
+  // name edits. Not undoable as a batch, but the current video gets an undo
+  // snapshot so a later undo doesn't silently revert its name.
+  _onUpdateVideoNames(e) {
+    const { changes } = e.detail;
+    const n = changes.length;
+    this.statusMsg = `Video: ${n} name${n === 1 ? '' : 's'} edited.`;
+    if (changes.some(c => c.id === this.currentVideoId)) this._pushUndoSnapshot();
+    const now = Date.now();
+    for (const { id, name } of changes) {
+      const video = this._appState.videos.find(v => v.id === id);
+      if (!video) continue;
+      video.name = name;
+      video.last_modified = now;
+    }
     this.videos = [...this._appState.videos];
     this._save();
   }
@@ -2135,7 +2176,7 @@ class LlamaApp extends LitElement {
           <div class="video-col">
             <div class="player-wrap">
               <div id="player-container"></div>
-              ${!this.currentVideoId ? html`<div class="player-overlay"></div>` : ''}
+              ${!this.currentVideoId && !this._showFailedPlayer ? html`<div class="player-overlay"></div>` : ''}
             </div>
             <llama-timeline
               .videoId=${this.currentVideoId}
@@ -2230,6 +2271,12 @@ class LlamaApp extends LitElement {
         @ll-update-video=${this._onUpdateVideo}
         @ll-delete-video=${this._onDeleteVideo}
       ></llama-edit-video-modal>
+
+      <llama-edit-names-modal
+        @ll-modal-open=${() => this._kb?.disable()}
+        @ll-modal-close=${() => this._kb?.enable()}
+        @ll-update-video-names=${this._onUpdateVideoNames}
+      ></llama-edit-names-modal>
 
       <llama-edit-loop-modal
         @ll-modal-open=${() => this._kb?.disable()}
