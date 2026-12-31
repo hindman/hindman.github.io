@@ -79,6 +79,14 @@ LoopLlama: deploying:
         # Wait: monitor progress in GitHub Actions.
         # Check build number on LL production: `dI` (Data > Inspect).
 
+  - Build warnings:
+    - Expected (can be ignored):
+      - Warnings:
+        - outDir is a parent of root.
+        - publicDir inside outDir.
+      - Both come from building straight into v2/ (where the site is served).
+      - Harmless: sources live in src/ and emptyOutDir is false.
+
 LoopLlama: running tests:
   - These tests check several of the pure data functions.
   - Especially those with trickier logic or edge-case bugs.

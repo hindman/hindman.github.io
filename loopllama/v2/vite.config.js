@@ -8,5 +8,6 @@ export default defineConfig(({ command }) => ({
   build: {
     outDir: command === 'build' ? '..' : 'dist',
     emptyOutDir: false,
+    chunkSizeWarningLimit: 700,  // kB; bundle is ~575 kB, splitting not worth it
   },
 }))
