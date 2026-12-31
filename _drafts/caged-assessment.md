@@ -138,7 +138,7 @@ students to find the useful subsets within the large CAGED chord voicings.
 
 The same reading also sets a limit for CAGED defenders. The scales, triads,
 and arpeggios attached to the CAGED map are no more a part of CAGED than the
-octaves are. CAGED can organize them, but it cannot claim to ownership.
+octaves are. CAGED can organize them, but it cannot claim ownership.
 
 [wiki_octave]: https://en.wikipedia.org/wiki/Octave
 [physics_intervals]: https://hyperphysics.gsu.edu/hbase/Music/mussca.html
@@ -204,46 +204,35 @@ playable voicings that serve as the system's building blocks and combine into
 larger structures. CAGED shapes are large, and the student gets smaller, more
 playable voicings by breaking them down.
 
-__HERE__
+<span class="phead">Chord tones: operative versus optional</span>. Triad
+pedagogy rests on chord tones. It teaches the major chord as `1`, `3`, and
+`5`, and it has to, because its core skills, inversion and alteration, are
+operations on those tones. CAGED explanations rest on something else: the
+familiar open chords. The path from open chord, to barred shape, and then to
+playable subsets can be described entirely in terms of shapes, so chord tones
+tend to arrive later, get less emphasis, and are sometimes skipped. Good CAGED
+lessons mention chord tones, but the method does not require them.
 
-Chord tones: operative versus optional.
+<span class="phead">Inversion as a skill</span>. Triad pedagogy treats
+inversion as a core skill and uses it to explain the three voicings on each
+string set. The skill generalizes: any chord can be inverted, and voice
+leading, comping, and arranging all benefit from understanding inversions. The
+CAGED shapes are not inversions of one another, and even the best CAGED
+lessons rarely mention the subject.
 
-  - Triads: chord tones required:
-    - Students are taught the recipe for a major chord: 1 3 5.
-
-  - CAGED: system works with shapes.
-    - Bar, move, take subsets: all doable without naming a chord tone.
-    - Good lessons add chord tones, but the method doesn't require them.
-
-Inversion as a skill.
-
-  - Triads:
-    - Inversion is taught as a core skill.
-    - That is how the voicings on a string set are explained.
-    - The skill generalizes: any chord can be inverted.
-
-  - CAGED:
-    - The CAGED shapes are not inversions of each other.
-    - Chord inversion is rarely mentioned, even in the best lessons.
-
-Alteration as a skill.
-
-  - Triads: move one chord tone to get each other quality.
-    - Chord alternation is taught as a core skill.
-    - That is how minor triads are explained:
-      - Take major triad and lower the `3` to `b3`.
-    - Similar logic is used to teach diminished and augmented triads.
-    - The process works uniformly, every voicing is playable.
-
-  - CAGED:
-    - CAGED lessons can teach this topic.
-    - But the more a CAGED lesson directly addresses chord alternation and
-      other chord qualities, the more the pedagogy looks like the Triad
-      System.
-    - This happens because the large CAGED shapes are even less practical in
-      their minor, diminished, and augmented variations.
+<span class="phead">Alteration as a skill</span>. Triads lessons teach chord
+quality by alteration: minor triads are taught as major triads with the `3`
+lowered to a `b3`. Diminished and augmented triads are presented in similar
+ways. The procedure works the same way on every string set, and every triad
+voicing is playable. CAGED lessons can teach alteration too. But the more
+directly a CAGED lesson takes on alteration and other chord qualities, the
+more it looks like the Triad System. The large CAGED shapes get even less
+practical in their minor, diminished, and augmented forms, so the lesson ends
+up falling back on smaller voicings.
 
 ## The map
+
+__HERE__
 
 Same notes, different maps.
   - The comparison so far has focused on each system's shapes and skills taught.
