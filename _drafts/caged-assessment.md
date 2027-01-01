@@ -232,20 +232,54 @@ up falling back on smaller voicings.
 
 ## The map
 
+Updated plan for outline:
+
+    Same notes, different maps.
+
+      - Both maps are built from the same network of `1 3 5` across the neck;
+        a diagram of triad stacks contains every CAGED form.
+      - So the comparison is about fit and emphasis, not coverage.
+
+    The CAGED sweet spot: positional knowledge.
+
+      - Root octave shapes: CAGED's core; visible in triads but not central.
+      - Pentatonic scales: 5 octave shapes, 5-note scales (Zillio concedes
+        the value for beginners).
+      - Positional major scales: scheme and material are well aligned.
+      - This is CAGED's home ground, and it earns the point.
+
+    For scales, the rival is 3NPS, not triads.
+
+      - 3NPS has a real edge for technical playing (uniform picking) and
+        perhaps for modes (one pattern per mode).
+      - The claims about easier memorization and better soloing are
+        overstated on both sides.
+      - None of this decides CAGED versus triads; both can attach either
+        scale system.
+
+    Arpeggios: modular beats monolithic.
+
+      - CAGED: start with the big shape and find the arpeggios inside it.
+      - Shredders (Gilbert, Hess, Zillio): build them from small, rule-based
+        units (2NPS, octave shapes) that work anywhere on the neck.
+      - Same bottom-up logic as triad pedagogy.
+
+    Triads: organized by principle, not proximity.
+
+      - CAGED holds the triads only indirectly: mixed with power chords,
+        assigned to shapes by position, with some triads shared between
+        shapes or missing.
+      - The Triad System arranges them by inversion: along a string set and
+        up a stack, the nearest neighbor is the next inversion.
+
+    Closing (no phead).
+
+      - Irony: CAGED is named for chords, yet chord knowledge is where its
+        map is weaker.
+      - Asymmetry: positional material is an easy add-on to triads; adding
+        chord knowledge to CAGED is more like starting over.
+
 __HERE__
-
-NEXT:
-
-  - The outline duplicates the wrap-up material at the end:
-    - Scorecard vs the two tale-of-tape pheads.
-
-  - Need to figure out how to avoid internal repetition in this section.
-    - Maybe can be done simply by making points in the wrap-up material super
-      tight.
-
-  - On the first mention of Hess/Zillio need to provide some justification for
-    why they are used in the essay: because their CAGED critiques are well
-    know.
 
 Same notes, different maps.
 
@@ -255,8 +289,7 @@ Same notes, different maps.
     map.
 
   - First note that both system are necessarily built from the same elementary
-    particles:
-    - Triads and CAGED all rely on the same `1 3 5` covering the fretboard.
+    particles: `1 3 5` covering the fretboard.
     - Inside a diagram of triad stacks, for example, one can also see every
       CAGED form.
     - [diagram: `fretwork sets 1 3 5 1 3 5`]
@@ -274,10 +307,9 @@ CAGED is not a principled way to organzie triads:
 
   - But CAGED defenders insist that CAGED can fully encompass the triads.
 
-    - Granted, a good CAGED lesson can teach the student all 12 major triad
-      voicings.
-
-    - But the triad procedure in CAGED is indirect:
+    - It is true that a good CAGED lesson can teach the student all 12 major
+      triad voicings.
+      - But the triad procedure in CAGED is indirect.
       - The student is shown or finds the triads inside the larger structures.
 
     - The CAGED forms are not fully triadic:
@@ -286,7 +318,7 @@ CAGED is not a principled way to organzie triads:
     - The shape-to-triad connections seem ad hoc rather than principled:
       - Based on positional proximity, not anything that is inherent to
         triads.
-      - Some triads (set 1, 2nd inv) belong to two CAGED shapes
+      - Some triads (set 1, 2nd inv) belong to two CAGED shapes (D and C).
       - Some triads (set 4, 1st and 2nd inv) can be found in CAGED shapes only
         if the D and C voicings are expanded to 6 strings.
 
@@ -317,10 +349,14 @@ Arpeggios: modular beats monolithic, part 2:
 
     - As one example, consider Paul Gilbert's argpeggios:
       - These are defined by rule: 2NPS.
+      - [footnote: Paul Gilbert explaining 2NPS arpeggios: https://www.youtube.com/watch?v=3igM7ggdaVQ]
       - Their advantages come from their regularity:
         - Simple algo.
         - It can be applied to many qualitis.
         - The regularity aligns well with picking mechanics.
+        - It revolves around octave shapes:
+          - Not full CAGED shapes.
+          - But modular octave intervals.
       - The physical orientation of these patterns tends to be diagonal,
         necessarily spanning multiple CAGED regions.
 
@@ -332,6 +368,11 @@ Arpeggios: modular beats monolithic, part 2:
     Zillio being one type of example -- tend to favor teaching arpeggios in
     the same modular, bottom-up way that distinguished triad teaching from
     that of the CAGED system.
+  
+    - [NOTE: the prose needs to provide some justification for citing Hess and
+      Zillio -- namely because their CAGED critiques are especially well
+      known.]
+
     - Teach the student how to play 1-octave and 2-octave argpeggios for chord
       qualities of importance.
     - If the student learns those patterns, they can play them anywhere on the
@@ -467,80 +508,6 @@ Scorecard.
       to it -- seems a bit less like additions to the prior system and more
       like recognizing that you might have been better served by beginning
       with a well-conceive chord-centered system in the first place.
-
-Tale of the tape, I: positional knowledge:
-
-  - If we assess the two systems for a visual map of the fretboard, CAGED vs
-    triads, in their ability to organized various components of musical
-    theory, what verdicts do we reach.
-
-  - Remember:
-    - Neither system owns this material.
-    - And both can incorporate it -- in other words, attach it to the map
-      created via its organizations of `1 3 5` across the fretboard.
-
-  - Not surprisingly, CAGED has some modest advantages in organizing music
-    theory elements that are positional in nature.
-
-    - Root octaves.
-      - Both systems emphasize roots and know where they are.
-      - The distinction:
-        - CAGED strongly emphasizes the root shapes in a position.
-        - Triad do not, even though the positional root shapes are nonetheless
-          quite evident within the network of triads.
-      - Verdict:
-        - Stronger emphasis for CAGED.
-        - But I would not place to much value on this advantage.
-        - Adding root-shape study to a triad education is a trivially simple add-on.
-
-    - Positional scale patterns: pentatonic
-      - If CAGED is well optimized for anything it's this.
-      - 5 root octave shapes and 5-note scales align well.
-
-    - Positional scale patterns: major scale
-      - Because CAGED is positional in its core orientation, it handles these
-        patterns well:
-        - The fit is less than ideal for 7-note scale than 5-note, both for
-          fast/technical playing and for helping students visualize modes.
-        - But neither of those aspects are ones for which the triad system
-          offers a compellingly better approach.
-
-      - The triads visualization system can easily attach these patterns to
-        its visual map, but the system does not emphasize positions.
-      - Within a triad-centered scheme, these patterns -- like the octave
-        shapes -- would be a kind of add-on knowledge: easy enough to do, but
-        not something for which the visualization system is highly tuned.
-
-Tale of the tape, part 2: chord knowledge:
-
-  - Here lies a real irony:
-    - Both for each teaching narrative (barring open chords) and its naming
-      scheme, CAGED emphasizes chord shapes.
-    - But these are the parts of music theory that CAGED handles much less
-      well than the triad system.
-
-  - Triads:
-    - The triad system is thoroughly optimized for this.
-    - For CAGED, triads are add-on knowledge:
-      - The student finds the triads within the large CAGED regions.
-      - And those regions do not provide a coherent ways of organizing or
-        grouping those triads.
-      - Triads are less emphasized and more ad hoc in CAGED.
-
-  - Chord tones and intervals:
-    - The triad system emphasizes it more immediately and directly.
-    - But both systems can incorporate this knowledge reasonably well.
-
-  - Other chord qualities and types:
-    - The large CAGED shapes take alternations and embellishments less well,
-      less systematically, and with less focus that the triad system.
-    - Again, small advantage to the triad system.
-
-  - Arpeggios.
-    - The modularity of triads aligns better with learning arpeggios in the
-      same modular fashion.
-    - Every triad can become the basis for learning arpeggios patterns around
-      it.
 
 ## Teaching and talking
 
