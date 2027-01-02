@@ -36,17 +36,6 @@ TODO:
       - Other keys.
       - Other command-line options.
 
-Overview template:
-
-    In caged-assessment.md we are now drafting the essay. See the "# Essay"
-    section: everything before `__HERE__` is drafted prose; everything in the
-    Essay section after the marker is still in outline form. Stuff in the
-    other two main sections (Essay material and Research) just raw material
-    used to create the outline; we might grab bits from it as evidence and
-    examples, but the outline is now doing most of the work to drive our
-    drafting process. Make sense? If so, please update your memory in the
-    project so I don't have to repeat this overview in subsequent chats.
-
 -->
 
 If you go looking for beginner guitar lessons online, it does not take long to
@@ -232,37 +221,142 @@ up falling back on smaller voicings.
 
 ## The map
 
-Updated plan for outline:
+__HERE__ : New outline, in progress:
 
-    Same notes, different maps.
+Same notes, different maps.
 
-      - Both maps are built from the same network of `1 3 5` across the neck;
-        a diagram of triad stacks contains every CAGED form.
-      - So the comparison is about fit and emphasis, not coverage.
+  - The comparison has focused on each system's shapes and skills.
+  - Now we turn their organization of shapes into a neck-spanning map.
 
-    The CAGED sweet spot: positional knowledge.
+  - Note that both system are built from the same elementary particles: `1 3
+    5` covering the fretboard.
+    - Inside a diagram of triad stacks, for example, one can also see every
+      CAGED form.
+    - [diagram: `fretwork sets 1 3 5 1 3 5`]
 
-      - Root octave shapes: CAGED's core; visible in triads but not central.
-      - Pentatonic scales: 5 octave shapes, 5-note scales (Zillio concedes
-        the value for beginners).
-      - Positional major scales: scheme and material are well aligned.
-      - This is CAGED's home ground, and it earns the point.
+  - So the assessment revoles not around simple coverage but fit and emphasis
+    — the ability of the maps to incorporate other musical knowledge
+    successfully.
 
-    For scales, the rival is 3NPS, not triads.
+The CAGED sweet spot: positional knowledge.
 
-      - 3NPS has a real edge for technical playing (uniform picking) and
-        perhaps for modes (one pattern per mode).
-      - The claims about easier memorization and better soloing are
-        overstated on both sides.
-      - None of this decides CAGED versus triads; both can attach either
-        scale system.
+  - Because CAGED is build on a foundation of postional root octave shapes,
+    the system fares best with musical knowledge that has a similar
+    orientation.
 
-    Arpeggios: modular beats monolithic.
+  - Root octave shapes:
+    - Triads teaching emphasizes chord tones, and thus roots. And the octave
+      shapes are obvious within a diagram of triad stacks, for example.
+      Nonetheless, the emphasis on this topic is stronger under CAGED.
 
-      - CAGED: start with the big shape and find the arpeggios inside it.
-      - Shredders (Gilbert, Hess, Zillio): build them from small, rule-based
-        units (2NPS, octave shapes) that work anywhere on the neck.
-      - Same bottom-up logic as triad pedagogy.
+  - Positional scale patterns:
+    - The points are similar here. One can start with the map of triad shapes
+      and learn scale patterns by wrapping them around the triad grid.
+    - But the strong positional orientation of CAGED makes this scale wrapping
+      step a bit more direct.
+
+  - I am skeptical that those advantages for CAGED is very large, especially
+    over the medium and long term, and I will say more about that when
+    discussing my personal experience.
+    - Nonetheless, a fair-minded assessment must grant that any kind of
+      inherhently positional musical knowledge will tend to have somewhat more
+      obvious connections to CAGED, at least for beginners.
+
+Scale patterns: triads are agnostic, CAGED opinionated
+
+  - The debate over scale patterns is not CAGED vs triads, but positional
+    scales versus the main competitor: the three-notes-per-string system
+    (3NPS).
+  
+    - To wrap the major scale, for example, around a neck position, one
+      necessarily has to use a mixture of 3NPS and 2NPS.
+    - A 3NPS system avoids that impurity.
+    - As a result its patterns have a diagonal orientation: moving up the
+      fretboard as one ascends through the strings.
+    - [diagram: show the E-form major scale pattern for CAGED (lowest tone =
+      7) and the first 3NPS pattern (lowest tone = 1)]
+
+  - Tom Hess and Tommaso Zillio wrote two of the CAGED critiques that crop up
+    most frequently in internet searches.
+    - Because they teach technical rock guitar — where fast playing and smooth
+      legato are at a premium — scale patterns are a focal point of their
+      arguments.
+    
+  - The core problem with positional scale patterns in this context is their
+    irregularity — the mixture of 3NPS and 2NPS.
+    - By contrast, a pure 3NPS system allows the player to take advantage of
+      regularized mechanics.
+    - Their argument can be conveyed with two example picking strategies for
+      ascending a scale under 3NPS:
+      - Alternating picking: DUD-UDU picking on each pair of adjacent strings.
+      - Economy picking: Ascend via DUD on each string.
+    - Even if, like me, you are not a shredder, you do not have to experiment
+      with these picking ideas for very long to appreciate their mechanical
+      advantage over a positional scale with irregular note counts per string.
+      - Regular, patterned motions are easy to optimize and speed up.
+
+  - My verdict on the scale pattern debate:
+    - Both layouts are useful.
+    - Which one a student should pursue most fully depends on goals.
+
+  - In that context, a triad-based visual map has a real advantage:
+    - Triads are small and modular.
+    - They can sit inside either or both types of scale patterns.
+    - And scales of either kind can be wrapped around a triad-based map of the
+      fretboard.
+
+Arpeggios: the case for modular.
+
+  - Positional scale patterns provide the starting point for one of the common
+    ways to teach arpeggios.
+
+    - For each of the 5 patterns of the major scale, for example, the student
+      is taught to find the arpeggios within that pattern — one arpeggio per
+      scale tone.
+    - The patterns is similar to other examples mentioned already:
+      - Start big, find small.
+      - Start with a large CAGED-inspired structure (a major scale pattern).
+      - Extract smaller shapes from it (an arpeggio for each scale tone).
+
+  - But there are other ways to teach arpeggios:
+    - Ways that have a lot in common with general approach of the Triad
+      System.
+    - A good illustration is the arpeggios often associated with another
+      shredder, Paul Gilbert.
+
+    - In this video, Gilbert first sets up his contrast:
+      - [link: Paul Gilbert explaining 2NPS arpeggios:
+        https://www.youtube.com/watch?v=3igM7ggdaVQ]
+      - Sweep arpeggios, where one uses fluid down picks to run through an
+        argpeggio efficiently — akin to a string-by-string strum.
+      - These argpeggio structure tend to be bigger, spanning several strings,
+        and many of them are like the positional arpeggio patterns just
+        mentioned.
+
+    - Then Gilbert offer the alternative: a modular approach:
+      - He provides a few different ways to play arpreggios using repeating
+        patterns and 2NPS.
+      - Each small pattern is a complete arpeggios within a single octave.
+      - And the patterns can be traversed one after the other by navigating
+        the fretboard in a diagonal direction (up the guitar neck as one
+        ascends through pairs of strings) based on octave intervals.
+      - [diagram: two diagonal, Gilbert-style dom7 arpeggio structures:
+        `fretwork dots 0,1,2,3,5,6 6,7,8,9,11,12 3,3,5,5,8,8 8,10,10,12,13,15
+        --nfrets 15`]
+      - [footnote: this approach is also seen in Troy Nelson's book,
+        "Fretboard freedom"]
+
+  - Although the topics differ, Gilbert's arpeggios share key traits with
+    triads.
+    - Small shapes that can be easily learned and played.
+    - That can be knitted together.
+    - That encourage diagonal and horizontal motion across the fretboard.
+
+    - Gilbert does not dismiss the larger, positionally oriented sweep
+      arpeggios — nor would I.
+    - But the mechnical and mnemonic benefits of modular parts seems obvious.
+
+__HERE__ : Updated plan for rest of outline:
 
     Triads: organized by principle, not proximity.
 
@@ -272,33 +366,14 @@ Updated plan for outline:
       - The Triad System arranges them by inversion: along a string set and
         up a stack, the nearest neighbor is the next inversion.
 
-    Closing (no phead).
+    The irony of CAGED
 
       - Irony: CAGED is named for chords, yet chord knowledge is where its
         map is weaker.
       - Asymmetry: positional material is an easy add-on to triads; adding
         chord knowledge to CAGED is more like starting over.
 
-__HERE__
-
-Same notes, different maps.
-
-  - The comparison so far has focused on each system's shapes and skills
-    taught.
-  - Now we turn to how the systems organize the shapes into a neck-spanning
-    map.
-
-  - First note that both system are necessarily built from the same elementary
-    particles: `1 3 5` covering the fretboard.
-    - Inside a diagram of triad stacks, for example, one can also see every
-      CAGED form.
-    - [diagram: `fretwork sets 1 3 5 1 3 5`]
-
-  - So neither system covers chord tones the other lacks.
-  - The difference lies in how each organizes those notes:
-    - And which approach makes a more useful map.
-    - We can assess that across various type of musical knowledge: triads,
-      arpeggios, scales, and modes.
+__HERE__ : Old outline (now raw material)
 
 CAGED is not a principled way to organzie triads:
 
@@ -336,178 +411,49 @@ CAGED is not a principled way to organzie triads:
     - Along either dimension — horizontal or vertical — moving to the nearest
       same-chord neighbor means moving to the next or previous inversion.
 
-Arpeggios: modular beats monolithic, part 2:
+Move to the personal experience section:
 
-  - The CAGED model for arpeggios is similar to that for triads:
+    Claims about average solo quality under either system: not proved.
+      - Hess and Zillio assert that CAGED scale patterns lead to similar solos
+        because they are position bound -- perhaps even with less "emotion".
+      - And some CAGED advocates say the CAGED patterns allow musicians to focus
+        better on chord tones and melody.
 
-    - CAGED starts with octave-based regions.
-    - Within them, the student is shown or finds the arpeggios.
-    - Start big, find small.
-    - Plenty of useful arpeggio pattens exist within the CAGED regions.
+      - Neither is credible at least as it applies to advanced guitar players:
+        - It is easy to find many examples of incredible solos that draw heavily
+          on positional scales and/or 3NPS scales.
 
-  - But there are others ways to approach the topic:
+      - Whether one system or the other leads, on average, to worse soloing (or
+        slower learning progress) among beginners and intermediate players is an
+        open question. I am skeptical of strong claims either way, but will return
+        to this topic when discussing my personal experience.
 
-    - As one example, consider Paul Gilbert's argpeggios:
-      - These are defined by rule: 2NPS.
-      - [footnote: Paul Gilbert explaining 2NPS arpeggios: https://www.youtube.com/watch?v=3igM7ggdaVQ]
-      - Their advantages come from their regularity:
-        - Simple algo.
-        - It can be applied to many qualitis.
-        - The regularity aligns well with picking mechanics.
-        - It revolves around octave shapes:
-          - Not full CAGED shapes.
-          - But modular octave intervals.
-      - The physical orientation of these patterns tends to be diagonal,
-        necessarily spanning multiple CAGED regions.
+Old "Scorecard" phead: headed for deletion:
 
-    - A CAGED defender would insist that crossing region boundaries is fine.
-      - That's true, of course.
+    - Chord knowledge:
+      - Here are are talking about topics such as the following:
+        - Triads.
+        - Chord tones and intervals.
+        - Arpeggios.
+        - Creating other chord qualities and types.
+      - On all of those fronts, triads offers a more coherent, systematic,
+        flexible, and modular way of organizing the material.
 
-  - My understanding is that guitar players who focus intently on the most
-    efficient ways to play arpeggios -- shredders like Gilbert, Hess, and
-    Zillio being one type of example -- tend to favor teaching arpeggios in
-    the same modular, bottom-up way that distinguished triad teaching from
-    that of the CAGED system.
-  
-    - [NOTE: the prose needs to provide some justification for citing Hess and
-      Zillio -- namely because their CAGED critiques are especially well
-      known.]
+      - That verdict is ironic:
+        - CAGED's teaching narrative and its naming scheme are built on chord
+          shapes, yet chord knowledge is where its map is weaker.
 
-    - Teach the student how to play 1-octave and 2-octave argpeggios for chord
-      qualities of importance.
-    - If the student learns those patterns, they can play them anywhere on the
-      neck.
-    - Granted, some of the patterns will fit fully within a CAGED scale
-      pattern; others will span across multiple.
-    - But the pedagogy advantage is in its modular-first oriention:
-      - Small units are more flexible, not bound up with larger constructs.
-
-CAGED is well suited to positional scales:
-  - The root-centric organization of CAGED fits the goal of scales that are
-    arranged to sit as close to one position as position.
-  - The needs of the scale and the scheme are well aligned.
-  - When you do that, you end up with scale patterns that contain a mixture of
-    3NPS and 2NPS.
-  - There is no denying the practicality of such patterns and that many
-    execellent guitar players use them effectively.
-
-CAGED aligns very well with pentatonic scales.
-  - Zillio grants that CAGED scale are useful and an effective learning bridge
-    when teaching beginners pentanic scales.
-  - The key is the alignment on periodicity:
-    - 5 octave shapes.
-    - 5 notes in pentatonic scales.
-
-Positional scales are not optimal for technical playing:
-  - Here the focus in on styles combining speed and smooth legato are at a
-    premium.
-  - Experts in that areas -- shredders link Hess and Zillio -- argue
-    convincingly that the irregularity of positional scale patterns (3NPS +
-    2NPS) comes with costs.
-  - A 3NPS model allows the player to re-use the same mechanics:
-    - Alternating picking:
-      - Ascend any 3NPS scale via: DUD-UDU picking combinations on each pair
-        of adjacent strings.
-      - Descned via the reverse.
-    - Economy picking:
-      - Ascend any 3NPS scale via DUD on each string.
-      - Or descend via UDU.
-
-3NPS might have some advantages for learning modes:
-  - 3NPS has the virtue of having a scale pattern for each scale tone, and
-    thus for each mode of the scale.
-  - Pattern-per-mode arrangement means that the student gets a clear-cut
-    view of the overall structure of each mode.
-
-3NPS scales are probably not easier to memorize than CAGED scales:
-  - 3NPS advocates often claim the scales are eaiser to memorize:
-    - Granted the rule simplicity and the regularity has some
-      teaching/learning value.
-  - But memorizing the CAGED and 3NPS patterns -- something I have done --
-    strikes me as generally the same kind of problem under both systems:
-    - You must memorize the repeating cycle of whole or half steps.
-    - And notice that the two cycles have a lot in common: this table
-      arranges the steps to highlight that commonality.
-
-          Scales | Whole/half steps
-          ----------------------------
-          CAGED  | hW hW Wh Wh W
-          3NPS   | hW hW Wh Wh WW WW WW
-
-  - Indeed, if you learn one system, adding the second is quite a small step.
-
-Claims about average solo quality under either system: not proved.
-  - Hess and Zillio assert that CAGED scale patterns lead to similar solos
-    because they are position bound -- perhaps even with less "emotion".
-  - And some CAGED advocates say the CAGED patterns allow musicians to focus
-    better on chord tones and melody.
-
-  - Neither is credible at least as it applies to advanced guitar players:
-    - It is easy to find many examples of incredible solos that draw heavily
-      on positional scales and/or 3NPS scales.
-
-  - Whether one system or the other leads, on average, to worse soloing (or
-    slower learning progress) among beginners and intermediate players is an
-    open question. I am skeptical of strong claims either way, but will return
-    to this topic when discussing my personal experience.
-
-Scorecard.
-
-  - Step back from the item-by-item analysis to the overall picture: if
-    both systems are maps to which music theory can be attached, how well
-    does each map handle each kind of knowledge?
-
-    - The judge in this bout is not neutral, but as you'll see I do award some
-      round to CAGED.
-    
-    - For this comparison remember:
-      - Neither system owns the material, both maps begin with a network of `1
-        3 5` covering the fretboard, and both can attach other musical
-        information to that map.
-      - So the verdicts focus on fit and emphasis, not coverage.
-
-    - The rounds fall into two groups: positional knowledge and chord
-      knowledge.
-
-  - Positional knowledge:
-    - CAGED emphasizes positions and handles such knowledge well, so it is not
-      surprising that it has some advantages here.
-    - Root octave shapes:
-      - Triads emphasize roots and positional root shapes are obvious in the
-        network of triads, but CAGED is strongly oriented around them.
-    - Pentatonic scales:
-      - 5 octave shapes and 5 note scales are very well aligned.
-    - Positional major scales:
-      - Similar verdict here.
-      - The real rival here is 3NPS, not triads.
-      - For triads, all of these positional scales are necessarily add-on
-        knowedge -- easy add-ons, I would argue, but an honest assessment must
-        recognize the things CAGED does well.
-
-  - Chord knowledge:
-    - Here are are talking about topics such as the following:
-      - Triads.
-      - Chord tones and intervals.
-      - Arpeggios.
-      - Creating other chord qualities and types.
-    - On all of those fronts, triads offers a more coherent, systematic,
-      flexible, and modular way of organizing the material.
-
-    - That verdict is ironic:
-      - CAGED's teaching narrative and its naming scheme are built on chord
-        shapes, yet chord knowledge is where its map is weaker.
-
-  - One might be tempted to declare a tie, with each system having its pros
-    and cons.
-    - But I do not see the edge for CAGED on positional knowledge and the edge
-      for triads on chord knowledge as equal.
-    - If you have a strong foundation in triads and chord construction, adding
-      the positional material seems both natural and coherent --
-      straightforward add-on knowledge.
-    - The reverse journey -- starting from CAGED and adding the chord material
-      to it -- seems a bit less like additions to the prior system and more
-      like recognizing that you might have been better served by beginning
-      with a well-conceive chord-centered system in the first place.
+    - One might be tempted to declare a tie, with each system having its pros
+      and cons.
+      - But I do not see the edge for CAGED on positional knowledge and the edge
+        for triads on chord knowledge as equal.
+      - If you have a strong foundation in triads and chord construction, adding
+        the positional material seems both natural and coherent --
+        straightforward add-on knowledge.
+      - The reverse journey -- starting from CAGED and adding the chord material
+        to it -- seems a bit less like additions to the prior system and more
+        like recognizing that you might have been better served by beginning
+        with a well-conceive chord-centered system in the first place.
 
 ## Teaching and talking
 
@@ -698,7 +644,7 @@ Quantity has a quality of its own.
   - Triads provide 12 if we focus just on major.
   - 12 is much greater than 5.
   - And that quantity difference matters.
-  
+
   - It means that the same chord lives in many places on the neck:
     - The ubiquity helps because it means that no matter where you play a
       triad voicing, the same chord is available nearby -- up and down on the
@@ -876,12 +822,15 @@ How to learn guitar:
       and chord construction emphasized at the outset.
 
   - Major scale patterns:
-    - Teach students positional patterns first, since they will align with
-      the positional pentatonic patterns.
+    - Teach students positional patterns first, since they will align with the
+      positional pentatonic patterns.
     - But also have them learn 3NPS patterns as variations of the positional
       patterns.
     - In terms of memorizing the patterns, the two schemes have more
-      similarities than differences.
+      similarities than differences. Once you learn one system, adding the
+      second is a small step.
+      - [Footnote: explain that their whole/half step patterns. CAGED is `hW
+        hW Wh Wh W` and 3NPS is `hW hW Wh Wh WW WW WW`.]
     - Both schemes are useful.
     - Being able to transition back and forth between the two is useful, so
       learning both systems -- at least up to a basic level -- is
